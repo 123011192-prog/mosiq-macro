@@ -67,10 +67,8 @@
     "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_bci_in",
-      "refresh:oecd:oecd_share_in",
-      "refresh:oecd:oecd_cli_br",
       "refresh:oecd:oecd_bci_br",
+      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -630,7 +628,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "degraded",
+        "market": "neutral",
         "fx": "neutral"
       },
       "indicators": [
@@ -655,6 +653,16 @@
           }
         },
         {
+          "id": "oecd_share_in",
+          "name": "OECD 印度股价指数（NIFTY 代理）",
+          "value": 267.4428,
+          "date": "2026-10-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -13.99
+          }
+        },
+        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 80.95,
@@ -673,23 +681,32 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场平稳，区域绿灯",
       "degraded": [
         "bis_policy_in",
-        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
       "status": "degraded",
       "cycle": {
-        "growth": "degraded",
+        "growth": "neutral",
         "policy": "up",
         "credit": "up",
-        "market": "up",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.4283,
+          "date": "2026-10-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.028
+          }
+        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -711,16 +728,6 @@
           }
         },
         {
-          "id": "oecd_share_br",
-          "name": "OECD 巴西股价指数（Bovespa 代理）",
-          "value": 395.6927,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": 0.0
-          }
-        },
-        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -739,9 +746,9 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长缺失、信贷走强、市场走强，区域绿灯",
+      "summary": "巴西：增长平稳、信贷走强、市场缺失，区域绿灯",
       "degraded": [
-        "oecd_cli_br",
+        "oecd_share_br",
         "oecd_bci_br"
       ]
     }
@@ -832,24 +839,24 @@
   "world_brief": [
     {
       "category": "地缘冲突",
-      "title": "China industrial profit growth fastest in 5 months as recovery remains uneven",
-      "source": "asiaone.com",
-      "url": "https://www.asiaone.com:443/china/china-industrial-profit-growth-fastest-5-months-recovery-uneven",
-      "published": "2026-11-28T06:30:00+00:00"
+      "title": "US markets week ahead : Investors eye jobs data , manufacturing & services reports ; Salesforce & Marvell earnings in focus",
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+      "published": "2026-11-28T19:15:00+00:00"
     },
     {
-      "category": "地缘冲突",
-      "title": "European shares log strong weekly gains ; markets await Spanish election",
+      "category": "货币政策",
+      "title": "Fuel price retreat brings relief to drivers and central banks",
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
-      "published": "2026-11-28T04:30:00+00:00"
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/fuel-price-retreat-brings-relief-to-drivers-and-central-banks/articleshow/136252433.cms",
+      "published": "2026-11-28T18:30:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "China , Hong Kong stocks rise as AI and chip shares lead gains",
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-hong-kong-stocks-rise-as-ai-and-chip-shares-lead-gains/articleshow/136210600.cms",
-      "published": "2026-11-27T06:30:00+00:00"
+      "category": "货币政策",
+      "title": "US tariffs accelerate Indonesia - EU trade deal , Airlangga says",
+      "source": "en.antaranews.com",
+      "url": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
+      "published": "2026-11-28T15:45:00+00:00"
     }
   ]
 }
