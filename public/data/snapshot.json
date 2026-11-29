@@ -67,6 +67,11 @@
     "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_bci_in",
+      "refresh:oecd:oecd_share_in",
+      "refresh:oecd:oecd_cli_br",
+      "refresh:oecd:oecd_bci_br",
+      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -76,7 +81,8 @@
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india"
+      "regions:india",
+      "regions:brazil"
     ]
   },
   "regions": {
@@ -625,7 +631,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "neutral",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
@@ -650,16 +656,6 @@
           }
         },
         {
-          "id": "oecd_share_in",
-          "name": "OECD 印度股价指数（NIFTY 代理）",
-          "value": 267.4428,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -13.99
-          }
-        },
-        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 80.95,
@@ -678,32 +674,23 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场平稳，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
       "degraded": [
         "bis_policy_in",
+        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
-        "growth": "neutral",
+        "growth": "degraded",
         "policy": "up",
         "credit": "up",
-        "market": "up",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
-        {
-          "id": "oecd_cli_br",
-          "name": "OECD 巴西综合领先指标 CLI",
-          "value": 102.4283,
-          "date": "2026-10-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change": -0.028
-          }
-        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -725,16 +712,6 @@
           }
         },
         {
-          "id": "oecd_share_br",
-          "name": "OECD 巴西股价指数（Bovespa 代理）",
-          "value": 395.6927,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": 0.0
-          }
-        },
-        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -745,13 +722,6 @@
           }
         },
         {
-          "id": "oecd_bci_br",
-          "name": "OECD 巴西商业信心指数 BCI",
-          "value": 98.8526,
-          "date": "2026-10-01",
-          "unit": "指数"
-        },
-        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -760,8 +730,12 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
-      "degraded": []
+      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域绿灯",
+      "degraded": [
+        "oecd_cli_br",
+        "oecd_share_br",
+        "oecd_bci_br"
+      ]
     }
   },
   "oil_watch": {
@@ -847,5 +821,27 @@
     },
     "note": "黄金是避险与去美元化的双重温度计——与实际利率和地缘局势联动解读"
   },
-  "world_brief": null
+  "world_brief": [
+    {
+      "category": "科技产业链",
+      "title": "韩国情报机构否认：曾提议以台湾情报换取中国释放被拘押的韩国公民 - RFI",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPZTQwVGl2dm5hbFNOdF9ReE5CUWpvVDNWR29qeEpKaWtncWE4N200MGl4aEM5SEFUX0dXZzBabHVKV0ZDX1VSWThoaFVIRTVIZVhobk9HNTYyc2F0U0IzM2xXNzRyUUswVnR2ekVOSXRXaDFOT1pGV3NKSXF2U0FxMjJfNUNPYU42NzNUN0hMa1EtMmxVdjBpdlVDYzFqdmZyRTZ2V0daSjBLd1FURmJjWHdGcGpsWGd6Sko5UzZ6THh6NC1uX3dFVXpOSUdtYWZYVC1DTXFjTVQ5REhZZnNBczJGcjc4MlFjSWRLVlFlbGthVEhWZy0xSFNFbFhER25MYjBQV0RqbG9acEIzcV8zUjVnUFNsbEVRdllYWUdwRk9PVXQya2NQS2tVNDhQLU1Kc05Pa1NmRk1pSElVdGx2ZkVRRnZUZ3V3cVJqeWhBQUx4YW1wWjI3N1pjY3BsWnlVVWlLeUZxMTM3a3ZKeUlvMVZtZkQ4S0ZBSldwQks2NzBiYzFGejlaVmRNTXZFN25jRUlZSl8tZVhIbjdPWjV4NHFQUlJxVE9XYW1VZ084UTZQb1lYdGlGQXcyaVNnU3ZQM0p4TURuOG1fT1FXTXJVWGN6RERsZkljRmdQZnRNX0tiVzBjeWpKcGR0ZGRSTmFpZ2FBNEJwV0Q?oc=5",
+      "published": "2026-11-29T08:53:45+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "高盛：KOSPI仍处深度回撤，半导体板块或临近周期底部 - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyNDVQbXVvV2dwTlRmaDBVQXdoeFVldnJxSXNHVW9mVmdVdUNhaGczOXBiUTh4akE4c3FIZmNGWGZyNGlpOEpLY1RhcFAyXzdHX2VxZm54VUFqQVJjUWRCZDNxdEU0TEM4bVA1LTNJY3JpeElCcjlNVQ?oc=5",
+      "published": "2026-11-29T06:34:16+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "半导体带动韩国经济回升 出口与内需复苏步伐分化 - 亚洲日报",
+      "source": "亚洲日报",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qS0NqNkZvV1U1N0tuOHhQTUtzMUhFS05aNTl5VU0xTEJGX0w3X3M0TlZScVdKTXU3eTl2MmQ1bkVtTzBCUVZldzdDNFZjcHduM3Q2ZHZ4Y1pXNE0?oc=5",
+      "published": "2026-11-29T05:25:42+00:00"
+    }
+  ]
 }
