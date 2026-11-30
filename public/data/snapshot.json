@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -10,7 +10,7 @@
   "core": {
     "baa10y": 1.61,
     "baa10y_pct": 14.282845,
-    "curve_10y3m": 0.51,
+    "curve_10y3m": 0.59,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,20 +63,23 @@
     }
   ],
   "health": {
-    "data_asof": "2026-11-26",
-    "stale_count": 25,
+    "data_asof": "2026-11-27",
+    "stale_count": 28,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_bci_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
+      "radar:credit",
       "radar:nonbank",
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india"
+      "regions:india",
+      "regions:brazil"
     ]
   },
   "regions": {
@@ -251,7 +254,7 @@
         "growth": "neutral",
         "policy": "down",
         "credit": "up",
-        "market": "degraded",
+        "market": "down",
         "fx": "up"
       },
       "indicators": [
@@ -286,6 +289,16 @@
           }
         },
         {
+          "id": "fred_nikkei225",
+          "name": "日经 225 指数",
+          "value": 60070.75,
+          "date": "2026-11-30",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -16.99
+          }
+        },
+        {
           "id": "bis_eer_jp",
           "name": "BIS 日元名义有效汇率",
           "value": 69.25,
@@ -296,10 +309,9 @@
           }
         }
       ],
-      "light": "yellow",
-      "summary": "日本：增长平稳、信贷走强、市场缺失，区域黄灯",
+      "light": "orange",
+      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
       "degraded": [
-        "fred_nikkei225",
         "oecd_bci_jp",
         "bis_spp_jp"
       ]
@@ -676,7 +688,7 @@
       ]
     },
     "brazil": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
         "growth": "neutral",
         "policy": "up",
@@ -736,13 +748,6 @@
           }
         },
         {
-          "id": "oecd_bci_br",
-          "name": "OECD 巴西商业信心指数 BCI",
-          "value": 98.8526,
-          "date": "2026-10-01",
-          "unit": "指数"
-        },
-        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -752,7 +757,9 @@
       ],
       "light": "green",
       "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
-      "degraded": []
+      "degraded": [
+        "oecd_bci_br"
+      ]
     }
   },
   "oil_watch": {
@@ -782,19 +789,19 @@
     "us10y": {
       "value": 4.85,
       "date": "2026-11-25",
-      "change_20d_bp": -13.0,
+      "change_20d_bp": -9.0,
       "source": "fred"
     },
     "us30y": {
       "value": 5.24,
       "date": "2026-11-25",
-      "change_20d_bp": -8.0,
+      "change_20d_bp": -7.0,
       "source": "fred"
     },
     "us02y": {
       "value": 4.61,
       "date": "2026-11-25",
-      "change_20d_bp": 0.0,
+      "change_20d_bp": 5.0,
       "source": "fred"
     },
     "spread_2s10s": {
@@ -804,8 +811,8 @@
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -13.0,
-      "us30y_change_20d_bp": -8.0,
+      "us10y_change_20d_bp": -9.0,
+      "us30y_change_20d_bp": -7.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -841,24 +848,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "韩国央行：韩国半导体繁荣主要集中在三星、SK海力士 - 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hMG9KRW8wMFR5dGR0VVlBYmk1RjkwdzIyNjdTaE0wc0g2MWdmOGpKYlJGRC1odjdtTG5ZNTVfVFhmTGdiRVlvNURJMA?oc=5",
-      "published": "2026-11-30T03:40:20+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "黄金延续反弹，投资者静待美国就业数据及美联储利率信号 提供者 Investing.com - 英为财情 Investing.com",
-      "source": "英为财情 Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zOTdaOHRjRF9QdTJUQ3gzSGJ1TXl5WlJya2lfM281a3JKMTNOX3RnbHNhQmpLWHFzQkpra05sWDlBX3RmZ1NiNHcyX2Q0d3NYcFVLMkZOckpLRl9uMldqUWp6VlAybzJmMktXYkdiQQ?oc=5",
-      "published": "2026-11-30T02:52:00+00:00"
+      "title": "韩国半导体专家：“韩国存储器守住领先地位的黄金窗口期只剩1至2年” - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TM1ZMcUJBZVp4UXROcXBOSHJIZHhmUnlmWGFScVRLclZiVU1wcFFuQ3FOUnJTWFh0SVlRLTlJaW9tZTd3c3VJbHR0c2VpYlJ3UVhn?oc=5",
+      "published": "2026-11-30T13:42:47+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "芯片集体走强！韩国酝酿加码稳市 - 新浪财经_金融信息服务商",
-      "source": "新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zdUZ5QjlDeDNPU05uWkxmNjZnVnQ2c3RCRGhDYVNvMGg0S3lwN0dCdEl5cG1RQXU2c21ZQkdfenBmbm1mWFNvdXlMNlAtQ1pIdk1FMkRtSDQzcWQ2QjBnX3I0cU56REdpUkxJZUhn?oc=5",
-      "published": "2026-11-30T01:27:51+00:00"
+      "title": "韩国内存优势仅剩1至2年 先进代工份额或跌至5%以下 - Sohu",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNktXWE5WTENhZGt6UzBfVHVpdU8yWXUxSlJHb1VwNXk0UWVSTEU0cGhGUzlxb29UNnJVMXdlRHF6SXo3VG93TjIxY0lFcFZUaWtDc25leko1b2dTV0dLREgxc1kwc2xlYnVJOVpqT29QVmpuWk5JNXFZX3hYZVMtT0ZTanhJNXJJ?oc=5",
+      "published": "2026-11-30T09:40:08+00:00"
+    },
+    {
+      "category": "货币政策",
+      "title": "Fed会议迎来重大调整!有哪些变化值得关注? - EBC Financial Group",
+      "source": "EBC Financial Group",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80N1BXU2ZwWFRldFFfWE1qOVU2bWh4V3dJOEFzaFhIS2V5YVc0NFhYNnJXOHY2a3B1bl92aE8wZE55Y1dwVkxzWnZVSVpvS1BRS3JOWjQ1SWI?oc=5",
+      "published": "2026-11-30T08:57:00+00:00"
     }
   ]
 }
