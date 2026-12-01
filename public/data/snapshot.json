@@ -8,8 +8,8 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.61,
-    "baa10y_pct": 14.282845,
+    "baa10y": 1.56,
+    "baa10y_pct": 10.682731,
     "curve_10y3m": 0.59,
     "curve_inverted": false
   },
@@ -64,16 +64,19 @@
   ],
   "health": {
     "data_asof": "2026-11-27",
-    "stale_count": 28,
+    "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_bci_in",
+      "refresh:oecd:oecd_share_in",
+      "refresh:oecd:oecd_cli_br",
       "refresh:oecd:oecd_bci_br",
+      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
-      "radar:credit",
       "radar:nonbank",
       "regions:japan",
       "regions:canada",
@@ -357,13 +360,13 @@
           }
         },
         {
-          "id": "oecd_share_kr",
+          "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 304.1063,
-          "date": "2026-10-01",
+          "value": 9438.71,
+          "date": "2026-11-30",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -27.91
+            "drawdown_pct": -35.5
           }
         },
         {
@@ -628,7 +631,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "neutral",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
@@ -653,16 +656,6 @@
           }
         },
         {
-          "id": "oecd_share_in",
-          "name": "OECD 印度股价指数（NIFTY 代理）",
-          "value": 267.4428,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -13.99
-          }
-        },
-        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 80.95,
@@ -681,32 +674,23 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场平稳，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
       "degraded": [
         "bis_policy_in",
+        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
       "status": "degraded",
       "cycle": {
-        "growth": "neutral",
+        "growth": "degraded",
         "policy": "up",
         "credit": "up",
-        "market": "up",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
-        {
-          "id": "oecd_cli_br",
-          "name": "OECD 巴西综合领先指标 CLI",
-          "value": 102.4283,
-          "date": "2026-10-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change": -0.028
-          }
-        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -728,16 +712,6 @@
           }
         },
         {
-          "id": "oecd_share_br",
-          "name": "OECD 巴西股价指数（Bovespa 代理）",
-          "value": 395.6927,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": 0.0
-          }
-        },
-        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -756,8 +730,10 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
+      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域绿灯",
       "degraded": [
+        "oecd_cli_br",
+        "oecd_share_br",
         "oecd_bci_br"
       ]
     }
@@ -787,44 +763,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.85,
-      "date": "2026-11-25",
-      "change_20d_bp": -9.0,
+      "value": 4.94,
+      "date": "2026-11-27",
+      "change_20d_bp": 0.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.24,
-      "date": "2026-11-25",
-      "change_20d_bp": -7.0,
+      "value": 5.33,
+      "date": "2026-11-27",
+      "change_20d_bp": 2.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.61,
-      "date": "2026-11-25",
-      "change_20d_bp": 5.0,
+      "value": 4.69,
+      "date": "2026-11-27",
+      "change_20d_bp": 13.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 24.0,
-      "date": "2026-11-25"
+      "value_bp": 25.0,
+      "date": "2026-11-27"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -9.0,
-      "us30y_change_20d_bp": -7.0,
+      "us10y_change_20d_bp": 0.0,
+      "us30y_change_20d_bp": 2.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.94,
-        "date": "2026-11-27",
+        "value": 4.93,
+        "date": "2026-11-30",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.33,
-        "date": "2026-11-27",
+        "value": 5.31,
+        "date": "2026-11-30",
         "source": "tushare"
       }
     }
@@ -847,25 +823,25 @@
   },
   "world_brief": [
     {
-      "category": "科技产业链",
-      "title": "韩国半导体专家：“韩国存储器守住领先地位的黄金窗口期只剩1至2年” - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TM1ZMcUJBZVp4UXROcXBOSHJIZHhmUnlmWGFScVRLclZiVU1wcFFuQ3FOUnJTWFh0SVlRLTlJaW9tZTd3c3VJbHR0c2VpYlJ3UVhn?oc=5",
-      "published": "2026-11-30T13:42:47+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "韩国内存优势仅剩1至2年 先进代工份额或跌至5%以下 - Sohu",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNktXWE5WTENhZGt6UzBfVHVpdU8yWXUxSlJHb1VwNXk0UWVSTEU0cGhGUzlxb29UNnJVMXdlRHF6SXo3VG93TjIxY0lFcFZUaWtDc25leko1b2dTV0dLREgxc1kwc2xlYnVJOVpqT29QVmpuWk5JNXFZX3hYZVMtT0ZTanhJNXJJ?oc=5",
-      "published": "2026-11-30T09:40:08+00:00"
+      "category": "地缘冲突",
+      "title": "Govt , industry discuss US tariffs targeting excess capacity",
+      "source": "koreaherald.com",
+      "url": "https://www.koreaherald.com/article/10955194",
+      "published": "2026-12-01T03:30:00+00:00"
     },
     {
       "category": "货币政策",
-      "title": "Fed会议迎来重大调整!有哪些变化值得关注? - EBC Financial Group",
-      "source": "EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80N1BXU2ZwWFRldFFfWE1qOVU2bWh4V3dJOEFzaFhIS2V5YVc0NFhYNnJXOHY2a3B1bl92aE8wZE55Y1dwVkxzWnZVSVpvS1BRS3JOWjQ1SWI?oc=5",
-      "published": "2026-11-30T08:57:00+00:00"
+      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+      "source": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+      "published": "2026-12-01T03:30:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "Holiday shoppers face potentially record - breaking toy price increases : Here how much",
+      "source": "fox5atlanta.com",
+      "url": "https://www.fox5atlanta.com/news/holiday-shoppers-record-increase-price-toys-how-much",
+      "published": "2026-12-01T03:30:00+00:00"
     }
   ]
 }
