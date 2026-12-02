@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -10,7 +10,7 @@
   "core": {
     "baa10y": 1.56,
     "baa10y_pct": 10.682731,
-    "curve_10y3m": 0.59,
+    "curve_10y3m": 0.61,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,26 +63,21 @@
     }
   ],
   "health": {
-    "data_asof": "2026-11-27",
-    "stale_count": 25,
+    "data_asof": "2026-11-30",
+    "stale_count": 27,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_bci_in",
-      "refresh:oecd:oecd_share_in",
-      "refresh:oecd:oecd_cli_br",
-      "refresh:oecd:oecd_bci_br",
-      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
+      "radar:credit",
       "radar:nonbank",
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india",
-      "regions:brazil"
+      "regions:india"
     ]
   },
   "regions": {
@@ -149,8 +144,8 @@
         {
           "id": "ecb_hicp_yoy",
           "name": "ECB HICP 通胀同比",
-          "value": 4.0,
-          "date": "2026-10-01",
+          "value": 3.7,
+          "date": "2026-11-01",
           "unit": "%"
         },
         {
@@ -294,11 +289,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 60070.75,
-          "date": "2026-11-30",
+          "value": 60355.85,
+          "date": "2026-12-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -16.99
+            "drawdown_pct": -16.6
           }
         },
         {
@@ -362,11 +357,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9438.71,
-          "date": "2026-11-30",
+          "value": 9883.19,
+          "date": "2026-12-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -35.5
+            "drawdown_pct": -32.47
           }
         },
         {
@@ -631,7 +626,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "degraded",
+        "market": "neutral",
         "fx": "neutral"
       },
       "indicators": [
@@ -656,6 +651,16 @@
           }
         },
         {
+          "id": "oecd_share_in",
+          "name": "OECD 印度股价指数（NIFTY 代理）",
+          "value": 267.4428,
+          "date": "2026-10-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -13.99
+          }
+        },
+        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 80.95,
@@ -674,23 +679,32 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场平稳，区域绿灯",
       "degraded": [
         "bis_policy_in",
-        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
-      "status": "degraded",
+      "status": "ok",
       "cycle": {
-        "growth": "degraded",
+        "growth": "neutral",
         "policy": "up",
         "credit": "up",
-        "market": "degraded",
+        "market": "up",
         "fx": "neutral"
       },
       "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.4283,
+          "date": "2026-10-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.028
+          }
+        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -712,6 +726,16 @@
           }
         },
         {
+          "id": "oecd_share_br",
+          "name": "OECD 巴西股价指数（Bovespa 代理）",
+          "value": 395.6927,
+          "date": "2026-10-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": 0.0
+          }
+        },
+        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -722,6 +746,13 @@
           }
         },
         {
+          "id": "oecd_bci_br",
+          "name": "OECD 巴西商业信心指数 BCI",
+          "value": 98.8526,
+          "date": "2026-10-01",
+          "unit": "指数"
+        },
+        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -730,12 +761,8 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域绿灯",
-      "degraded": [
-        "oecd_cli_br",
-        "oecd_share_br",
-        "oecd_bci_br"
-      ]
+      "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
+      "degraded": []
     }
   },
   "oil_watch": {
@@ -763,44 +790,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.94,
-      "date": "2026-11-27",
-      "change_20d_bp": 0.0,
-      "source": "fred"
-    },
-    "us30y": {
-      "value": 5.33,
-      "date": "2026-11-27",
+      "value": 4.93,
+      "date": "2026-11-30",
       "change_20d_bp": 2.0,
       "source": "fred"
     },
+    "us30y": {
+      "value": 5.31,
+      "date": "2026-11-30",
+      "change_20d_bp": 3.0,
+      "source": "fred"
+    },
     "us02y": {
-      "value": 4.69,
-      "date": "2026-11-27",
-      "change_20d_bp": 13.0,
+      "value": 4.74,
+      "date": "2026-11-30",
+      "change_20d_bp": 15.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 25.0,
-      "date": "2026-11-27"
+      "value_bp": 19.0,
+      "date": "2026-11-30"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 0.0,
-      "us30y_change_20d_bp": 2.0,
+      "us10y_change_20d_bp": 2.0,
+      "us30y_change_20d_bp": 3.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.93,
-        "date": "2026-11-30",
+        "value": 5.06,
+        "date": "2026-12-01",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.31,
-        "date": "2026-11-30",
+        "value": 5.41,
+        "date": "2026-12-01",
         "source": "tushare"
       }
     }
@@ -823,25 +850,25 @@
   },
   "world_brief": [
     {
-      "category": "地缘冲突",
-      "title": "Govt , industry discuss US tariffs targeting excess capacity",
-      "source": "koreaherald.com",
-      "url": "https://www.koreaherald.com/article/10955194",
-      "published": "2026-12-01T03:30:00+00:00"
+      "category": "科技产业链",
+      "title": "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水” - 第一财经",
+      "source": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WWnJkT3NJc3R5WXdLVkNwTzFYNjlRVmlPOGlYbG14V2Zpb2szMGxpckIwektrZngySndkLXlObDlUTWJhLW9fUk1GNXp0V0hw?oc=5",
+      "published": "2026-12-02T08:51:47+00:00"
     },
     {
       "category": "货币政策",
-      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-      "source": "oilprice.com",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
-      "published": "2026-12-01T03:30:00+00:00"
+      "title": "美联储具备加息条件 按模型算，联邦基金利率应该在 5%，不是现在的 - 新浪网",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQUV1VXpSZlF3cV9acWpPc0FtTUc5WEhsbjhfcFdjX0x2elJFZTlELVV4M3ZsT0hIY1BlUUJPTGhCNExRbDNWWG9YVGNIcktEQjR2Q0g4WFBVWkRucENYR2dBdw?oc=5",
+      "published": "2026-12-02T08:02:00+00:00"
     },
     {
-      "category": "地缘冲突",
-      "title": "Holiday shoppers face potentially record - breaking toy price increases : Here how much",
-      "source": "fox5atlanta.com",
-      "url": "https://www.fox5atlanta.com/news/holiday-shoppers-record-increase-price-toys-how-much",
-      "published": "2026-12-01T03:30:00+00:00"
+      "category": "科技产业链",
+      "title": "WSTS秋季预测：2026年全球半导体市场规模达1.8万亿美元，2027年冲击2.6万亿美元 - 电子工程专辑EE Times China",
+      "source": "电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zV1Z4ZHpxVkZTWFNaN2l0V2JuWWpSUm9oakkzX0R3SHp3SkJJdldPNmxuOHU4SDRQUGQ0LUo4RDdsUk1yZ3FiWHB5SVUybW5BckpnVXJ3TkJZVGNR?oc=5",
+      "published": "2026-12-02T05:28:05+00:00"
     }
   ]
 }
