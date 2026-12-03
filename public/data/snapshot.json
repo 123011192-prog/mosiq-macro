@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -9,8 +9,8 @@
   },
   "core": {
     "baa10y": 1.56,
-    "baa10y_pct": 10.682731,
-    "curve_10y3m": 0.61,
+    "baa10y_pct": 10.694222,
+    "curve_10y3m": 0.74,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,21 +63,22 @@
     }
   ],
   "health": {
-    "data_asof": "2026-11-30",
-    "stale_count": 27,
+    "data_asof": "2026-12-01",
+    "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
-      "radar:credit",
       "radar:nonbank",
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india"
+      "regions:india",
+      "regions:brazil"
     ]
   },
   "regions": {
@@ -191,7 +192,7 @@
           "id": "bis_policy_cn",
           "name": "BIS 中国央行政策利率",
           "value": 3.0,
-          "date": "2026-10-01",
+          "date": "2026-11-01",
           "unit": "%",
           "signal": {
             "6m_change_pp": 0.0
@@ -252,7 +253,7 @@
         "growth": "neutral",
         "policy": "down",
         "credit": "up",
-        "market": "down",
+        "market": "neutral",
         "fx": "up"
       },
       "indicators": [
@@ -270,7 +271,7 @@
           "id": "bis_policy_jp",
           "name": "BIS 日本央行政策利率",
           "value": 1.25,
-          "date": "2026-10-01",
+          "date": "2026-11-01",
           "unit": "%",
           "signal": {
             "6m_change_pp": 0.5
@@ -289,11 +290,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 60355.85,
-          "date": "2026-12-01",
+          "value": 61609.9,
+          "date": "2026-12-03",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -16.6
+            "drawdown_pct": -14.86
           }
         },
         {
@@ -307,8 +308,8 @@
           }
         }
       ],
-      "light": "orange",
-      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
+      "light": "yellow",
+      "summary": "日本：增长平稳、信贷走强、市场平稳，区域黄灯",
       "degraded": [
         "oecd_bci_jp",
         "bis_spp_jp"
@@ -357,11 +358,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9883.19,
-          "date": "2026-12-01",
+          "value": 9626.8,
+          "date": "2026-12-02",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -32.47
+            "drawdown_pct": -34.22
           }
         },
         {
@@ -397,7 +398,7 @@
       "status": "ok",
       "cycle": {
         "growth": "up",
-        "policy": "neutral",
+        "policy": "down",
         "credit": "down",
         "market": "up",
         "fx": "neutral"
@@ -416,11 +417,11 @@
         {
           "id": "bis_policy_gb",
           "name": "BIS 英国央行政策利率",
-          "value": 3.75,
-          "date": "2026-10-01",
+          "value": 4.0,
+          "date": "2026-11-01",
           "unit": "%",
           "signal": {
-            "6m_change_pp": 0.0
+            "6m_change_pp": 0.25
           }
         },
         {
@@ -468,8 +469,8 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "英国：增长走强、信贷走弱、市场走强，区域黄灯",
+      "light": "orange",
+      "summary": "英国：增长走强、信贷走弱、市场走强，区域橙灯",
       "degraded": []
     },
     "canada": {
@@ -496,7 +497,7 @@
           "id": "bis_policy_ca",
           "name": "BIS 加拿大央行政策利率",
           "value": 2.5,
-          "date": "2026-10-01",
+          "date": "2026-11-01",
           "unit": "%",
           "signal": {
             "6m_change_pp": 0.25
@@ -686,12 +687,12 @@
       ]
     },
     "brazil": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
         "growth": "neutral",
         "policy": "up",
         "credit": "up",
-        "market": "up",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
@@ -709,7 +710,7 @@
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
           "value": 13.75,
-          "date": "2026-10-01",
+          "date": "2026-11-01",
           "unit": "%",
           "signal": {
             "6m_change_pp": -0.75
@@ -723,16 +724,6 @@
           "unit": "% GDP",
           "signal": {
             "4q_change_pp": 1.2
-          }
-        },
-        {
-          "id": "oecd_share_br",
-          "name": "OECD 巴西股价指数（Bovespa 代理）",
-          "value": 395.6927,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": 0.0
           }
         },
         {
@@ -761,8 +752,10 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
-      "degraded": []
+      "summary": "巴西：增长平稳、信贷走强、市场缺失，区域绿灯",
+      "degraded": [
+        "oecd_share_br"
+      ]
     }
   },
   "oil_watch": {
@@ -790,44 +783,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.93,
-      "date": "2026-11-30",
-      "change_20d_bp": 2.0,
+      "value": 5.06,
+      "date": "2026-12-01",
+      "change_20d_bp": 11.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.31,
-      "date": "2026-11-30",
-      "change_20d_bp": 3.0,
+      "value": 5.41,
+      "date": "2026-12-01",
+      "change_20d_bp": 9.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.74,
-      "date": "2026-11-30",
-      "change_20d_bp": 15.0,
+      "value": 4.84,
+      "date": "2026-12-01",
+      "change_20d_bp": 23.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 19.0,
-      "date": "2026-11-30"
+      "value_bp": 22.0,
+      "date": "2026-12-01"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 2.0,
-      "us30y_change_20d_bp": 3.0,
+      "us10y_change_20d_bp": 11.0,
+      "us30y_change_20d_bp": 9.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 5.06,
-        "date": "2026-12-01",
+        "value": 5.07,
+        "date": "2026-12-02",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.41,
-        "date": "2026-12-01",
+        "value": 5.42,
+        "date": "2026-12-02",
         "source": "tushare"
       }
     }
@@ -850,25 +843,25 @@
   },
   "world_brief": [
     {
-      "category": "科技产业链",
-      "title": "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水” - 第一财经",
-      "source": "第一财经",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WWnJkT3NJc3R5WXdLVkNwTzFYNjlRVmlPOGlYbG14V2Zpb2szMGxpckIwektrZngySndkLXlObDlUTWJhLW9fUk1GNXp0V0hw?oc=5",
-      "published": "2026-12-02T08:51:47+00:00"
-    },
-    {
       "category": "货币政策",
-      "title": "美联储具备加息条件 按模型算，联邦基金利率应该在 5%，不是现在的 - 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQUV1VXpSZlF3cV9acWpPc0FtTUc5WEhsbjhfcFdjX0x2elJFZTlELVV4M3ZsT0hIY1BlUUJPTGhCNExRbDNWWG9YVGNIcktEQjR2Q0g4WFBVWkRucENYR2dBdw?oc=5",
-      "published": "2026-12-02T08:02:00+00:00"
+      "title": "Asian Market Rebound Battles Into Sixth Day as Nvidia and Fed Loom Large",
+      "source": "english.kontan.co.id",
+      "url": "https://english.kontan.co.id/news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
+      "published": "2026-12-03T02:30:00+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "WSTS秋季预测：2026年全球半导体市场规模达1.8万亿美元，2027年冲击2.6万亿美元 - 电子工程专辑EE Times China",
-      "source": "电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zV1Z4ZHpxVkZTWFNaN2l0V2JuWWpSUm9oakkzX0R3SHp3SkJJdldPNmxuOHU4SDRQUGQ0LUo4RDdsUk1yZ3FiWHB5SVUybW5BckpnVXJ3TkJZVGNR?oc=5",
-      "published": "2026-12-02T05:28:05+00:00"
+      "title": "Chip design companies face long road to volume sales",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/tech/technology/chip-design-companies-face-long-road-to-volume-sales/articleshow/136384004.cms",
+      "published": "2026-12-03T01:30:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "OCI signs W806b polysilicon supply deal with SK Siltron",
+      "source": "koreaherald.com",
+      "url": "https://www.koreaherald.com/article/10956865",
+      "published": "2026-12-02T06:30:00+00:00"
     }
   ]
 }
