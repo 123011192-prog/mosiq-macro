@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -63,10 +63,11 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-02",
+    "data_asof": "2026-12-03",
     "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -76,7 +77,8 @@
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india"
+      "regions:india",
+      "regions:brazil"
     ]
   },
   "regions": {
@@ -251,7 +253,7 @@
         "growth": "neutral",
         "policy": "down",
         "credit": "up",
-        "market": "neutral",
+        "market": "down",
         "fx": "up"
       },
       "indicators": [
@@ -288,11 +290,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 61609.9,
-          "date": "2026-12-03",
+          "value": 59944.73,
+          "date": "2026-12-04",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -14.86
+            "drawdown_pct": -17.16
           }
         },
         {
@@ -306,8 +308,8 @@
           }
         }
       ],
-      "light": "yellow",
-      "summary": "日本：增长平稳、信贷走强、市场平稳，区域黄灯",
+      "light": "orange",
+      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
       "degraded": [
         "oecd_bci_jp",
         "bis_spp_jp"
@@ -685,12 +687,12 @@
       ]
     },
     "brazil": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
         "growth": "neutral",
         "policy": "up",
         "credit": "up",
-        "market": "up",
+        "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
@@ -725,16 +727,6 @@
           }
         },
         {
-          "id": "oecd_share_br",
-          "name": "OECD 巴西股价指数（Bovespa 代理）",
-          "value": 395.6927,
-          "date": "2026-10-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": 0.0
-          }
-        },
-        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -760,8 +752,10 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
-      "degraded": []
+      "summary": "巴西：增长平稳、信贷走强、市场缺失，区域绿灯",
+      "degraded": [
+        "oecd_share_br"
+      ]
     }
   },
   "oil_watch": {
@@ -791,19 +785,19 @@
     "us10y": {
       "value": 5.07,
       "date": "2026-12-02",
-      "change_20d_bp": 17.0,
+      "change_20d_bp": 23.0,
       "source": "fred"
     },
     "us30y": {
       "value": 5.42,
       "date": "2026-12-02",
-      "change_20d_bp": 14.0,
+      "change_20d_bp": 17.0,
       "source": "fred"
     },
     "us02y": {
       "value": 4.86,
       "date": "2026-12-02",
-      "change_20d_bp": 28.0,
+      "change_20d_bp": 40.0,
       "source": "fred"
     },
     "spread_2s10s": {
@@ -813,8 +807,8 @@
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 17.0,
-      "us30y_change_20d_bp": 14.0,
+      "us10y_change_20d_bp": 23.0,
+      "us30y_change_20d_bp": 17.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -850,24 +844,24 @@
   "world_brief": [
     {
       "category": "货币政策",
-      "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
-      "source": "jagranjosh.com",
-      "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
-      "published": "2026-12-04T06:30:00+00:00"
+      "title": "加息到4%仅是开始？揭开美联储“零实际利率”陷阱：华尔街得小心！ - 财联社",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuRDk2VG51UVV4cUZUT0FEeVZuV3BodE9uOVM4VEZPamNVLUNWYUtqUDhHMGVxcG8zVTM4Qk16UTVwOURhMDdEMQ?oc=5",
+      "published": "2026-12-04T18:29:59+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "韩国电力、半导体对美投资步伐会否加快……特朗普签署BAAJA法案 - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92R1hWakNyYW13S1g1dXZVTzFxTnJYOHJWSmw0RUgzZHN6QnpVNEVYSTRfSFVrZ1JobkxNVmNTVjh1NWtHS0xnMjJtU2FKSGJDX25V?oc=5",
+      "published": "2026-12-04T10:45:20+00:00"
     },
     {
       "category": "货币政策",
-      "title": "RBI Hikes Repo Rate by 50 Basis Points : Key Highlights , Inflation and Home Loan EMI Impact",
-      "source": "indiainfoline.com",
-      "url": "https://www.indiainfoline.com/news/economy/rbi-hikes-repo-rate-by-50-basis-points-key-highlights-inflation-and-home-loan-emi-impact",
-      "published": "2026-12-04T06:30:00+00:00"
-    },
-    {
-      "category": "地缘冲突",
-      "title": "Bessent Says Manufacturers Can Absorb a Substantial Share of Tariffs Through Lower Margins",
-      "source": "econotimes.com",
-      "url": "https://econotimes.com/Bessent-Says-Manufacturers-Can-Absorb-a-Substantial-Share-of-Tariffs-Through-Lower-Margins-1783201",
-      "published": "2026-12-04T06:30:00+00:00"
+      "title": "加拿大元：利率决议或带来兑美元上行风险 - 道明证券 - www.tmgm.com",
+      "source": "www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkdUSGg1WXlHNVdWWXE0R2NuZGZOV2s4RHJ0SWtFWktKRy04UkljSEdwbW5ySnN6NUtiRHBxT2FqemJwZ1E2SWtLV2JaWHRWbE42eUlnbm9lWnFCZVNwWmg5LUlhMUxlVkgyUGNqS2p3bDBKMFgydTN1YTB3bktBUmpzRXhURHBOOE4zODJ0aXRrNjdxOVJ3Mms2SGdyS1VaMTBSck9sVXR5ODRwSDFnNGFFUFVzM1g2NkhuX1ZuSFBnMno4RFlNdFF2eFlfLVBwRmVpR1Nha3k3TS1Pb2FRZ1hZQQ?oc=5",
+      "published": "2026-12-04T09:30:18+00:00"
     }
   ]
 }
