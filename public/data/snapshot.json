@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -8,8 +8,8 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.56,
-    "baa10y_pct": 10.694222,
+    "baa10y": 1.55,
+    "baa10y_pct": 9.911717,
     "curve_10y3m": 0.74,
     "curve_inverted": false
   },
@@ -63,11 +63,10 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-01",
+    "data_asof": "2026-12-02",
     "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -77,8 +76,7 @@
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india",
-      "regions:brazil"
+      "regions:india"
     ]
   },
   "regions": {
@@ -358,11 +356,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9626.8,
-          "date": "2026-12-02",
+          "value": 10002.29,
+          "date": "2026-12-03",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -34.22
+            "drawdown_pct": -31.65
           }
         },
         {
@@ -687,12 +685,12 @@
       ]
     },
     "brazil": {
-      "status": "degraded",
+      "status": "ok",
       "cycle": {
         "growth": "neutral",
         "policy": "up",
         "credit": "up",
-        "market": "degraded",
+        "market": "up",
         "fx": "neutral"
       },
       "indicators": [
@@ -727,6 +725,16 @@
           }
         },
         {
+          "id": "oecd_share_br",
+          "name": "OECD 巴西股价指数（Bovespa 代理）",
+          "value": 395.6927,
+          "date": "2026-10-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": 0.0
+          }
+        },
+        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -752,10 +760,8 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长平稳、信贷走强、市场缺失，区域绿灯",
-      "degraded": [
-        "oecd_share_br"
-      ]
+      "summary": "巴西：增长平稳、信贷走强、市场走强，区域绿灯",
+      "degraded": []
     }
   },
   "oil_watch": {
@@ -783,44 +789,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 5.06,
-      "date": "2026-12-01",
-      "change_20d_bp": 11.0,
+      "value": 5.07,
+      "date": "2026-12-02",
+      "change_20d_bp": 17.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.41,
-      "date": "2026-12-01",
-      "change_20d_bp": 9.0,
+      "value": 5.42,
+      "date": "2026-12-02",
+      "change_20d_bp": 14.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.84,
-      "date": "2026-12-01",
-      "change_20d_bp": 23.0,
+      "value": 4.86,
+      "date": "2026-12-02",
+      "change_20d_bp": 28.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 22.0,
-      "date": "2026-12-01"
+      "value_bp": 21.0,
+      "date": "2026-12-02"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 11.0,
-      "us30y_change_20d_bp": 9.0,
+      "us10y_change_20d_bp": 17.0,
+      "us30y_change_20d_bp": 14.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 5.07,
-        "date": "2026-12-02",
+        "value": 5.08,
+        "date": "2026-12-03",
         "source": "tushare"
       },
       "us30y": {
         "value": 5.42,
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "source": "tushare"
       }
     }
@@ -844,24 +850,24 @@
   "world_brief": [
     {
       "category": "货币政策",
-      "title": "Asian Market Rebound Battles Into Sixth Day as Nvidia and Fed Loom Large",
-      "source": "english.kontan.co.id",
-      "url": "https://english.kontan.co.id/news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
-      "published": "2026-12-03T02:30:00+00:00"
+      "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
+      "source": "jagranjosh.com",
+      "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
+      "published": "2026-12-04T06:30:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "Chip design companies face long road to volume sales",
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/tech/technology/chip-design-companies-face-long-road-to-volume-sales/articleshow/136384004.cms",
-      "published": "2026-12-03T01:30:00+00:00"
+      "category": "货币政策",
+      "title": "RBI Hikes Repo Rate by 50 Basis Points : Key Highlights , Inflation and Home Loan EMI Impact",
+      "source": "indiainfoline.com",
+      "url": "https://www.indiainfoline.com/news/economy/rbi-hikes-repo-rate-by-50-basis-points-key-highlights-inflation-and-home-loan-emi-impact",
+      "published": "2026-12-04T06:30:00+00:00"
     },
     {
       "category": "地缘冲突",
-      "title": "OCI signs W806b polysilicon supply deal with SK Siltron",
-      "source": "koreaherald.com",
-      "url": "https://www.koreaherald.com/article/10956865",
-      "published": "2026-12-02T06:30:00+00:00"
+      "title": "Bessent Says Manufacturers Can Absorb a Substantial Share of Tariffs Through Lower Margins",
+      "source": "econotimes.com",
+      "url": "https://econotimes.com/Bessent-Says-Manufacturers-Can-Absorb-a-Substantial-Share-of-Tariffs-Through-Lower-Margins-1783201",
+      "published": "2026-12-04T06:30:00+00:00"
     }
   ]
 }
