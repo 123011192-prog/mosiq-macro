@@ -361,11 +361,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 10002.29,
-          "date": "2026-12-03",
+          "value": 9362.48,
+          "date": "2026-12-04",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -31.65
+            "drawdown_pct": -36.03
           }
         },
         {
@@ -832,24 +832,24 @@
   "world_brief": [
     {
       "category": "货币政策",
-      "title": "美国利率前景牵动金价 黄金期货下周料承压 - e南洋",
-      "source": "e南洋",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pcmVWYUdOTDF1Zlplb1NEU29Kb1hWWXJhTUpFc043Y2ZNZ2ZpTGVQSUJkdWdxc19FdWFrWGNEOF9zeUE1T0ZsWWtFR1FKVXFSQjRveGpjWnJnWkRLaXdwYlRyWQ?oc=5",
-      "published": "2026-12-05T03:08:42+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "特朗普：美联储必须降低利率 - 电子工程专辑EE Times China",
-      "source": "电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWmYyUTZCRUlHMUM3MHJmeERNQXptOTJVVTZHVkVFX0NicThUNDZUbVdUTmZvYnFDUHJPN3M1UkJYSnVNcWVYdTZVWC1POVVEbzcw?oc=5",
-      "published": "2026-12-04T23:26:00+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "美联储利率前景将考验美股脆弱的反弹势头 - TradingView",
+      "title": "下周宏观展望：美联储领衔全球央行年底“扎堆”议息，CPI或揭露核心通胀压力 - TradingView",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KUl9BeF9nT19OdnAyblczOU1oTURiZ0NKSHplN241djBDbmRHRFhCZEZBamswRU0xNVhxVzBxNTdaUWctX0x5WmxYVnk5Y1FMc1RmRXhWVS1KMkpnZTVuZXl6dmVWOE5lYW10dTVKV3lEOTljUTh4Vg?oc=5",
-      "published": "2026-12-04T21:13:59+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13VDFGUW9IOEVZVGZEX3lUNlJrMjNpc010NUwwWnZMZGptOUFFNXBSYVZmY3NaNHVDYUxtU0FxYmVuT3BhMkZMZDFXdUtZVm1wYXFlYUdSQVVTTzBSaW1wMzJtcnFrUQ?oc=5",
+      "published": "2026-12-05T12:22:37+00:00"
+    },
+    {
+      "category": "货币政策",
+      "title": "特朗普：美联储必须降低利率 - 21财经",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWk9tWHV1WVlWLXYtMzBQLXJCclR4TUx2cnVDQ1YwQXVmSDBKU2hzUXpCZU0yMl9wcW95eDF6QmFUVVpoYXRTUm1yOHM3Q0dTdTVKblFuMEVPTXRRTko5YWNoa0x1WlpkS3NrMXhKMFpfYXVvUlVxb1ZrMWJVQWtRRmVvSnJjR09rSlRWOFNNTQ?oc=5",
+      "published": "2026-12-05T08:34:00+00:00"
+    },
+    {
+      "category": "货币政策",
+      "title": "突然！美联储加息，大变数！ - 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16YXNKYy1pZkhNdUNJWXotdS1lWkh1eHFsenBZQ0d2MmV6VzhKSER3Q0NjYThGZWpGaU9pZDcxWmlSRENuVF96S2Y5ZWl3bU5xaDdvSkF0OG5VTXJwTnFDcQ?oc=5",
+      "published": "2026-12-05T08:20:43+00:00"
     }
   ]
 }
