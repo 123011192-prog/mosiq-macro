@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.52,
-    "baa10y_pct": 7.687676,
+    "baa10y_pct": 7.690763,
     "curve_10y3m": 0.74,
     "curve_inverted": false
   },
@@ -67,9 +67,8 @@
     "stale_count": 25,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_cli_br",
+      "refresh:oecd:oecd_bci_in",
       "refresh:oecd:oecd_bci_br",
-      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -127,11 +126,11 @@
         {
           "id": "oecd_share_ea20",
           "name": "OECD 欧元区股价指数（STOXX 代理）",
-          "value": 182.7922,
-          "date": "2026-10-01",
+          "value": 183.7567,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -4.54
+            "drawdown_pct": -4.03
           }
         },
         {
@@ -213,11 +212,11 @@
         {
           "id": "oecd_share_cn",
           "name": "OECD 中国股价指数（A 股代理）",
-          "value": 101.3747,
-          "date": "2026-10-01",
+          "value": 97.626,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -9.63
+            "drawdown_pct": -12.97
           }
         },
         {
@@ -255,7 +254,7 @@
         "growth": "neutral",
         "policy": "down",
         "credit": "up",
-        "market": "down",
+        "market": "degraded",
         "fx": "up"
       },
       "indicators": [
@@ -290,16 +289,6 @@
           }
         },
         {
-          "id": "fred_nikkei225",
-          "name": "日经 225 指数",
-          "value": 59944.73,
-          "date": "2026-12-04",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -17.16
-          }
-        },
-        {
           "id": "bis_eer_jp",
           "name": "BIS 日元名义有效汇率",
           "value": 69.25,
@@ -310,9 +299,10 @@
           }
         }
       ],
-      "light": "orange",
-      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
+      "light": "yellow",
+      "summary": "日本：增长平稳、信贷走强、市场缺失，区域黄灯",
       "degraded": [
+        "fred_nikkei225",
         "oecd_bci_jp",
         "bis_spp_jp"
       ]
@@ -358,13 +348,13 @@
           }
         },
         {
-          "id": "fred_sox",
+          "id": "oecd_share_kr",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9362.48,
-          "date": "2026-12-04",
+          "value": 256.4366,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -36.03
+            "drawdown_pct": -39.21
           }
         },
         {
@@ -439,11 +429,11 @@
         {
           "id": "oecd_share_gb",
           "name": "OECD 英国股价指数（富时代理）",
-          "value": 161.5613,
-          "date": "2026-10-01",
+          "value": 161.8311,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -1.55
+            "drawdown_pct": -1.39
           }
         },
         {
@@ -518,11 +508,11 @@
         {
           "id": "oecd_share_ca",
           "name": "OECD 加拿大股价指数（TSX 代理）",
-          "value": 249.6663,
-          "date": "2026-10-01",
+          "value": 245.6212,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -1.77
+            "drawdown_pct": -3.36
           }
         },
         {
@@ -592,11 +582,11 @@
         {
           "id": "oecd_share_au",
           "name": "OECD 澳大利亚股价指数（ASX 代理）",
-          "value": 159.7534,
-          "date": "2026-10-01",
+          "value": 161.9492,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -3.96
+            "drawdown_pct": -2.64
           }
         },
         {
@@ -629,7 +619,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "neutral",
+        "market": "up",
         "fx": "neutral"
       },
       "indicators": [
@@ -656,11 +646,11 @@
         {
           "id": "oecd_share_in",
           "name": "OECD 印度股价指数（NIFTY 代理）",
-          "value": 267.4428,
-          "date": "2026-10-01",
+          "value": 298.1671,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -13.99
+            "drawdown_pct": -4.11
           }
         },
         {
@@ -682,7 +672,7 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场平稳，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
       "degraded": [
         "bis_policy_in",
         "oecd_bci_in"
@@ -691,13 +681,23 @@
     "brazil": {
       "status": "degraded",
       "cycle": {
-        "growth": "degraded",
+        "growth": "neutral",
         "policy": "up",
         "credit": "up",
-        "market": "degraded",
+        "market": "neutral",
         "fx": "neutral"
       },
       "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.4283,
+          "date": "2026-10-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.028
+          }
+        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -719,6 +719,16 @@
           }
         },
         {
+          "id": "oecd_share_br",
+          "name": "OECD 巴西股价指数（Bovespa 代理）",
+          "value": 340.7273,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -13.89
+          }
+        },
+        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -737,10 +747,8 @@
         }
       ],
       "light": "green",
-      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域绿灯",
+      "summary": "巴西：增长平稳、信贷走强、市场平稳，区域绿灯",
       "degraded": [
-        "oecd_cli_br",
-        "oecd_share_br",
         "oecd_bci_br"
       ]
     }
@@ -830,25 +838,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "特朗普急了！直接喊话美联储：必须降息！ - 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2hqeVNOUUY0MndadnpubWRKWkFRdUVXN29zamM0WkxEenFSQlMta19SckJ1NVNKVnQxdzN1eFJXdGl6ZW1ZNXM5blIyZVJlSmRPSDNHRTNqcVBzQzRHUzBJX3ozOGhaZml1UkNzdmF5MDNhQnpTeU9UbnBuSnVjUXZncw?oc=5",
-      "published": "2026-12-06T23:25:27+00:00"
-    },
-    {
       "category": "科技产业链",
-      "title": "[早安股市]美国人工智能及半导体股暴跌，韩国综指守住5200点面临考验- 阿视亚经济 - 아시아경제",
+      "title": "韩国经济研究院：“预计明年经济增长率为3.9%……民间消费仅为2.2%”（综合） - 아시아경제",
       "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjWEV4bEhydUlqSkZvbmNMRTI2RTFEb2wwRlkyNHZfeGN6TF9kNFV1VDUxLV8zSkZxOUpRdV9nbjRTRVpjZ2tGZTlJME1PQjEtbFU4eTluR1JGeWNpakVWaHNvYWM?oc=5",
-      "published": "2026-12-06T23:11:05+00:00"
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wSkJYcGFyRjRTUmE3dGd3U3pxTllNVml6ZXRBeHFrMTJKR3ZHWTIxaU81cGdoUGNRbVJpR1ozT1BwbVlpb25yMnVKRGRqOEJXSURtVDM1bjJfQTdrWTB4dC02aUg?oc=5",
+      "published": "2026-12-07T03:41:00+00:00"
     },
     {
       "category": "货币政策",
-      "title": "新加坡房贷利率可能仍有上升空间，市场普遍预期美联储本周将加息 - The Straits Times",
-      "source": "The Straits Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOV9NX2prazNzVU5ycmpNYkhiMXBva2ZfTkJDeUpwak9nYmVXNlJNN3pzSVRGaHVWN0VfUVhmR3FiNjEtR2tsQ3JZcFBjNlBNb2JYU0ptbVNiX1Mya2ZuYkJuR3JpUTZSVWJYR2dZTnZvNHZxNnpUZnpLbUZ6cUVXVGFRRVRFUXV1RnNTdWoxdmlYQi1MUklEazREMUVITEFMeGUtdVVjTHRRUVF1VUpHS1FUX2tBSl93dUpsOE9EckhkX2ktREMtZVZzRHZ5WkNZcU9uLQ?oc=5",
-      "published": "2026-12-06T21:05:00+00:00"
+      "title": "特朗普再批美联储利率过高，要求大幅降息 - ThePaper.cn",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zOUhOZ2Z5ZGVnRk9sRkdtdUI5UEJqTHRWdXlVazl1bWppV3pBckI3VEFYSUhxalNlSGNsdEgzUTQyWW93VDhKZVlCWUZRekphanJ2VXdPWU82aVZsaGpmYw?oc=5",
+      "published": "2026-12-07T03:24:10+00:00"
+    },
+    {
+      "category": "货币政策",
+      "title": "ETF盘中资讯｜本周！美联储召开利率决议！有色领涨全市场，株冶集团涨停！有色ETF华宝（159876）资金关注度迅速升温！ - FX168财经",
+      "source": "FX168财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YRXNvMmR0OFBsc2xKOHo4Z084WDkzUEtwQng1Y29XcWR5M1RFQVFHQ3hkMWRFRHMxa2dfT2tZMzF2VUZyX0VZWTVsOGl3djF6S0d3?oc=5",
+      "published": "2026-12-07T02:54:32+00:00"
     }
   ]
 }
