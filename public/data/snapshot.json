@@ -8,8 +8,8 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.52,
-    "baa10y_pct": 7.690763,
+    "baa10y": 1.56,
+    "baa10y_pct": 10.803213,
     "curve_10y3m": 0.67,
     "curve_inverted": false
   },
@@ -64,34 +64,27 @@
   ],
   "health": {
     "data_asof": "2026-12-04",
-    "stale_count": 24,
+    "stale_count": 23,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:ecb:ecb_dfr",
-      "refresh:oecd:oecd_bci_in",
-      "refresh:oecd:oecd_share_in",
-      "refresh:oecd:oecd_cli_br",
-      "refresh:oecd:oecd_bci_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
       "radar:nonbank",
-      "regions:euro_area",
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india",
-      "regions:brazil"
+      "regions:india"
     ]
   },
   "regions": {
     "euro_area": {
-      "status": "degraded",
+      "status": "ok",
       "cycle": {
         "growth": "neutral",
-        "policy": "degraded",
+        "policy": "down",
         "credit": "neutral",
         "market": "up",
         "fx": "neutral"
@@ -105,6 +98,16 @@
           "unit": "指数",
           "signal": {
             "3m_change": 0.116
+          }
+        },
+        {
+          "id": "ecb_dfr",
+          "name": "ECB 存款便利利率",
+          "value": 2.5,
+          "date": "2026-09-16",
+          "unit": "%",
+          "signal": {
+            "6m_change_pp": 0.5
           }
         },
         {
@@ -159,11 +162,9 @@
           "unit": "指数"
         }
       ],
-      "light": "green",
-      "summary": "欧元区：增长平稳、信贷平稳、市场走强，区域绿灯",
-      "degraded": [
-        "ecb_dfr"
-      ]
+      "light": "yellow",
+      "summary": "欧元区：增长平稳、信贷平稳、市场走强，区域黄灯",
+      "degraded": []
     },
     "china": {
       "status": "ok",
@@ -353,13 +354,13 @@
           }
         },
         {
-          "id": "oecd_share_kr",
+          "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 256.4366,
-          "date": "2026-11-01",
+          "value": 8991.85,
+          "date": "2026-12-07",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -39.21
+            "drawdown_pct": -38.56
           }
         },
         {
@@ -624,7 +625,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "degraded",
+        "market": "up",
         "fx": "neutral"
       },
       "indicators": [
@@ -649,6 +650,16 @@
           }
         },
         {
+          "id": "oecd_share_in",
+          "name": "OECD 印度股价指数（NIFTY 代理）",
+          "value": 298.1671,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -4.11
+          }
+        },
+        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 80.95,
@@ -667,23 +678,32 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
       "degraded": [
         "bis_policy_in",
-        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
-      "status": "degraded",
+      "status": "ok",
       "cycle": {
-        "growth": "degraded",
+        "growth": "down",
         "policy": "up",
         "credit": "up",
         "market": "neutral",
         "fx": "neutral"
       },
       "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.1015,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.269
+          }
+        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -725,6 +745,13 @@
           }
         },
         {
+          "id": "oecd_bci_br",
+          "name": "OECD 巴西商业信心指数 BCI",
+          "value": 98.9069,
+          "date": "2026-11-01",
+          "unit": "指数"
+        },
+        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -732,12 +759,9 @@
           "unit": "指数"
         }
       ],
-      "light": "green",
-      "summary": "巴西：增长缺失、信贷走强、市场平稳，区域绿灯",
-      "degraded": [
-        "oecd_cli_br",
-        "oecd_bci_br"
-      ]
+      "light": "yellow",
+      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域黄灯",
+      "degraded": []
     }
   },
   "oil_watch": {
@@ -765,44 +789,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 5.08,
-      "date": "2026-12-03",
-      "change_20d_bp": 22.0,
+      "value": 5.01,
+      "date": "2026-12-04",
+      "change_20d_bp": 15.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.42,
-      "date": "2026-12-03",
-      "change_20d_bp": 16.0,
+      "value": 5.37,
+      "date": "2026-12-04",
+      "change_20d_bp": 11.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.86,
-      "date": "2026-12-03",
-      "change_20d_bp": 35.0,
+      "value": 4.79,
+      "date": "2026-12-04",
+      "change_20d_bp": 28.0,
       "source": "fred"
     },
     "spread_2s10s": {
       "value_bp": 22.0,
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 22.0,
-      "us30y_change_20d_bp": 16.0,
+      "us10y_change_20d_bp": 15.0,
+      "us30y_change_20d_bp": 11.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
         "value": 5.01,
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "source": "tushare"
       },
       "us30y": {
         "value": 5.37,
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "source": "tushare"
       }
     }
@@ -825,25 +849,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "美联储与英国央行利率决议临近，英镑重返1.3000关口 - www.tmgm.com",
-      "source": "www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRKQS1Nei1YRmp0dlFHcmxBUzd0YmVIMkJ1NmRRM1VPRG9vWWJEczV0VDdxbGpoNEtVZ0ViQVRCaTFvQXJjNGJiNDB6U285TkVreElvN0xCS1JlTGsyU0VhNTlGUXEyYTJORzktYTlfU2VjaUJSUTJPMXBDeV9iRWM5eHZKSER1cXZvWnJvbXI5VUxaYzhfYlY4RFlRc2lWV2RVYVZOa21IaXY5YklGbVhRUTRzWXZZMEJwRkJ5SjdWOF8xUl80Y3pn?oc=5",
-      "published": "2026-12-07T16:15:50+00:00"
+      "category": "科技产业链",
+      "title": "韩国10月经常项目顺差超500亿美元，全年有望达5000亿美元 - Korea.net",
+      "source": "Korea.net",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03azdZemhudjFXNjRlZGpPVFFpOENMcGh5Tl9qZGJSMkxfZ09ENXlNTUtKS2xkM3RkOWFkMC1XV0RVbTQyek9OMGZwX3BMbXU3WUlJMFlQNjl5Z1hRZW5ZRi1nSkV1cUdmWko2eThzVGhGczYt?oc=5",
+      "published": "2026-12-08T05:03:33+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "越南是韩国半导体产业的关键环节。 - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTdGeGl2SHlfVkN5MGlYT2pySzlUQXViUHpzaVFtbFVaVFJxWE5GRncycXpfMERzOTNWUExUdmZ1N1lkbzlSa01vMGRZT1I3eGJIMGs1NE9IX0NlaGNfWHdxRGhMVGVla2w5dWRYV3cza0hscVBpRGhwbG9NOGpFaDBGenpKcDhzSXBLa2dEcU8?oc=5",
+      "published": "2026-12-08T04:52:01+00:00"
     },
     {
       "category": "货币政策",
-      "title": "黄金上演冲高回落行情！金价痛失3800美元关口，本周两大重磅事件恐引爆市场 - FX168财经",
-      "source": "FX168财经",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSjBwUzVZZjJHaFpHZTFOaGlYTk5OaGtMV0VoWkJQanpRYU9ob1ZDSUpseVVHemdEOTVxN29tVGVsZGRTdXF5aEVGRDdjR0JOMEJGOGduOTZJZFVoY21BWGdYUEtoQVgyS09OcFgtUWc5S01zSGRuMXdvTTFVUzZHQ0NMVHg?oc=5",
-      "published": "2026-12-07T16:10:02+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "金价因美联储利率决议临近而走弱 - IDNFinancials",
-      "source": "IDNFinancials",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPYU40blRzcnVWUWJOLXFMNl9LbXlTSkZzcTRRd3JiRFBGODVkdUwzZC1ueFBSbWlvbEdBZ0xOVWVVNGpzWkh0eGphbHVGdGpaNUxhQWdIeGJvVmRYVlJ6dWMtMkJDMmRqYk1XVWFnV2tIVHVNVU9wMkVHSkNHVVAtNmxvUDNxSFZUY0dpbXd5VmRKRFN6SFl1ZElhWGNHZVFxOHhlNHRoWnlwampEWE90Y2N2Yl9lbm54dXRMUmwtaFZjSWdBSURpS3dMUURDT1htNjNHeFZNb21YbWVsYVZ0T0xHZW9aRWNCNkQxbVdYSFFaamFyaXNDczFoUHJHUnhVM1F4Y2paSDZmSzA?oc=5",
-      "published": "2026-12-07T16:00:00+00:00"
+      "title": "年末行情的最后一张牌，AEGET解读美联储决议 - www.me.news",
+      "source": "www.me.news",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5paWtxeXdNUUotNVcwcjZTTncyby1oZUdRY0VLMWJQRDQ2bHBXUHFZR3FEWGo0ZDR1Q0h5aWN6STY3VHFlMGhpTlo5MA?oc=5",
+      "published": "2026-12-08T04:19:33+00:00"
     }
   ]
 }
