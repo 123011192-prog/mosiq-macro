@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.56,
-    "baa10y_pct": 10.803213,
+    "baa10y_pct": 10.818948,
     "curve_10y3m": 0.64,
     "curve_inverted": false
   },
@@ -64,9 +64,12 @@
   ],
   "health": {
     "data_asof": "2026-12-07",
-    "stale_count": 26,
+    "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:ecb:ecb_m3_idx",
+      "refresh:ecb:ecb_loan_idx",
+      "refresh:oecd:oecd_cli_br",
       "refresh:oecd:oecd_bci_br",
       "refresh:oecd:oecd_share_br",
       "cycle:growth",
@@ -74,8 +77,8 @@
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
-      "radar:credit",
       "radar:nonbank",
+      "regions:euro_area",
       "regions:japan",
       "regions:canada",
       "regions:australia",
@@ -85,7 +88,7 @@
   },
   "regions": {
     "euro_area": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
         "growth": "neutral",
         "policy": "down",
@@ -150,25 +153,14 @@
           "value": 3.7,
           "date": "2026-11-01",
           "unit": "%"
-        },
-        {
-          "id": "ecb_m3_idx",
-          "name": "ECB M3 货币总量指数",
-          "value": 188.1632,
-          "date": "2026-10-01",
-          "unit": "指数"
-        },
-        {
-          "id": "ecb_loan_idx",
-          "name": "ECB 非金融企业贷款指数",
-          "value": 130.7153,
-          "date": "2026-10-01",
-          "unit": "指数"
         }
       ],
       "light": "yellow",
       "summary": "欧元区：增长平稳、信贷平稳、市场走强，区域黄灯",
-      "degraded": []
+      "degraded": [
+        "ecb_m3_idx",
+        "ecb_loan_idx"
+      ]
     },
     "china": {
       "status": "ok",
@@ -360,11 +352,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 8991.85,
-          "date": "2026-12-07",
+          "value": 8933.82,
+          "date": "2026-12-08",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -38.56
+            "drawdown_pct": -38.95
           }
         },
         {
@@ -691,23 +683,13 @@
     "brazil": {
       "status": "degraded",
       "cycle": {
-        "growth": "down",
+        "growth": "degraded",
         "policy": "up",
         "credit": "up",
         "market": "degraded",
         "fx": "neutral"
       },
       "indicators": [
-        {
-          "id": "oecd_cli_br",
-          "name": "OECD 巴西综合领先指标 CLI",
-          "value": 102.1015,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change": -0.269
-          }
-        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -746,9 +728,10 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "巴西：增长走弱、信贷走强、市场缺失，区域黄灯",
+      "light": "green",
+      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域绿灯",
       "degraded": [
+        "oecd_cli_br",
         "oecd_share_br",
         "oecd_bci_br"
       ]
@@ -811,12 +794,12 @@
     "latest_quotes": {
       "us10y": {
         "value": 5.01,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.37,
-        "date": "2026-12-07",
+        "value": 5.38,
+        "date": "2026-12-08",
         "source": "tushare"
       }
     }
@@ -840,24 +823,24 @@
   "world_brief": [
     {
       "category": "地缘冲突",
-      "title": "Press Release",
-      "source": "mining.com",
-      "url": "https://www.mining.com/press-release/?id=6b1812780582c09af64ccdbd",
-      "published": "2026-12-08T17:15:00+00:00"
+      "title": "Asian Markets Trade Mostly Lower",
+      "source": "rttnews.com",
+      "url": "https://www.rttnews.com/story.aspx?Id=3721581",
+      "published": "2026-12-09T06:30:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "Cyient Semiconductors , CG Semi in chip - testing tie - up - The HinduBusinessLine",
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/info-tech/cyient-semiconductors-cg-semi-in-chip-testing-tie-up/article71792449.ece",
-      "published": "2026-12-08T17:15:00+00:00"
+      "category": "货币政策",
+      "title": "RBI proposes stricter loan interest rate disclosure rules : Wants banks to disclose minimum , maximum and weighted interest rates on loan documents",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/wealth/borrow/rbi-proposes-stricter-loan-interest-rate-disclosure-rules-wants-banks-to-disclose-minimum-maximum-and-weighted-interest-rates-on-loan-documents/articleshow/136581542.cms",
+      "published": "2026-12-09T06:30:00+00:00"
     },
     {
       "category": "地缘冲突",
-      "title": "Top 100 Taiwan business groups achieve record assets , revenue amid AI boom",
-      "source": "taipeitimes.com",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869121",
-      "published": "2026-12-08T17:15:00+00:00"
+      "title": "Citi Kospi target for 2027 and top picks",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+      "published": "2026-12-09T06:30:00+00:00"
     }
   ]
 }
