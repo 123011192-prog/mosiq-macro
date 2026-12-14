@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.56,
-    "baa10y_pct": 10.879165,
+    "baa10y_pct": 10.883534,
     "curve_10y3m": 0.57,
     "curve_inverted": false
   },
@@ -67,8 +67,7 @@
     "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_bci_br",
-      "refresh:oecd:oecd_share_br",
+      "refresh:oecd:oecd_cli_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -254,7 +253,7 @@
         "growth": "neutral",
         "policy": "down",
         "credit": "up",
-        "market": "down",
+        "market": "degraded",
         "fx": "up"
       },
       "indicators": [
@@ -289,16 +288,6 @@
           }
         },
         {
-          "id": "fred_nikkei225",
-          "name": "日经 225 指数",
-          "value": 57564.61,
-          "date": "2026-12-11",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -20.45
-          }
-        },
-        {
           "id": "bis_eer_jp",
           "name": "BIS 日元名义有效汇率",
           "value": 69.25,
@@ -309,9 +298,10 @@
           }
         }
       ],
-      "light": "orange",
-      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
+      "light": "yellow",
+      "summary": "日本：增长平稳、信贷走强、市场缺失，区域黄灯",
       "degraded": [
+        "fred_nikkei225",
         "oecd_bci_jp",
         "bis_spp_jp"
       ]
@@ -339,11 +329,11 @@
         {
           "id": "bis_policy_kr",
           "name": "BIS 韩国央行政策利率",
-          "value": 3.0,
-          "date": "2026-10-01",
+          "value": 3.25,
+          "date": "2026-11-01",
           "unit": "%",
           "signal": {
-            "6m_change_pp": 0.5
+            "6m_change_pp": 0.75
           }
         },
         {
@@ -357,13 +347,13 @@
           }
         },
         {
-          "id": "fred_sox",
+          "id": "oecd_share_kr",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9167.84,
-          "date": "2026-12-11",
+          "value": 256.4366,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -37.36
+            "drawdown_pct": -39.21
           }
         },
         {
@@ -690,23 +680,13 @@
     "brazil": {
       "status": "degraded",
       "cycle": {
-        "growth": "down",
+        "growth": "degraded",
         "policy": "up",
         "credit": "up",
-        "market": "degraded",
+        "market": "neutral",
         "fx": "neutral"
       },
       "indicators": [
-        {
-          "id": "oecd_cli_br",
-          "name": "OECD 巴西综合领先指标 CLI",
-          "value": 102.1015,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change": -0.269
-          }
-        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -728,6 +708,16 @@
           }
         },
         {
+          "id": "oecd_share_br",
+          "name": "OECD 巴西股价指数（Bovespa 代理）",
+          "value": 340.7273,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -13.89
+          }
+        },
+        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 114.85,
@@ -738,6 +728,13 @@
           }
         },
         {
+          "id": "oecd_bci_br",
+          "name": "OECD 巴西商业信心指数 BCI",
+          "value": 98.9069,
+          "date": "2026-11-01",
+          "unit": "指数"
+        },
+        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -745,11 +742,10 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "巴西：增长走弱、信贷走强、市场缺失，区域黄灯",
+      "light": "green",
+      "summary": "巴西：增长缺失、信贷走强、市场平稳，区域绿灯",
       "degraded": [
-        "oecd_share_br",
-        "oecd_bci_br"
+        "oecd_cli_br"
       ]
     }
   },
@@ -838,25 +834,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "美联储加息虽挫金价 分析师大多预计来临一周金价回弹 - 联合早报",
-      "source": "联合早报",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BcHNEaUJwQWtYVUlLMGVOcGRJUktGdmlrbFRKLUJoVEY0OTRJN2JwYmVPZlVHRDkwMEZfRjlyTlp6LUlFZUtua1V3OVU5SlVkN01UWkozOXBkaG94b2NaU0JOeXVHSXlkUGZMdU5sMA?oc=5",
-      "published": "2026-12-13T16:01:00+00:00"
+      "category": "科技产业链",
+      "title": "三星拟向韩国AI芯片企业Rebellions投资约3000亿韩元 - 新浪网",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55SGF4dUNHMnp2dlY1RnFuUFlMMU5TNUhWYkJ0ZW8tMllOS0xCQ2hyMEhyeFNEdWUtU3RUS0UtYVpDQzBEWUtHM1k0V3NzWTlta1kzbzRsd3FoVUFjbm5CcUN2Zk1icDBVU1JpeF9RcEtQRlNuM1UzTzFhU3BhUQ?oc=5",
+      "published": "2026-12-14T09:22:13+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "美联储大消息！欧洲央行、日本央行、英国央行将发布！_综合资讯 - 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02YXZmajVERlhJb3lmeGJGX05OVlNkT1VVZXpjQ2JuMzE2Q1puQlhEOGpTTDU0ZkVkUVhtdnFLYTI0b2x6NS00UGlBOVU5bEsxWWZ4bzJuSkpJNFF6OTVKWkhVZm4?oc=5",
-      "published": "2026-12-13T11:57:03+00:00"
+      "category": "科技产业链",
+      "title": "面对美国施压要求投资半导体，李在明：“应由企业作出判断” - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzNGltOUNKUXdSRmVvRWRDWUI4aEg5bGo2TG8tcElnbHo4MHlMZmZaRDc4QWo1bGdwM1VHaGV1S2JmWVhpX29OdXQwV1lhOThacS1j?oc=5",
+      "published": "2026-12-14T08:39:22+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "美联储如期维持基准利率不变 两名票委主张加息25个基点 - 财联社",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KQ1JlQzltSC1hVkdDVVlFY3JfUWhfMXJvUUVPTURtd2RGdTV6dG45OEZmTWdoSUpweWZoVUozNTN1Um9UVlNVTA?oc=5",
-      "published": "2026-12-13T09:06:39+00:00"
+      "category": "科技产业链",
+      "title": "“拜登放任韩国半导体在华生产” - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yNVFfcV9qNHZZVldEQXJDVXJrMVFHa1J1blNFczFwR0oxVHZLTmh1R0haVm43bllpU0xyc0xYNUtjYXk4RHFvOGkyMXJHMzhCN1E?oc=5",
+      "published": "2026-12-14T08:28:27+00:00"
     }
   ]
 }
