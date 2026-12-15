@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -8,9 +8,9 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.56,
-    "baa10y_pct": 10.883534,
-    "curve_10y3m": 0.57,
+    "baa10y": 1.6,
+    "baa10y_pct": 14.016064,
+    "curve_10y3m": 0.51,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,11 +63,10 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-10",
-    "stale_count": 24,
+    "data_asof": "2026-12-11",
+    "stale_count": 23,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_cli_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -77,8 +76,7 @@
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india",
-      "regions:brazil"
+      "regions:india"
     ]
   },
   "regions": {
@@ -253,7 +251,7 @@
         "growth": "neutral",
         "policy": "down",
         "credit": "up",
-        "market": "degraded",
+        "market": "down",
         "fx": "up"
       },
       "indicators": [
@@ -288,6 +286,16 @@
           }
         },
         {
+          "id": "fred_nikkei225",
+          "name": "日经 225 指数",
+          "value": 58683.56,
+          "date": "2026-12-14",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -18.91
+          }
+        },
+        {
           "id": "bis_eer_jp",
           "name": "BIS 日元名义有效汇率",
           "value": 69.25,
@@ -298,10 +306,9 @@
           }
         }
       ],
-      "light": "yellow",
-      "summary": "日本：增长平稳、信贷走强、市场缺失，区域黄灯",
+      "light": "orange",
+      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
       "degraded": [
-        "fred_nikkei225",
         "oecd_bci_jp",
         "bis_spp_jp"
       ]
@@ -347,13 +354,13 @@
           }
         },
         {
-          "id": "oecd_share_kr",
+          "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 256.4366,
-          "date": "2026-11-01",
+          "value": 8886.08,
+          "date": "2026-12-14",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -39.21
+            "drawdown_pct": -39.28
           }
         },
         {
@@ -678,15 +685,25 @@
       ]
     },
     "brazil": {
-      "status": "degraded",
+      "status": "ok",
       "cycle": {
-        "growth": "degraded",
+        "growth": "down",
         "policy": "up",
         "credit": "up",
         "market": "neutral",
         "fx": "neutral"
       },
       "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.1015,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.269
+          }
+        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -742,11 +759,9 @@
           "unit": "指数"
         }
       ],
-      "light": "green",
-      "summary": "巴西：增长缺失、信贷走强、市场平稳，区域绿灯",
-      "degraded": [
-        "oecd_cli_br"
-      ]
+      "light": "yellow",
+      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域黄灯",
+      "degraded": []
     }
   },
   "oil_watch": {
@@ -774,44 +789,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.93,
-      "date": "2026-12-10",
-      "change_20d_bp": -17.0,
+      "value": 4.88,
+      "date": "2026-12-11",
+      "change_20d_bp": -27.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.3,
-      "date": "2026-12-10",
-      "change_20d_bp": -13.0,
+      "value": 5.26,
+      "date": "2026-12-11",
+      "change_20d_bp": -21.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.78,
-      "date": "2026-12-10",
-      "change_20d_bp": -8.0,
+      "value": 4.74,
+      "date": "2026-12-11",
+      "change_20d_bp": -14.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 15.0,
-      "date": "2026-12-10"
+      "value_bp": 14.0,
+      "date": "2026-12-11"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -17.0,
-      "us30y_change_20d_bp": -13.0,
+      "us10y_change_20d_bp": -27.0,
+      "us30y_change_20d_bp": -21.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.88,
-        "date": "2026-12-11",
+        "value": 4.86,
+        "date": "2026-12-14",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.26,
-        "date": "2026-12-11",
+        "value": 5.24,
+        "date": "2026-12-14",
         "source": "tushare"
       }
     }
@@ -835,24 +850,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "三星拟向韩国AI芯片企业Rebellions投资约3000亿韩元 - 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55SGF4dUNHMnp2dlY1RnFuUFlMMU5TNUhWYkJ0ZW8tMllOS0xCQ2hyMEhyeFNEdWUtU3RUS0UtYVpDQzBEWUtHM1k0V3NzWTlta1kzbzRsd3FoVUFjbm5CcUN2Zk1icDBVU1JpeF9RcEtQRlNuM1UzTzFhU3BhUQ?oc=5",
-      "published": "2026-12-14T09:22:13+00:00"
+      "title": "“人工智能、半导体投资情绪恶化”韩元汇率飙涨22韩元，突破1344韩元（更新） - 아시아경제",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83eHVrMkNGZGNpd1l4XzJacEl4MTdiS3YxbkpJODg1ZzVhdURDWHFsLUZseVZJeEhla21DV2QwTG44NnFFZmI3MG5Nc0tkWXpiZkYya1NFYzJwM1F5SFlhNEk0MFk?oc=5",
+      "published": "2026-12-15T08:41:48+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "面对美国施压要求投资半导体，李在明：“应由企业作出判断” - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzNGltOUNKUXdSRmVvRWRDWUI4aEg5bGo2TG8tcElnbHo4MHlMZmZaRDc4QWo1bGdwM1VHaGV1S2JmWVhpX29OdXQwV1lhOThacS1j?oc=5",
-      "published": "2026-12-14T08:39:22+00:00"
+      "title": "LG伊诺特将向半导体基板投资3万亿韩元- 阿视亚经济 - 아시아경제",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Vzd6VEs0M3h1anpZMjd2VUUzWW9HOHhLRUllM2pIMnZHamE0WXgxQ25DdERvZ2M5WjR6OXhKTDJmLWF0ZjQtRjUxWnUyb25oc3k1ZVp0aE9kd1duWF82S21nYzJDTjZtcUMwejluU0Vfc2NJQmcxMQ?oc=5",
+      "published": "2026-12-15T08:19:48+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "“拜登放任韩国半导体在华生产” - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yNVFfcV9qNHZZVldEQXJDVXJrMVFHa1J1blNFczFwR0oxVHZLTmh1R0haVm43bllpU0xyc0xYNUtjYXk4RHFvOGkyMXJHMzhCN1E?oc=5",
-      "published": "2026-12-14T08:28:27+00:00"
+      "title": "日韩股市同步收跌，韩国央行警示半导体繁荣推升通胀，小摩称AI基建支出明年或触顶 - Sohu",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1dJV2JoUktyV0NEZFVWMzZ2QzFWdEJRMkFCVUphb3BMZnYzRTJ0aVhxOXduSnNERmVVRTJnZlMtTmcyS0tfN3FGNGtWNjdDUFhtYTh6cXFCWWlLU0Nic0xmbUpGdU90Y2Vmd2tmcGtSaXpyeTNBWjM4U3pEQm11WUw5X19ObHRWWUJ5Sg?oc=5",
+      "published": "2026-12-15T06:41:00+00:00"
     }
   ]
 }
