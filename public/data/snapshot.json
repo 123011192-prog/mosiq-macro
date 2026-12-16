@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -10,7 +10,7 @@
   "core": {
     "baa10y": 1.62,
     "baa10y_pct": 15.515857,
-    "curve_10y3m": 0.47,
+    "curve_10y3m": 0.45,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,7 +63,7 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-14",
+    "data_asof": "2026-12-15",
     "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
@@ -288,11 +288,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 58198.21,
-          "date": "2026-12-15",
+          "value": 58033.11,
+          "date": "2026-12-16",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -19.58
+            "drawdown_pct": -19.81
           }
         },
         {
@@ -791,7 +791,7 @@
     "us10y": {
       "value": 4.86,
       "date": "2026-12-14",
-      "change_20d_bp": -26.0,
+      "change_20d_bp": -24.0,
       "source": "fred"
     },
     "us30y": {
@@ -803,7 +803,7 @@
     "us02y": {
       "value": 4.72,
       "date": "2026-12-14",
-      "change_20d_bp": -11.0,
+      "change_20d_bp": -8.0,
       "source": "fred"
     },
     "spread_2s10s": {
@@ -813,7 +813,7 @@
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -26.0,
+      "us10y_change_20d_bp": -24.0,
       "us30y_change_20d_bp": -22.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
@@ -850,24 +850,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "数千亿日元赴日建厂？SK海力士回应了 - Sohu",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEJ3dVdQdnpidkYxY3FjZGJQQXkwLUtqcl9WT2c0dUEzbnpUa3FtWi1FUVNScDJOWHYtck1TU2dBY2hPdG11Z0ZfT0xUWi00eTRHVkRmekFJTWphb1hRa1lUVU9vOFZPakNwWVNWSW1oUUc5TGdlNjZTV3JsWjlQZFlrNGhYenRfM1VlRQ?oc=5",
-      "published": "2026-12-16T02:06:01+00:00"
+      "title": "TSMC to invest $22 . 6 billion in semiconductor manufacturing campus in Texas",
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/tsmc-selects-texas-for-226-billion-semiconductor-manufacturing-campus/article71820871.ece",
+      "published": "2026-12-16T07:30:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "source": "2news.com",
+      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
+      "published": "2026-12-16T05:30:00+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "韩国电池设备制造商AXBIS进军半导体衬底设备市场_7x24快讯_新浪财经 - 手机新浪网",
-      "source": "手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rM1Z6ZTV3WG1fbUNOUndLUi1ORTBoemVFd0o2SDk4Nmh0ZF9aWjdjeXMzUHB3RUdhRjlrNUZYVmRGLTQ2d3dTVjZSbw?oc=5",
-      "published": "2026-12-16T01:21:12+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "韩国明年将向AI半导体投入4256亿韩元 启动K-Perf认证体系 - 디지털투데이",
-      "source": "디지털투데이",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlUTm5KWjI1OHdXS2otcnRvY2w0dTEzN1JmejJUUy1ld0dXTGhEQVR4b2kzMHVLWVpibFJkSUo4azNvcHF3UDdlM05GdU1mR2FwYi12bVVTOXRndU9wLTZiUUFON3dkUUZNcy1PRXVHOE5aeTI4Y2ozejVQa1BPY2JLaGVQOWFPRV95X2ZkT05ITldPdlJ2MmM1OEpTWFFHSHBaMENmdkNrd25HYk1rSXhyaXZGNGhSYmJta2RIelRrVTc1ZkhORDdiR0FOU1JrVlB6S2tVMA?oc=5",
-      "published": "2026-12-16T01:00:00+00:00"
+      "title": "TSMC picks Texas for new $22 . 6 billion chip campus , governor says",
+      "source": "aol.com",
+      "url": "https://www.aol.com/articles/tsmc-picks-texas-22-6-032253000.html",
+      "published": "2026-12-16T05:30:00+00:00"
     }
   ]
 }
