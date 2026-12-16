@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-15",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -8,9 +8,9 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.6,
-    "baa10y_pct": 14.016064,
-    "curve_10y3m": 0.51,
+    "baa10y": 1.62,
+    "baa10y_pct": 15.515857,
+    "curve_10y3m": 0.47,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,8 +63,8 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-11",
-    "stale_count": 23,
+    "data_asof": "2026-12-14",
+    "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
       "cycle:growth",
@@ -288,11 +288,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 58683.56,
-          "date": "2026-12-14",
+          "value": 58198.21,
+          "date": "2026-12-15",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -18.91
+            "drawdown_pct": -19.58
           }
         },
         {
@@ -356,11 +356,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 8886.08,
-          "date": "2026-12-14",
+          "value": 8840.19,
+          "date": "2026-12-15",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -39.28
+            "drawdown_pct": -39.59
           }
         },
         {
@@ -789,44 +789,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.88,
-      "date": "2026-12-11",
-      "change_20d_bp": -27.0,
+      "value": 4.86,
+      "date": "2026-12-14",
+      "change_20d_bp": -26.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.26,
-      "date": "2026-12-11",
-      "change_20d_bp": -21.0,
+      "value": 5.24,
+      "date": "2026-12-14",
+      "change_20d_bp": -22.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.74,
-      "date": "2026-12-11",
-      "change_20d_bp": -14.0,
+      "value": 4.72,
+      "date": "2026-12-14",
+      "change_20d_bp": -11.0,
       "source": "fred"
     },
     "spread_2s10s": {
       "value_bp": 14.0,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -27.0,
-      "us30y_change_20d_bp": -21.0,
+      "us10y_change_20d_bp": -26.0,
+      "us30y_change_20d_bp": -22.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.86,
-        "date": "2026-12-14",
+        "value": 4.84,
+        "date": "2026-12-15",
         "source": "tushare"
       },
       "us30y": {
         "value": 5.24,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "tushare"
       }
     }
@@ -850,24 +850,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "“人工智能、半导体投资情绪恶化”韩元汇率飙涨22韩元，突破1344韩元（更新） - 아시아경제",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83eHVrMkNGZGNpd1l4XzJacEl4MTdiS3YxbkpJODg1ZzVhdURDWHFsLUZseVZJeEhla21DV2QwTG44NnFFZmI3MG5Nc0tkWXpiZkYya1NFYzJwM1F5SFlhNEk0MFk?oc=5",
-      "published": "2026-12-15T08:41:48+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "LG伊诺特将向半导体基板投资3万亿韩元- 阿视亚经济 - 아시아경제",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Vzd6VEs0M3h1anpZMjd2VUUzWW9HOHhLRUllM2pIMnZHamE0WXgxQ25DdERvZ2M5WjR6OXhKTDJmLWF0ZjQtRjUxWnUyb25oc3k1ZVp0aE9kd1duWF82S21nYzJDTjZtcUMwejluU0Vfc2NJQmcxMQ?oc=5",
-      "published": "2026-12-15T08:19:48+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "日韩股市同步收跌，韩国央行警示半导体繁荣推升通胀，小摩称AI基建支出明年或触顶 - Sohu",
+      "title": "数千亿日元赴日建厂？SK海力士回应了 - Sohu",
       "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd1dJV2JoUktyV0NEZFVWMzZ2QzFWdEJRMkFCVUphb3BMZnYzRTJ0aVhxOXduSnNERmVVRTJnZlMtTmcyS0tfN3FGNGtWNjdDUFhtYTh6cXFCWWlLU0Nic0xmbUpGdU90Y2Vmd2tmcGtSaXpyeTNBWjM4U3pEQm11WUw5X19ObHRWWUJ5Sg?oc=5",
-      "published": "2026-12-15T06:41:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEJ3dVdQdnpidkYxY3FjZGJQQXkwLUtqcl9WT2c0dUEzbnpUa3FtWi1FUVNScDJOWHYtck1TU2dBY2hPdG11Z0ZfT0xUWi00eTRHVkRmekFJTWphb1hRa1lUVU9vOFZPakNwWVNWSW1oUUc5TGdlNjZTV3JsWjlQZFlrNGhYenRfM1VlRQ?oc=5",
+      "published": "2026-12-16T02:06:01+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "韩国电池设备制造商AXBIS进军半导体衬底设备市场_7x24快讯_新浪财经 - 手机新浪网",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rM1Z6ZTV3WG1fbUNOUndLUi1ORTBoemVFd0o2SDk4Nmh0ZF9aWjdjeXMzUHB3RUdhRjlrNUZYVmRGLTQ2d3dTVjZSbw?oc=5",
+      "published": "2026-12-16T01:21:12+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "韩国明年将向AI半导体投入4256亿韩元 启动K-Perf认证体系 - 디지털투데이",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQTlUTm5KWjI1OHdXS2otcnRvY2w0dTEzN1JmejJUUy1ld0dXTGhEQVR4b2kzMHVLWVpibFJkSUo4azNvcHF3UDdlM05GdU1mR2FwYi12bVVTOXRndU9wLTZiUUFON3dkUUZNcy1PRXVHOE5aeTI4Y2ozejVQa1BPY2JLaGVQOWFPRV95X2ZkT05ITldPdlJ2MmM1OEpTWFFHSHBaMENmdkNrd25HYk1rSXhyaXZGNGhSYmJta2RIelRrVTc1ZkhORDdiR0FOU1JrVlB6S2tVMA?oc=5",
+      "published": "2026-12-16T01:00:00+00:00"
     }
   ]
 }
