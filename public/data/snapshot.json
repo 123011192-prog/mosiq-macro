@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -10,7 +10,7 @@
   "core": {
     "baa10y": 1.65,
     "baa10y_pct": 18.218299,
-    "curve_10y3m": 0.45,
+    "curve_10y3m": 0.51,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,12 +63,10 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-15",
+    "data_asof": "2026-12-16",
     "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_bci_in",
-      "refresh:oecd:oecd_share_in",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -105,8 +103,8 @@
         {
           "id": "ecb_dfr",
           "name": "ECB 存款便利利率",
-          "value": 2.5,
-          "date": "2026-09-16",
+          "value": 2.75,
+          "date": "2026-12-23",
           "unit": "%",
           "signal": {
             "6m_change_pp": 0.5
@@ -290,11 +288,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 58033.11,
-          "date": "2026-12-16",
+          "value": 59765.96,
+          "date": "2026-12-17",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -19.81
+            "drawdown_pct": -17.41
           }
         },
         {
@@ -627,7 +625,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "degraded",
+        "market": "up",
         "fx": "up"
       },
       "indicators": [
@@ -652,6 +650,16 @@
           }
         },
         {
+          "id": "oecd_share_in",
+          "name": "OECD 印度股价指数（NIFTY 代理）",
+          "value": 298.1671,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -4.11
+          }
+        },
+        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 83.02,
@@ -670,10 +678,9 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
       "degraded": [
         "bis_policy_in",
-        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
@@ -782,32 +789,32 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.84,
-      "date": "2026-12-15",
-      "change_20d_bp": -26.0,
+      "value": 4.9,
+      "date": "2026-12-16",
+      "change_20d_bp": -17.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.24,
-      "date": "2026-12-15",
-      "change_20d_bp": -22.0,
+      "value": 5.3,
+      "date": "2026-12-16",
+      "change_20d_bp": -11.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.67,
-      "date": "2026-12-15",
-      "change_20d_bp": -13.0,
+      "value": 4.71,
+      "date": "2026-12-16",
+      "change_20d_bp": -9.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 17.0,
-      "date": "2026-12-15"
+      "value_bp": 19.0,
+      "date": "2026-12-16"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -26.0,
-      "us30y_change_20d_bp": -22.0,
+      "us10y_change_20d_bp": -17.0,
+      "us30y_change_20d_bp": -11.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -843,24 +850,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "美国半导体利好带来暖风，韩国综合股价指数难得连续两日上涨 - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VRVhCeU81SWV5OUdnX2M0SkhFOFZRRHFxMVNiZkF3RURRUlB4RjJxazJLTjN4dVVzdzBqM3hHeXpnM21Bc0U4RUxDc1ExZlE?oc=5",
-      "published": "2026-12-17T08:33:27+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "米歇尔·鲍曼：美联储利率走向将等待数据决定 - IDNFinancials",
-      "source": "IDNFinancials",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNa3BmLUxkd0tfNUtNdWFkMFhtc1AyYlk3QW9UWVFyZEJucjVweXBPY1NfVGJqcTlOdmVnSWdIUHhzT3NTcE5qSHlqTEY2VTN2bmJUbVhHMXJMQnRnRVVwcUFVb0RPR1QzdWtQaTRtclpSZENKNlJBU3k2N3lEODBJVGQ1X0tWNU1BQVpwR00xSEpCS2VLWXhCLV9FRmJsbXc1VlNLNFREQ01ZS0JaSTROc1VyOUIxQmo4Y3IydDVrNW45YmhHSVM5UEY5VzE0RVZESlktUHI1VlVTaU1MX0FOYW4yUkJfWUptaWhnSnRSTmMwdTA1RFVLVmYyTmJCVWR2cXduWU5IeV91MEVNYVRCek54ZVJkY0hhOFhONDd6S0lIdWJmci1ZOTRlT1ZzdGV6NXJRUW1pZ01ISTQ?oc=5",
-      "published": "2026-12-17T07:40:00+00:00"
+      "title": "举报半导体技术泄露的韩国人，在华获刑8年 - 朝鮮日報中文版",
+      "source": "朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjBPZGpTUVJmcDJYdTEycG1fcGY0cTlhbE8yMWVKU1lwdDItYU1TZFBhVGxzcUxXWl84dm5EMGtsNTRvX2hBdVltT1dVVVk1WGVTaWYtb3NUTWo1c1l6VGpBX2hOSkxhNHhIcGtMajBZYTBaRmZ6UGc1YVo4UXkxdHY3SmpJMHVKTThKdEZfSDZ4Zw?oc=5",
+      "published": "2026-12-17T20:20:09+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "【韩股收盘】 KOSPI指数重返5100点 半导体板块领涨 - 뉴스핌",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lVnlIZ0dFTjBBZXI1NzVOUzU2MVkwVW0zeU43b3VOeE9aUUQybGd3V1ZGS2Y2MzhoVGJqTFBuRVVqX1pzbGkwQnB2Y3ZqbF9KSUNQdU9hWm1WQlVQ?oc=5",
-      "published": "2026-12-17T07:28:00+00:00"
+      "title": "半导体撑起台湾近半经济成长？ 韩研究揭台韩产业依赖度差异 - DIGITIMES",
+      "source": "DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNjh3am5YVTBac01pYVFSZEhnNkYtSm9UWF9raTk4bkhCdWhnRGljVE1TWjVHU204VTdhekF2UTJBNjlvMnIxLWxVM3RQV24wcXByYUdRMXI2SVZ6SUFHbWMxWS1uSTVySDlLMWE3OWpzM3hMSFk4X0RZeWtzNEpsOXozNTdjejJxRDRvdjRUSEJMbkh0T19LNTg4QUk?oc=5",
+      "published": "2026-12-17T18:30:00+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "“今天韩国综合股价指数（KOSPI）为什么上涨？”……利好消息甚至压过了连续十个交易日抛售的外资 - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9McDNBanNDY0MyaVZzbEVjWkV5ZkJoVmlGMzVEek1sRVI2Z1lHbk1pRjd4TlgycnZGUmxOWjVqWEZodE02a2toRy1tRGRwMW8?oc=5",
+      "published": "2026-12-17T13:26:35+00:00"
     }
   ]
 }
