@@ -67,6 +67,8 @@
     "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_bci_in",
+      "refresh:oecd:oecd_share_in",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -87,7 +89,7 @@
         "policy": "down",
         "credit": "neutral",
         "market": "up",
-        "fx": "neutral"
+        "fx": "down"
       },
       "indicators": [
         {
@@ -133,11 +135,11 @@
         {
           "id": "bis_eer_eur",
           "name": "BIS 欧元名义有效汇率",
-          "value": 107.37,
-          "date": "2026-10-01",
+          "value": 106.73,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": -1.187
+            "3m_change_pct": -2.423
           }
         },
         {
@@ -162,8 +164,8 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "欧元区：增长平稳、信贷平稳、市场走强，区域黄灯",
+      "light": "orange",
+      "summary": "欧元区：增长平稳、信贷平稳、市场走强，区域橙灯",
       "degraded": []
     },
     "china": {
@@ -173,7 +175,7 @@
         "policy": "neutral",
         "credit": "neutral",
         "market": "neutral",
-        "fx": "neutral"
+        "fx": "up"
       },
       "indicators": [
         {
@@ -219,11 +221,11 @@
         {
           "id": "bis_eer_cn",
           "name": "BIS 人民币名义有效汇率",
-          "value": 115.12,
-          "date": "2026-10-01",
+          "value": 116.43,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": 0.726
+            "3m_change_pct": 2.899
           }
         },
         {
@@ -252,7 +254,7 @@
         "policy": "down",
         "credit": "up",
         "market": "down",
-        "fx": "up"
+        "fx": "neutral"
       },
       "indicators": [
         {
@@ -298,11 +300,11 @@
         {
           "id": "bis_eer_jp",
           "name": "BIS 日元名义有效汇率",
-          "value": 69.25,
-          "date": "2026-10-01",
+          "value": 69.1,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": 2.486
+            "3m_change_pct": 0.935
           }
         }
       ],
@@ -356,21 +358,21 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 8840.19,
-          "date": "2026-12-15",
+          "value": 9369.93,
+          "date": "2026-12-16",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -39.59
+            "drawdown_pct": -35.97
           }
         },
         {
           "id": "bis_eer_kr",
           "name": "BIS 韩元名义有效汇率",
-          "value": 94.26,
-          "date": "2026-10-01",
+          "value": 94.46,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": 11.326
+            "3m_change_pct": 5.956
           }
         },
         {
@@ -445,11 +447,11 @@
         {
           "id": "bis_eer_gb",
           "name": "BIS 英镑名义有效汇率",
-          "value": 112.07,
-          "date": "2026-10-01",
+          "value": 112.58,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": 0.295
+            "3m_change_pct": 0.518
           }
         },
         {
@@ -524,11 +526,11 @@
         {
           "id": "bis_eer_ca",
           "name": "BIS 加元名义有效汇率",
-          "value": 96.56,
-          "date": "2026-10-01",
+          "value": 96.53,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": -0.083
+            "3m_change_pct": -0.995
           }
         },
         {
@@ -552,7 +554,7 @@
         "policy": "down",
         "credit": "up",
         "market": "up",
-        "fx": "neutral"
+        "fx": "down"
       },
       "indicators": [
         {
@@ -598,11 +600,11 @@
         {
           "id": "bis_eer_au",
           "name": "BIS 澳元名义有效汇率",
-          "value": 106.09,
-          "date": "2026-10-01",
+          "value": 103.37,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": -0.132
+            "3m_change_pct": -3.519
           }
         },
         {
@@ -613,8 +615,8 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "澳大利亚：增长平稳、信贷走强、市场走强，区域黄灯",
+      "light": "orange",
+      "summary": "澳大利亚：增长平稳、信贷走强、市场走强，区域橙灯",
       "degraded": [
         "oecd_bci_au"
       ]
@@ -625,8 +627,8 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "up",
-        "fx": "neutral"
+        "market": "degraded",
+        "fx": "up"
       },
       "indicators": [
         {
@@ -650,23 +652,13 @@
           }
         },
         {
-          "id": "oecd_share_in",
-          "name": "OECD 印度股价指数（NIFTY 代理）",
-          "value": 298.1671,
-          "date": "2026-11-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -4.11
-          }
-        },
-        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
-          "value": 80.95,
-          "date": "2026-10-01",
+          "value": 83.02,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": -0.16
+            "3m_change_pct": 3.054
           }
         },
         {
@@ -678,9 +670,10 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
       "degraded": [
         "bis_policy_in",
+        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
@@ -691,7 +684,7 @@
         "policy": "up",
         "credit": "up",
         "market": "neutral",
-        "fx": "neutral"
+        "fx": "down"
       },
       "indicators": [
         {
@@ -737,11 +730,11 @@
         {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
-          "value": 114.85,
-          "date": "2026-10-01",
+          "value": 104.44,
+          "date": "2026-11-01",
           "unit": "指数",
           "signal": {
-            "3m_change_pct": 0.105
+            "3m_change_pct": -7.722
           }
         },
         {
@@ -759,8 +752,8 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域黄灯",
+      "light": "orange",
+      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域橙灯",
       "degraded": []
     }
   },
@@ -850,24 +843,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "举报半导体技术泄露的韩国人，在华获刑8年 - 朝鮮日報中文版",
-      "source": "朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjBPZGpTUVJmcDJYdTEycG1fcGY0cTlhbE8yMWVKU1lwdDItYU1TZFBhVGxzcUxXWl84dm5EMGtsNTRvX2hBdVltT1dVVVk1WGVTaWYtb3NUTWo1c1l6VGpBX2hOSkxhNHhIcGtMajBZYTBaRmZ6UGc1YVo4UXkxdHY3SmpJMHVKTThKdEZfSDZ4Zw?oc=5",
-      "published": "2026-12-17T02:29:38+00:00"
+      "title": "美国半导体利好带来暖风，韩国综合股价指数难得连续两日上涨 - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VRVhCeU81SWV5OUdnX2M0SkhFOFZRRHFxMVNiZkF3RURRUlB4RjJxazJLTjN4dVVzdzBqM3hHeXpnM21Bc0U4RUxDc1ExZlE?oc=5",
+      "published": "2026-12-17T08:33:27+00:00"
+    },
+    {
+      "category": "货币政策",
+      "title": "米歇尔·鲍曼：美联储利率走向将等待数据决定 - IDNFinancials",
+      "source": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNa3BmLUxkd0tfNUtNdWFkMFhtc1AyYlk3QW9UWVFyZEJucjVweXBPY1NfVGJqcTlOdmVnSWdIUHhzT3NTcE5qSHlqTEY2VTN2bmJUbVhHMXJMQnRnRVVwcUFVb0RPR1QzdWtQaTRtclpSZENKNlJBU3k2N3lEODBJVGQ1X0tWNU1BQVpwR00xSEpCS2VLWXhCLV9FRmJsbXc1VlNLNFREQ01ZS0JaSTROc1VyOUIxQmo4Y3IydDVrNW45YmhHSVM5UEY5VzE0RVZESlktUHI1VlVTaU1MX0FOYW4yUkJfWUptaWhnSnRSTmMwdTA1RFVLVmYyTmJCVWR2cXduWU5IeV91MEVNYVRCek54ZVJkY0hhOFhONDd6S0lIdWJmci1ZOTRlT1ZzdGV6NXJRUW1pZ01ISTQ?oc=5",
+      "published": "2026-12-17T07:40:00+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "受人工智能芯片推动，韩国出口额首次突破1万亿美元 - 재경일보",
-      "source": "재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPVElzUjJnbllDbkxvWDNYd2NUQ2p4SlhicEFUZXNrWGlDc1U5R3BRcTJsc0FTU2EwSmpNenJWSGUxb1p0VkNvbG00YzVnX3otem9XcjBxanM1MUtteEVlOGhB?oc=5",
-      "published": "2026-12-17T01:55:23+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "苹果、美光点燃反弹行情……韩国综指上涨2% - 아시아경제",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fNUtwSm1UMjBzcFVBakpVclA1Q0hGMUlESHM3ZEszU3hZMWFqc25lTkx0enhlWWNHeDVHWl80MzltMC1IUW1oUndBYmhfRFBzQWRNYWtwTGZMalk0THVjYkZncmQ?oc=5",
-      "published": "2026-12-17T01:27:54+00:00"
+      "title": "【韩股收盘】 KOSPI指数重返5100点 半导体板块领涨 - 뉴스핌",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lVnlIZ0dFTjBBZXI1NzVOUzU2MVkwVW0zeU43b3VOeE9aUUQybGd3V1ZGS2Y2MzhoVGJqTFBuRVVqX1pzbGkwQnB2Y3ZqbF9KSUNQdU9hWm1WQlVQ?oc=5",
+      "published": "2026-12-17T07:28:00+00:00"
     }
   ]
 }
