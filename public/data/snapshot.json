@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.65,
-    "baa10y_pct": 18.218299,
+    "baa10y_pct": 18.238363,
     "curve_10y3m": 0.51,
     "curve_inverted": false
   },
@@ -820,13 +820,13 @@
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.9,
-        "date": "2026-12-16",
+        "value": 4.99,
+        "date": "2026-12-17",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.3,
-        "date": "2026-12-16",
+        "value": 5.38,
+        "date": "2026-12-17",
         "source": "tushare"
       }
     }
@@ -850,24 +850,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
+      "title": "韩美首脑会谈前夕，三星电子将得州投资扩至最高1330亿美元，增建3座先进晶圆厂: 财经新闻 - 韩民族日报",
+      "source": "韩民族日报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80dzFoRlhIeXVQOUVWTF9XeUVjb2RjOWdPZVNCT1VOSm9JMkMzMHpPdi14ZW5FVVl0N3VOVVp1R19xUU9QX25GVngzWGpIUmtPZnR6Vkd2aWVJMXl2?oc=5",
+      "published": "2026-12-18T02:44:00+00:00"
+    },
+    {
+      "category": "科技产业链",
       "title": "举报半导体技术泄露的韩国人，在华获刑8年 - 朝鮮日報中文版",
       "source": "朝鮮日報中文版",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjBPZGpTUVJmcDJYdTEycG1fcGY0cTlhbE8yMWVKU1lwdDItYU1TZFBhVGxzcUxXWl84dm5EMGtsNTRvX2hBdVltT1dVVVk1WGVTaWYtb3NUTWo1c1l6VGpBX2hOSkxhNHhIcGtMajBZYTBaRmZ6UGc1YVo4UXkxdHY3SmpJMHVKTThKdEZfSDZ4Zw?oc=5",
-      "published": "2026-12-17T20:20:09+00:00"
+      "published": "2026-12-18T02:22:38+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "半导体撑起台湾近半经济成长？ 韩研究揭台韩产业依赖度差异 - DIGITIMES",
-      "source": "DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNjh3am5YVTBac01pYVFSZEhnNkYtSm9UWF9raTk4bkhCdWhnRGljVE1TWjVHU204VTdhekF2UTJBNjlvMnIxLWxVM3RQV24wcXByYUdRMXI2SVZ6SUFHbWMxWS1uSTVySDlLMWE3OWpzM3hMSFk4X0RZeWtzNEpsOXozNTdjejJxRDRvdjRUSEJMbkh0T19LNTg4QUk?oc=5",
-      "published": "2026-12-17T18:30:00+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "“今天韩国综合股价指数（KOSPI）为什么上涨？”……利好消息甚至压过了连续十个交易日抛售的外资 - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9McDNBanNDY0MyaVZzbEVjWkV5ZkJoVmlGMzVEek1sRVI2Z1lHbk1pRjd4TlgycnZGUmxOWjVqWEZodE02a2toRy1tRGRwMW8?oc=5",
-      "published": "2026-12-17T13:26:35+00:00"
+      "title": "[社论]在中国被判重刑的“半导体技术泄露举报人”，政府是否已全力应对？ - 아시아경제",
+      "source": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDeGJ6a2FvUjRSZ2FRWEZ1dFF3eTk2ZWw2NnVad2Fta2x6bEdQczVMMGVOVFhMeFJwQS1WZkhpVXE2VWNaYXlidERKWmw2cDREc0M0ZUJIMnJESVpUMm91VU9XWk4?oc=5",
+      "published": "2026-12-18T02:00:00+00:00"
     }
   ]
 }
