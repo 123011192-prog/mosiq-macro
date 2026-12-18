@@ -67,6 +67,11 @@
     "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
+      "refresh:oecd:oecd_bci_in",
+      "refresh:oecd:oecd_share_in",
+      "refresh:oecd:oecd_cli_br",
+      "refresh:oecd:oecd_bci_br",
+      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -76,7 +81,8 @@
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india"
+      "regions:india",
+      "regions:brazil"
     ]
   },
   "regions": {
@@ -356,11 +362,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9369.93,
-          "date": "2026-12-16",
+          "value": 10180.03,
+          "date": "2026-12-17",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -35.97
+            "drawdown_pct": -30.44
           }
         },
         {
@@ -625,7 +631,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "up",
+        "market": "degraded",
         "fx": "up"
       },
       "indicators": [
@@ -650,16 +656,6 @@
           }
         },
         {
-          "id": "oecd_share_in",
-          "name": "OECD 印度股价指数（NIFTY 代理）",
-          "value": 298.1671,
-          "date": "2026-11-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -4.11
-          }
-        },
-        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 83.02,
@@ -678,32 +674,23 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
       "degraded": [
         "bis_policy_in",
+        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
-        "growth": "down",
+        "growth": "degraded",
         "policy": "up",
         "credit": "up",
-        "market": "neutral",
+        "market": "degraded",
         "fx": "down"
       },
       "indicators": [
-        {
-          "id": "oecd_cli_br",
-          "name": "OECD 巴西综合领先指标 CLI",
-          "value": 102.1015,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change": -0.269
-          }
-        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -725,16 +712,6 @@
           }
         },
         {
-          "id": "oecd_share_br",
-          "name": "OECD 巴西股价指数（Bovespa 代理）",
-          "value": 340.7273,
-          "date": "2026-11-01",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -13.89
-          }
-        },
-        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 104.44,
@@ -745,13 +722,6 @@
           }
         },
         {
-          "id": "oecd_bci_br",
-          "name": "OECD 巴西商业信心指数 BCI",
-          "value": 98.9069,
-          "date": "2026-11-01",
-          "unit": "指数"
-        },
-        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -759,9 +729,13 @@
           "unit": "指数"
         }
       ],
-      "light": "orange",
-      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域橙灯",
-      "degraded": []
+      "light": "yellow",
+      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域黄灯",
+      "degraded": [
+        "oecd_cli_br",
+        "oecd_share_br",
+        "oecd_bci_br"
+      ]
     }
   },
   "oil_watch": {
@@ -850,24 +824,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "韩美首脑会谈前夕，三星电子将得州投资扩至最高1330亿美元，增建3座先进晶圆厂: 财经新闻 - 韩民族日报",
-      "source": "韩民族日报",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80dzFoRlhIeXVQOUVWTF9XeUVjb2RjOWdPZVNCT1VOSm9JMkMzMHpPdi14ZW5FVVl0N3VOVVp1R19xUU9QX25GVngzWGpIUmtPZnR6Vkd2aWVJMXl2?oc=5",
-      "published": "2026-12-18T02:44:00+00:00"
-    },
-    {
-      "category": "科技产业链",
       "title": "举报半导体技术泄露的韩国人，在华获刑8年 - 朝鮮日報中文版",
       "source": "朝鮮日報中文版",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjBPZGpTUVJmcDJYdTEycG1fcGY0cTlhbE8yMWVKU1lwdDItYU1TZFBhVGxzcUxXWl84dm5EMGtsNTRvX2hBdVltT1dVVVk1WGVTaWYtb3NUTWo1c1l6VGpBX2hOSkxhNHhIcGtMajBZYTBaRmZ6UGc1YVo4UXkxdHY3SmpJMHVKTThKdEZfSDZ4Zw?oc=5",
-      "published": "2026-12-18T02:22:38+00:00"
+      "published": "2026-12-18T11:27:51+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "[社论]在中国被判重刑的“半导体技术泄露举报人”，政府是否已全力应对？ - 아시아경제",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDeGJ6a2FvUjRSZ2FRWEZ1dFF3eTk2ZWw2NnVad2Fta2x6bEdQczVMMGVOVFhMeFJwQS1WZkhpVXE2VWNaYXlidERKWmw2cDREc0M0ZUJIMnJESVpUMm91VU9XWk4?oc=5",
-      "published": "2026-12-18T02:00:00+00:00"
+      "title": "中国自韩进口额近十年增近8% 半导体激增60% - 韩联社",
+      "source": "韩联社",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hQnUyUWhmVUQ2M1BjSW5pZmgxejh4MFRDYkF4MTBvU0tXUktCWmVnWU92ZHNvZHVEdkl4bUVzbUtyVm1lT21yZGplQTk2ZjgyaXVuczZtNEtvUQ?oc=5",
+      "published": "2026-12-18T07:21:57+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "安靠韩国松岛测试大楼竣工……明年启动量产 - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ici1PTGdHTFBjX2hkSHk4amdjVTkzcmlWZWlmSTE5Sml0QzFURUJjNnU5ZUp4N1QzMTA1RDhETlZHNXZCbE9POWtMSU9yS3ZkU1E?oc=5",
+      "published": "2026-12-18T07:01:23+00:00"
     }
   ]
 }
