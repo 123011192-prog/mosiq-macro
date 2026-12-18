@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -10,7 +10,7 @@
   "core": {
     "baa10y": 1.65,
     "baa10y_pct": 18.238363,
-    "curve_10y3m": 0.51,
+    "curve_10y3m": 0.59,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,15 +63,10 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-16",
+    "data_asof": "2026-12-17",
     "stale_count": 24,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_bci_in",
-      "refresh:oecd:oecd_share_in",
-      "refresh:oecd:oecd_cli_br",
-      "refresh:oecd:oecd_bci_br",
-      "refresh:oecd:oecd_share_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
@@ -81,8 +76,7 @@
       "regions:japan",
       "regions:canada",
       "regions:australia",
-      "regions:india",
-      "regions:brazil"
+      "regions:india"
     ]
   },
   "regions": {
@@ -294,11 +288,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 59765.96,
-          "date": "2026-12-17",
+          "value": 60482.35,
+          "date": "2026-12-18",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -17.41
+            "drawdown_pct": -16.42
           }
         },
         {
@@ -631,7 +625,7 @@
         "growth": "up",
         "policy": "degraded",
         "credit": "up",
-        "market": "degraded",
+        "market": "up",
         "fx": "up"
       },
       "indicators": [
@@ -656,6 +650,16 @@
           }
         },
         {
+          "id": "oecd_share_in",
+          "name": "OECD 印度股价指数（NIFTY 代理）",
+          "value": 298.1671,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -4.11
+          }
+        },
+        {
           "id": "bis_eer_in",
           "name": "BIS 印度卢比名义有效汇率",
           "value": 83.02,
@@ -674,23 +678,32 @@
         }
       ],
       "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场缺失，区域绿灯",
+      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
       "degraded": [
         "bis_policy_in",
-        "oecd_share_in",
         "oecd_bci_in"
       ]
     },
     "brazil": {
-      "status": "degraded",
+      "status": "ok",
       "cycle": {
-        "growth": "degraded",
+        "growth": "down",
         "policy": "up",
         "credit": "up",
-        "market": "degraded",
+        "market": "neutral",
         "fx": "down"
       },
       "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.1015,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.269
+          }
+        },
         {
           "id": "bis_policy_br",
           "name": "BIS 巴西央行政策利率",
@@ -712,6 +725,16 @@
           }
         },
         {
+          "id": "oecd_share_br",
+          "name": "OECD 巴西股价指数（Bovespa 代理）",
+          "value": 340.7273,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -13.89
+          }
+        },
+        {
           "id": "bis_eer_br",
           "name": "BIS 巴西雷亚尔名义有效汇率",
           "value": 104.44,
@@ -722,6 +745,13 @@
           }
         },
         {
+          "id": "oecd_bci_br",
+          "name": "OECD 巴西商业信心指数 BCI",
+          "value": 98.9069,
+          "date": "2026-11-01",
+          "unit": "指数"
+        },
+        {
           "id": "bis_spp_br",
           "name": "BIS 巴西住宅房价指数",
           "value": 225.3367,
@@ -729,13 +759,9 @@
           "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "巴西：增长缺失、信贷走强、市场缺失，区域黄灯",
-      "degraded": [
-        "oecd_cli_br",
-        "oecd_share_br",
-        "oecd_bci_br"
-      ]
+      "light": "orange",
+      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域橙灯",
+      "degraded": []
     }
   },
   "oil_watch": {
@@ -765,19 +791,19 @@
     "us10y": {
       "value": 4.9,
       "date": "2026-12-16",
-      "change_20d_bp": -17.0,
+      "change_20d_bp": -14.0,
       "source": "fred"
     },
     "us30y": {
       "value": 5.3,
       "date": "2026-12-16",
-      "change_20d_bp": -11.0,
+      "change_20d_bp": -10.0,
       "source": "fred"
     },
     "us02y": {
       "value": 4.71,
       "date": "2026-12-16",
-      "change_20d_bp": -9.0,
+      "change_20d_bp": -5.0,
       "source": "fred"
     },
     "spread_2s10s": {
@@ -787,8 +813,8 @@
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -17.0,
-      "us30y_change_20d_bp": -11.0,
+      "us10y_change_20d_bp": -14.0,
+      "us30y_change_20d_bp": -10.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -824,24 +850,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
-      "title": "举报半导体技术泄露的韩国人，在华获刑8年 - 朝鮮日報中文版",
-      "source": "朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjBPZGpTUVJmcDJYdTEycG1fcGY0cTlhbE8yMWVKU1lwdDItYU1TZFBhVGxzcUxXWl84dm5EMGtsNTRvX2hBdVltT1dVVVk1WGVTaWYtb3NUTWo1c1l6VGpBX2hOSkxhNHhIcGtMajBZYTBaRmZ6UGc1YVo4UXkxdHY3SmpJMHVKTThKdEZfSDZ4Zw?oc=5",
-      "published": "2026-12-18T11:27:51+00:00"
+      "title": "中韩半导体合作前景 - Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWFRmdEZLbkdhdWdCZFk0SkptTkFtQ1RaZ0liS3p5QW83U3d3ZXlLeWRFbTE2cnZfdzVpOVAxZ054X29sbVZoVElrTVdLdDBmbXpLeHNwTjZDX2M0SkE3ZVVaU0ZTaXNIS0ZvNXg4b1hBaERPX1FuVFkxSmV4NU8xNg?oc=5",
+      "published": "2026-12-18T16:43:56+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "中国自韩进口额近十年增近8% 半导体激增60% - 韩联社",
-      "source": "韩联社",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hQnUyUWhmVUQ2M1BjSW5pZmgxejh4MFRDYkF4MTBvU0tXUktCWmVnWU92ZHNvZHVEdkl4bUVzbUtyVm1lT21yZGplQTk2ZjgyaXVuczZtNEtvUQ?oc=5",
-      "published": "2026-12-18T07:21:57+00:00"
+      "category": "货币政策",
+      "title": "美联储威廉姆斯：AI热潮或将推动利率进一步上升 提供者 Investing.com - 英为财情 Investing.com",
+      "source": "英为财情 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyWElOano2X1N6Q1BBOHJHSVMzaVpfSzBQdFlEQnFDY29tTm5RR3JjR3Myd1B0QUJlSkZyeG0wTGkxOXZCakx4bVpYN3hibFJUR3Q0bFV0Y25zNHpfNXIwMjJsWUJUQlV5TjV1clk3aWQxN2s?oc=5",
+      "published": "2026-12-18T16:05:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "安靠韩国松岛测试大楼竣工……明年启动量产 - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ici1PTGdHTFBjX2hkSHk4amdjVTkzcmlWZWlmSTE5Sml0QzFURUJjNnU5ZUp4N1QzMTA1RDhETlZHNXZCbE9POWtMSU9yS3ZkU1E?oc=5",
-      "published": "2026-12-18T07:01:23+00:00"
+      "category": "货币政策",
+      "title": "美联储正在重新思考利率信号方式，“点阵图”可能被什么取代？ - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORTh5c1VEZUxTSWFCQ1N3by1PaEVKQ1YxTmpNa2NOMkxfV2pDdERTbFdWbDNaR201RXZrMFdqd3ZGWDBRMUg5MDJkSHJOdW5zLUVaR2tfTzQzNUxxbFJ1SlE0d0w5ZUlxOGJMZkJ3QWpfSFFLalFsaXdmTEZsYUhkejk4RU14Qk0?oc=5",
+      "published": "2026-12-18T15:47:21+00:00"
     }
   ]
 }
