@@ -8,8 +8,8 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.65,
-    "baa10y_pct": 18.238363,
+    "baa10y": 1.59,
+    "baa10y_pct": 13.342697,
     "curve_10y3m": 0.59,
     "curve_inverted": false
   },
@@ -814,13 +814,13 @@
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.99,
-        "date": "2026-12-17",
+        "value": 4.98,
+        "date": "2026-12-18",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.38,
-        "date": "2026-12-17",
+        "value": 5.37,
+        "date": "2026-12-18",
         "source": "tushare"
       }
     }
@@ -847,7 +847,14 @@
       "title": "举报半导体技术泄露的韩国人，在华获刑8年 - 朝鮮日報中文版",
       "source": "朝鮮日報中文版",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjBPZGpTUVJmcDJYdTEycG1fcGY0cTlhbE8yMWVKU1lwdDItYU1TZFBhVGxzcUxXWl84dm5EMGtsNTRvX2hBdVltT1dVVVk1WGVTaWYtb3NUTWo1c1l6VGpBX2hOSkxhNHhIcGtMajBZYTBaRmZ6UGc1YVo4UXkxdHY3SmpJMHVKTThKdEZfSDZ4Zw?oc=5",
-      "published": "2026-12-18T20:34:50+00:00"
+      "published": "2026-12-19T02:36:36+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "亚洲科技股“大撤退”：今年最拥挤的交易正在慢慢松开-yeeyi - yeeyi",
+      "source": "yeeyi",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JWjdhdW16UnhFZ0owU1ZFRWJLcGJrNmRTc1RzR0htZnpjRHo0MV9tVGNBN1ExWXhGNE5LOGdOUXUxYURXLUxmM0hyQ0c5MjBNZmJZc2xn?oc=5",
+      "published": "2026-12-18T19:57:59+00:00"
     },
     {
       "category": "货币政策",
@@ -855,13 +862,6 @@
       "source": "汇通财经",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10S2liRGQtUFdzNk9rdElWOEhJcjh6QTZsLVZDeHB6UWtBclFWUWxOaEp3STMtZ1V1TG5GdloyQUtCRjF2Ym1aOTdIdldPSzRpY3c5WGtRbnBFQQ?oc=5",
       "published": "2026-12-18T17:55:41+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "美联储1月维持利率不变概率暂报15% - BlockBeats",
-      "source": "BlockBeats",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sS0Q0b1pIOHZlc29HeF9DZ29fM3JlRXNUaGUzU3d2bkNXQzdnTEVZT1pFLW9tVEFOV2JrNjA1NTBwQ25fY3NwN0NXRHJGcWtvNldoaGNn?oc=5",
-      "published": "2026-12-18T17:01:00+00:00"
     }
   ]
 }
