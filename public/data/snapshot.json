@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-23",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -8,15 +8,15 @@
     "liquidity": "yellow"
   },
   "core": {
-    "baa10y": 1.59,
-    "baa10y_pct": 13.348053,
-    "curve_10y3m": 0.59,
+    "baa10y": 1.58,
+    "baa10y_pct": 12.660514,
+    "curve_10y3m": 0.57,
     "curve_inverted": false
   },
   "cycle": {
     "growth": "degraded",
     "inflation": "degraded",
-    "liquidity": "neutral",
+    "liquidity": "up",
     "credit": "degraded",
     "policy": "up",
     "market_stress": "degraded"
@@ -55,7 +55,7 @@
       "active": false
     }
   ],
-  "founder_note": "盘面平稳，按自己的节奏来；韩国要当心",
+  "founder_note": "盘面平稳，按自己的节奏来",
   "advice": [
     {
       "text": "维持中性观察；触发：核心分位升至70或曲线倒挂；失效：两项条件均未持续。",
@@ -63,19 +63,57 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-17",
-    "stale_count": 24,
+    "data_asof": "2026-12-22",
+    "stale_count": 26,
     "degraded": [
       "refresh:unexpected_failure",
-      "refresh:oecd:oecd_bci_in",
-      "refresh:oecd:oecd_bci_br",
+      "refresh:bis:BIS_LBS_US_XBORDER_G",
+      "refresh:bis:BIS_TC_US_PNFS_GDP",
+      "refresh:bis:bis_eer_eur",
+      "refresh:bis:bis_tc_ea_gdp",
+      "refresh:bis:bis_policy_cn",
+      "refresh:bis:bis_tc_cn_gdp",
+      "refresh:bis:bis_spp_cn",
+      "refresh:bis:bis_eer_cn",
+      "refresh:bis:bis_policy_jp",
+      "refresh:bis:bis_tc_jp_gdp",
+      "refresh:bis:bis_spp_jp",
+      "refresh:bis:bis_eer_jp",
+      "refresh:bis:bis_policy_kr",
+      "refresh:bis:bis_tc_kr_gdp",
+      "refresh:bis:bis_spp_kr",
+      "refresh:bis:bis_eer_kr",
+      "refresh:bis:bis_policy_gb",
+      "refresh:bis:bis_tc_gb_gdp",
+      "refresh:bis:bis_spp_gb",
+      "refresh:bis:bis_eer_gb",
+      "refresh:bis:bis_policy_ca",
+      "refresh:bis:bis_tc_ca_gdp",
+      "refresh:bis:bis_spp_ca",
+      "refresh:bis:bis_eer_ca",
+      "refresh:bis:bis_policy_au",
+      "refresh:bis:bis_tc_au_gdp",
+      "refresh:bis:bis_spp_au",
+      "refresh:bis:bis_eer_au",
+      "refresh:bis:bis_policy_in",
+      "refresh:bis:bis_tc_in_gdp",
+      "refresh:bis:bis_spp_in",
+      "refresh:bis:bis_eer_in",
+      "refresh:bis:bis_policy_br",
+      "refresh:bis:bis_tc_br_gdp",
+      "refresh:bis:bis_spp_br",
+      "refresh:bis:bis_eer_br",
       "cycle:growth",
       "cycle:inflation",
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
       "radar:nonbank",
+      "regions:euro_area",
+      "regions:china",
       "regions:japan",
+      "regions:korea",
+      "regions:uk",
       "regions:canada",
       "regions:australia",
       "regions:india",
@@ -84,13 +122,13 @@
   },
   "regions": {
     "euro_area": {
-      "status": "ok",
+      "status": "degraded",
       "cycle": {
         "growth": "neutral",
         "policy": "down",
-        "credit": "neutral",
+        "credit": "degraded",
         "market": "up",
-        "fx": "down"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -114,16 +152,6 @@
           }
         },
         {
-          "id": "bis_tc_ea_gdp",
-          "name": "BIS 欧元区私人非金融信贷/GDP",
-          "value": 153.6,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": -0.6
-          }
-        },
-        {
           "id": "oecd_share_ea20",
           "name": "OECD 欧元区股价指数（STOXX 代理）",
           "value": 183.7567,
@@ -131,16 +159,6 @@
           "unit": "指数/点位",
           "signal": {
             "drawdown_pct": -4.03
-          }
-        },
-        {
-          "id": "bis_eer_eur",
-          "name": "BIS 欧元名义有效汇率",
-          "value": 106.73,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": -2.423
           }
         },
         {
@@ -165,18 +183,21 @@
           "unit": "指数"
         }
       ],
-      "light": "orange",
-      "summary": "欧元区：增长平稳、信贷平稳、市场走强，区域橙灯",
-      "degraded": []
+      "light": "yellow",
+      "summary": "欧元区：增长平稳、信贷缺失、市场走强，区域黄灯",
+      "degraded": [
+        "bis_tc_ea_gdp",
+        "bis_eer_eur"
+      ]
     },
     "china": {
-      "status": "ok",
+      "status": "unknown",
       "cycle": {
         "growth": "down",
-        "policy": "neutral",
-        "credit": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "neutral",
-        "fx": "up"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -190,26 +211,6 @@
           }
         },
         {
-          "id": "bis_policy_cn",
-          "name": "BIS 中国央行政策利率",
-          "value": 3.0,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": 0.0
-          }
-        },
-        {
-          "id": "bis_tc_cn_gdp",
-          "name": "BIS 中国私人非金融信贷/GDP",
-          "value": 202.1,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": 0.4
-          }
-        },
-        {
           "id": "oecd_share_cn",
           "name": "OECD 中国股价指数（A 股代理）",
           "value": 97.626,
@@ -220,42 +221,30 @@
           }
         },
         {
-          "id": "bis_eer_cn",
-          "name": "BIS 人民币名义有效汇率",
-          "value": 116.43,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": 2.899
-          }
-        },
-        {
           "id": "oecd_bci_cn",
           "name": "OECD 中国商业信心指数 BCI",
           "value": 98.2782,
           "date": "2026-10-01",
           "unit": "指数"
-        },
-        {
-          "id": "bis_spp_cn",
-          "name": "BIS 中国住宅房价指数",
-          "value": 112.9201,
-          "date": "2026-04-01",
-          "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "中国：增长走弱、信贷平稳、市场平稳，区域黄灯",
-      "degraded": []
+      "light": "unknown",
+      "summary": "中国：增长走弱、信贷缺失、市场平稳，区域灯号未知",
+      "degraded": [
+        "bis_policy_cn",
+        "bis_tc_cn_gdp",
+        "bis_eer_cn",
+        "bis_spp_cn"
+      ]
     },
     "japan": {
-      "status": "degraded",
+      "status": "unknown",
       "cycle": {
         "growth": "neutral",
-        "policy": "down",
-        "credit": "up",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "down",
-        "fx": "neutral"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -269,61 +258,34 @@
           }
         },
         {
-          "id": "bis_policy_jp",
-          "name": "BIS 日本央行政策利率",
-          "value": 1.25,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": 0.5
-          }
-        },
-        {
-          "id": "bis_tc_jp_gdp",
-          "name": "BIS 日本私人非金融信贷/GDP",
-          "value": 173.5,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": 3.4
-          }
-        },
-        {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 60482.35,
-          "date": "2026-12-18",
+          "value": 60196.63,
+          "date": "2026-12-23",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -16.42
-          }
-        },
-        {
-          "id": "bis_eer_jp",
-          "name": "BIS 日元名义有效汇率",
-          "value": 69.1,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": 0.935
+            "drawdown_pct": -16.82
           }
         }
       ],
-      "light": "orange",
-      "summary": "日本：增长平稳、信贷走强、市场走弱，区域橙灯",
+      "light": "unknown",
+      "summary": "日本：增长平稳、信贷缺失、市场走弱，区域灯号未知",
       "degraded": [
+        "bis_policy_jp",
+        "bis_tc_jp_gdp",
+        "bis_eer_jp",
         "oecd_bci_jp",
         "bis_spp_jp"
       ]
     },
     "korea": {
-      "status": "ok",
+      "status": "unknown",
       "cycle": {
         "growth": "down",
-        "policy": "down",
-        "credit": "down",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "down",
-        "fx": "up"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -337,43 +299,13 @@
           }
         },
         {
-          "id": "bis_policy_kr",
-          "name": "BIS 韩国央行政策利率",
-          "value": 3.25,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": 0.75
-          }
-        },
-        {
-          "id": "bis_tc_kr_gdp",
-          "name": "BIS 韩国私人非金融信贷/GDP",
-          "value": 183.5,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": -16.2
-          }
-        },
-        {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 10194.41,
-          "date": "2026-12-18",
+          "value": 9662.64,
+          "date": "2026-12-22",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -30.34
-          }
-        },
-        {
-          "id": "bis_eer_kr",
-          "name": "BIS 韩元名义有效汇率",
-          "value": 94.46,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": 5.956
+            "drawdown_pct": -33.97
           }
         },
         {
@@ -382,27 +314,25 @@
           "value": 99.6898,
           "date": "2026-11-01",
           "unit": "指数"
-        },
-        {
-          "id": "bis_spp_kr",
-          "name": "BIS 韩国住宅房价指数",
-          "value": 145.9224,
-          "date": "2026-04-01",
-          "unit": "指数"
         }
       ],
-      "light": "red",
-      "summary": "韩国：增长走弱、信贷走弱、市场走弱，区域红灯",
-      "degraded": []
+      "light": "unknown",
+      "summary": "韩国：增长走弱、信贷缺失、市场走弱，区域灯号未知",
+      "degraded": [
+        "bis_policy_kr",
+        "bis_tc_kr_gdp",
+        "bis_eer_kr",
+        "bis_spp_kr"
+      ]
     },
     "uk": {
-      "status": "ok",
+      "status": "unknown",
       "cycle": {
         "growth": "neutral",
-        "policy": "down",
-        "credit": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "up",
-        "fx": "neutral"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -416,26 +346,6 @@
           }
         },
         {
-          "id": "bis_policy_gb",
-          "name": "BIS 英国央行政策利率",
-          "value": 4.0,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": 0.25
-          }
-        },
-        {
-          "id": "bis_tc_gb_gdp",
-          "name": "BIS 英国私人非金融信贷/GDP",
-          "value": 130.0,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": -0.3
-          }
-        },
-        {
           "id": "oecd_share_gb",
           "name": "OECD 英国股价指数（富时代理）",
           "value": 161.8311,
@@ -446,42 +356,30 @@
           }
         },
         {
-          "id": "bis_eer_gb",
-          "name": "BIS 英镑名义有效汇率",
-          "value": 112.58,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": 0.518
-          }
-        },
-        {
           "id": "oecd_bci_gb",
           "name": "OECD 英国商业信心指数 BCI",
           "value": 102.3642,
           "date": "2026-11-01",
           "unit": "指数"
-        },
-        {
-          "id": "bis_spp_gb",
-          "name": "BIS 英国住宅房价指数",
-          "value": 172.7348,
-          "date": "2026-04-01",
-          "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "英国：增长平稳、信贷平稳、市场走强，区域黄灯",
-      "degraded": []
+      "light": "unknown",
+      "summary": "英国：增长平稳、信贷缺失、市场走强，区域灯号未知",
+      "degraded": [
+        "bis_policy_gb",
+        "bis_tc_gb_gdp",
+        "bis_eer_gb",
+        "bis_spp_gb"
+      ]
     },
     "canada": {
-      "status": "degraded",
+      "status": "unknown",
       "cycle": {
         "growth": "neutral",
-        "policy": "down",
-        "credit": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "up",
-        "fx": "neutral"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -495,26 +393,6 @@
           }
         },
         {
-          "id": "bis_policy_ca",
-          "name": "BIS 加拿大央行政策利率",
-          "value": 2.5,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": 0.25
-          }
-        },
-        {
-          "id": "bis_tc_ca_gdp",
-          "name": "BIS 加拿大私人非金融信贷/GDP",
-          "value": 218.2,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": 0.4
-          }
-        },
-        {
           "id": "oecd_share_ca",
           "name": "OECD 加拿大股价指数（TSX 代理）",
           "value": 245.6212,
@@ -523,39 +401,26 @@
           "signal": {
             "drawdown_pct": -3.36
           }
-        },
-        {
-          "id": "bis_eer_ca",
-          "name": "BIS 加元名义有效汇率",
-          "value": 96.53,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": -0.995
-          }
-        },
-        {
-          "id": "bis_spp_ca",
-          "name": "BIS 加拿大住宅房价指数",
-          "value": 201.8646,
-          "date": "2026-04-01",
-          "unit": "指数"
         }
       ],
-      "light": "yellow",
-      "summary": "加拿大：增长平稳、信贷平稳、市场走强，区域黄灯",
+      "light": "unknown",
+      "summary": "加拿大：增长平稳、信贷缺失、市场走强，区域灯号未知",
       "degraded": [
-        "oecd_bci_ca"
+        "bis_policy_ca",
+        "bis_tc_ca_gdp",
+        "bis_eer_ca",
+        "oecd_bci_ca",
+        "bis_spp_ca"
       ]
     },
     "australia": {
-      "status": "degraded",
+      "status": "unknown",
       "cycle": {
         "growth": "neutral",
-        "policy": "down",
-        "credit": "up",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "up",
-        "fx": "down"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -569,26 +434,6 @@
           }
         },
         {
-          "id": "bis_policy_au",
-          "name": "BIS 澳大利亚央行政策利率",
-          "value": 4.85,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": 0.5
-          }
-        },
-        {
-          "id": "bis_tc_au_gdp",
-          "name": "BIS 澳大利亚私人非金融信贷/GDP",
-          "value": 177.8,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": 2.4
-          }
-        },
-        {
           "id": "oecd_share_au",
           "name": "OECD 澳大利亚股价指数（ASX 代理）",
           "value": 161.9492,
@@ -597,39 +442,26 @@
           "signal": {
             "drawdown_pct": -2.64
           }
-        },
-        {
-          "id": "bis_eer_au",
-          "name": "BIS 澳元名义有效汇率",
-          "value": 103.37,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": -3.519
-          }
-        },
-        {
-          "id": "bis_spp_au",
-          "name": "BIS 澳大利亚住宅房价指数",
-          "value": 216.4473,
-          "date": "2026-04-01",
-          "unit": "指数"
         }
       ],
-      "light": "orange",
-      "summary": "澳大利亚：增长平稳、信贷走强、市场走强，区域橙灯",
+      "light": "unknown",
+      "summary": "澳大利亚：增长平稳、信贷缺失、市场走强，区域灯号未知",
       "degraded": [
-        "oecd_bci_au"
+        "bis_policy_au",
+        "bis_tc_au_gdp",
+        "bis_eer_au",
+        "oecd_bci_au",
+        "bis_spp_au"
       ]
     },
     "india": {
-      "status": "degraded",
+      "status": "unknown",
       "cycle": {
         "growth": "up",
         "policy": "degraded",
-        "credit": "up",
+        "credit": "degraded",
         "market": "up",
-        "fx": "up"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -643,16 +475,6 @@
           }
         },
         {
-          "id": "bis_tc_in_gdp",
-          "name": "BIS 印度私人非金融信贷/GDP",
-          "value": 105.3,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": 7.9
-          }
-        },
-        {
           "id": "oecd_share_in",
           "name": "OECD 印度股价指数（NIFTY 代理）",
           "value": 298.1671,
@@ -661,40 +483,26 @@
           "signal": {
             "drawdown_pct": -4.11
           }
-        },
-        {
-          "id": "bis_eer_in",
-          "name": "BIS 印度卢比名义有效汇率",
-          "value": 83.02,
-          "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": 3.054
-          }
-        },
-        {
-          "id": "bis_spp_in",
-          "name": "BIS 印度住宅房价指数",
-          "value": 372.0124,
-          "date": "2026-04-01",
-          "unit": "指数"
         }
       ],
-      "light": "green",
-      "summary": "印度：增长走强、信贷走强、市场走强，区域绿灯",
+      "light": "unknown",
+      "summary": "印度：增长走强、信贷缺失、市场走强，区域灯号未知",
       "degraded": [
         "bis_policy_in",
-        "oecd_bci_in"
+        "bis_tc_in_gdp",
+        "bis_eer_in",
+        "oecd_bci_in",
+        "bis_spp_in"
       ]
     },
     "brazil": {
-      "status": "degraded",
+      "status": "unknown",
       "cycle": {
         "growth": "down",
-        "policy": "up",
-        "credit": "up",
+        "policy": "degraded",
+        "credit": "degraded",
         "market": "neutral",
-        "fx": "down"
+        "fx": "degraded"
       },
       "indicators": [
         {
@@ -708,26 +516,6 @@
           }
         },
         {
-          "id": "bis_policy_br",
-          "name": "BIS 巴西央行政策利率",
-          "value": 13.75,
-          "date": "2026-11-01",
-          "unit": "%",
-          "signal": {
-            "6m_change_pp": -0.75
-          }
-        },
-        {
-          "id": "bis_tc_br_gdp",
-          "name": "BIS 巴西私人非金融信贷/GDP",
-          "value": 92.9,
-          "date": "2026-04-01",
-          "unit": "% GDP",
-          "signal": {
-            "4q_change_pp": 2.4
-          }
-        },
-        {
           "id": "oecd_share_br",
           "name": "OECD 巴西股价指数（Bovespa 代理）",
           "value": 340.7273,
@@ -738,27 +526,20 @@
           }
         },
         {
-          "id": "bis_eer_br",
-          "name": "BIS 巴西雷亚尔名义有效汇率",
-          "value": 104.44,
+          "id": "oecd_bci_br",
+          "name": "OECD 巴西商业信心指数 BCI",
+          "value": 98.9069,
           "date": "2026-11-01",
-          "unit": "指数",
-          "signal": {
-            "3m_change_pct": -7.722
-          }
-        },
-        {
-          "id": "bis_spp_br",
-          "name": "BIS 巴西住宅房价指数",
-          "value": 225.3367,
-          "date": "2026-04-01",
           "unit": "指数"
         }
       ],
-      "light": "orange",
-      "summary": "巴西：增长走弱、信贷走强、市场平稳，区域橙灯",
+      "light": "unknown",
+      "summary": "巴西：增长走弱、信贷缺失、市场平稳，区域灯号未知",
       "degraded": [
-        "oecd_bci_br"
+        "bis_policy_br",
+        "bis_tc_br_gdp",
+        "bis_eer_br",
+        "bis_spp_br"
       ]
     }
   },
@@ -787,44 +568,44 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 4.99,
-      "date": "2026-12-17",
-      "change_20d_bp": -5.0,
+      "value": 5.02,
+      "date": "2026-12-22",
+      "change_20d_bp": 11.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.38,
-      "date": "2026-12-17",
-      "change_20d_bp": -2.0,
+      "value": 5.41,
+      "date": "2026-12-22",
+      "change_20d_bp": 11.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.81,
-      "date": "2026-12-17",
-      "change_20d_bp": 5.0,
+      "value": 4.85,
+      "date": "2026-12-22",
+      "change_20d_bp": 22.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 18.0,
-      "date": "2026-12-17"
+      "value_bp": 17.0,
+      "date": "2026-12-22"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": -5.0,
-      "us30y_change_20d_bp": -2.0,
+      "us10y_change_20d_bp": 11.0,
+      "us30y_change_20d_bp": 11.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 4.98,
-        "date": "2026-12-18",
+        "value": 5.02,
+        "date": "2026-12-22",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.37,
-        "date": "2026-12-18",
+        "value": 5.41,
+        "date": "2026-12-22",
         "source": "tushare"
       }
     }
@@ -847,25 +628,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "【每日热点】加息终点成谜 美联储利率路径或陷入两难 - 东方财富",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRDEzbE9JMFhWZnBlZ0NPNGUwaHZGQmxPN1Y0OWFHZEIyMnJ3R0U0U3NSOGtna2o2cXNveFVRcWhDWW0yTXpBdFBYWVlCMUg2eWZfQWVNQmZXWFR5d0FUYg?oc=5",
-      "published": "2026-12-20T13:51:01+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息 - 财联社",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
-      "published": "2026-12-20T09:25:29+00:00"
+      "category": "科技产业链",
+      "title": "美国芯片管制扩大至盟友 韩国急召5家半导体业者评估冲击 - DIGITIMES",
+      "source": "DIGITIMES",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEhlemJTUU9LNUswVVpRMXJrVWtkVmJ4cUw3YXpZcnhxaU9YQnNaR1ZrZFZ2VnczZWdWeF93d0w2QThRbjVPcUEyaGdGM2NRWGF5VjA4MmV2aTlvOUJzdVVEODFwYzZ5d0VSNzMtOG9GNS1zLVRkWUh3MlI3cEVPQjVwb0tsbllvSkppWHlYcnR1QnAxZVhvOHB6aDBJSl93NEVvOU43SQ?oc=5",
+      "published": "2026-12-23T18:21:00+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "韩国通胀率预计2028年回归2% 半导体热潮或延缓进程 - 新浪财经",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wTGd6NUZTa28zVnh6Q2xHSmJHeFFuM2NTOWhpQjVVUGZMRVE1MEJFazNUZEwzZ3NWakZyYWx3cVo3WXVKV2ozQk1vbkJaT1VUV09zNnRkbFU0NHVLb2IzV0xvbVFlZWdXTHRoeGdhVmpSZFpfdGRfbg?oc=5",
-      "published": "2026-12-20T08:51:01+00:00"
+      "title": "惠誉维持韩国信用评级“AA-” - Joins.com",
+      "source": "Joins.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HYVkxMXZ1Z2FUb1RkUE00bnpRUDFjSEplMWFidV80bXpONWRCV0M2aXZqMGFpdGNQN2VySDBrZjBTV3BNQUpOQ09JaFU3S3pWTGRqekl5QTdSdjVudmtDSU1JMU9EMGMzN0swLQ?oc=5",
+      "published": "2026-12-23T11:54:42+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "法国协助43名巴勒斯坦人撤离加沙 - RFI",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYzhfaHVXZGlqb1JOQ1BObldNc1U2WXRUZXRzdzJSNjFQbVJKdVlLV2FfRlRscHVseFdsWFkxcVhLZm1WSThicml2OXFiRThZd0wtZDdvQmN0VVEzYl9HcHZmcTREc0Q3NnNiSU1qaGVFak5aRzZ1WnUzQk96TUpFamtpa0xKaDgtMmN5Ui1LR18xSU15RVM1VEJPenUxTlR0VWNTNk1sRTdpTTRBelNGamtXTDVmNnNJNXpsUXB0ZGJkbGRrYnQxSnZpYnZTTjlvX1RMWGlRR0tPZEdQZGRYZkR3TXh2TFV0SmdmMGNvSDRoVHhXVjJMTEltbktRWG9jTWJjSk51QTR3UQ?oc=5",
+      "published": "2026-12-23T10:25:17+00:00"
     }
   ]
 }
