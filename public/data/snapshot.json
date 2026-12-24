@@ -599,13 +599,13 @@
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 5.02,
-        "date": "2026-12-22",
+        "value": 5.03,
+        "date": "2026-12-23",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.41,
-        "date": "2026-12-22",
+        "value": 5.42,
+        "date": "2026-12-23",
         "source": "tushare"
       }
     }
@@ -628,25 +628,25 @@
   },
   "world_brief": [
     {
-      "category": "科技产业链",
-      "title": "美国芯片管制扩大至盟友 韩国急召5家半导体业者评估冲击 - DIGITIMES",
-      "source": "DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEhlemJTUU9LNUswVVpRMXJrVWtkVmJ4cUw3YXpZcnhxaU9YQnNaR1ZrZFZ2VnczZWdWeF93d0w2QThRbjVPcUEyaGdGM2NRWGF5VjA4MmV2aTlvOUJzdVVEODFwYzZ5d0VSNzMtOG9GNS1zLVRkWUh3MlI3cEVPQjVwb0tsbllvSkppWHlYcnR1QnAxZVhvOHB6aDBJSl93NEVvOU43SQ?oc=5",
-      "published": "2026-12-23T18:21:00+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "惠誉维持韩国信用评级“AA-” - Joins.com",
-      "source": "Joins.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HYVkxMXZ1Z2FUb1RkUE00bnpRUDFjSEplMWFidV80bXpONWRCV0M2aXZqMGFpdGNQN2VySDBrZjBTV3BNQUpOQ09JaFU3S3pWTGRqekl5QTdSdjVudmtDSU1JMU9EMGMzN0swLQ?oc=5",
-      "published": "2026-12-23T11:54:42+00:00"
-    },
-    {
       "category": "地缘冲突",
-      "title": "法国协助43名巴勒斯坦人撤离加沙 - RFI",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYzhfaHVXZGlqb1JOQ1BObldNc1U2WXRUZXRzdzJSNjFQbVJKdVlLV2FfRlRscHVseFdsWFkxcVhLZm1WSThicml2OXFiRThZd0wtZDdvQmN0VVEzYl9HcHZmcTREc0Q3NnNiSU1qaGVFak5aRzZ1WnUzQk96TUpFamtpa0xKaDgtMmN5Ui1LR18xSU15RVM1VEJPenUxTlR0VWNTNk1sRTdpTTRBelNGamtXTDVmNnNJNXpsUXB0ZGJkbGRrYnQxSnZpYnZTTjlvX1RMWGlRR0tPZEdQZGRYZkR3TXh2TFV0SmdmMGNvSDRoVHhXVjJMTEltbktRWG9jTWJjSk51QTR3UQ?oc=5",
-      "published": "2026-12-23T10:25:17+00:00"
+      "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
+      "published": "2026-12-24T01:15:00+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+      "source": "batonrougepost.com",
+      "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+      "published": "2026-12-23T21:15:00+00:00"
+    },
+    {
+      "category": "能源",
+      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
+      "source": "sandiegouniontribune.com",
+      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+      "published": "2026-12-23T14:30:00+00:00"
     }
   ]
 }
