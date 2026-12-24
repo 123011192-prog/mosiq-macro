@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.58,
-    "baa10y_pct": 12.660514,
+    "baa10y_pct": 12.675491,
     "curve_10y3m": 0.57,
     "curve_inverted": false
   },
@@ -63,7 +63,7 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-22",
+    "data_asof": "2026-12-23",
     "stale_count": 26,
     "degraded": [
       "refresh:unexpected_failure",
@@ -260,11 +260,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 60196.63,
-          "date": "2026-12-23",
+          "value": 60615.39,
+          "date": "2026-12-24",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -16.82
+            "drawdown_pct": -16.24
           }
         }
       ],
@@ -570,19 +570,19 @@
     "us10y": {
       "value": 5.02,
       "date": "2026-12-22",
-      "change_20d_bp": 11.0,
+      "change_20d_bp": 17.0,
       "source": "fred"
     },
     "us30y": {
       "value": 5.41,
       "date": "2026-12-22",
-      "change_20d_bp": 11.0,
+      "change_20d_bp": 17.0,
       "source": "fred"
     },
     "us02y": {
       "value": 4.85,
       "date": "2026-12-22",
-      "change_20d_bp": 22.0,
+      "change_20d_bp": 24.0,
       "source": "fred"
     },
     "spread_2s10s": {
@@ -592,8 +592,8 @@
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 11.0,
-      "us30y_change_20d_bp": 11.0,
+      "us10y_change_20d_bp": 17.0,
+      "us30y_change_20d_bp": 17.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -629,24 +629,24 @@
   "world_brief": [
     {
       "category": "地缘冲突",
-      "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
-      "published": "2026-12-24T01:15:00+00:00"
+      "title": "Food price spikes to stoke inflation",
+      "source": "philstar.com",
+      "url": "https://www.philstar.com/business/2026/12/25/2578977/food-price-spikes-stoke-inflation",
+      "published": "2026-12-24T16:45:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "Drivers with EV chargers on their driveway warned over change from January 1",
+      "source": "birminghammail.co.uk",
+      "url": "https://www.birminghammail.co.uk/motoring/motoring-news/drivers-ev-chargers-driveway-warned-35083015",
+      "published": "2026-12-24T16:45:00+00:00"
     },
     {
       "category": "科技产业链",
-      "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-      "source": "batonrougepost.com",
-      "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-      "published": "2026-12-23T21:15:00+00:00"
-    },
-    {
-      "category": "能源",
-      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
-      "source": "sandiegouniontribune.com",
-      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
-      "published": "2026-12-23T14:30:00+00:00"
+      "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+      "source": "tomshardware.com",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "published": "2026-12-24T16:45:00+00:00"
     }
   ]
 }
