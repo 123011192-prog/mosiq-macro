@@ -301,11 +301,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9662.64,
-          "date": "2026-12-22",
+          "value": 9831.26,
+          "date": "2026-12-23",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -33.97
+            "drawdown_pct": -32.82
           }
         },
         {
