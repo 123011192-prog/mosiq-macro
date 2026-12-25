@@ -599,13 +599,13 @@
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 5.03,
-        "date": "2026-12-23",
+        "value": 5.04,
+        "date": "2026-12-24",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.42,
-        "date": "2026-12-23",
+        "value": 5.43,
+        "date": "2026-12-24",
         "source": "tushare"
       }
     }
