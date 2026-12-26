@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.58,
-    "baa10y_pct": 12.675491,
+    "baa10y_pct": 12.680578,
     "curve_10y3m": 0.57,
     "curve_inverted": false
   },
@@ -628,6 +628,13 @@
   },
   "world_brief": [
     {
+      "category": "能源",
+      "title": "Kazakhstan Tarbagatay Munay plans 54 new wells at Sarybulak oil field by 2036",
+      "source": "trend.az",
+      "url": "https://www.trend.az/casia/kazakhstan/4261569.html",
+      "published": "2026-12-25T10:15:00+00:00"
+    },
+    {
       "category": "地缘冲突",
       "title": "Food price spikes to stoke inflation",
       "source": "philstar.com",
@@ -639,13 +646,6 @@
       "title": "Drivers with EV chargers on their driveway warned over change from January 1",
       "source": "birminghammail.co.uk",
       "url": "https://www.birminghammail.co.uk/motoring/motoring-news/drivers-ev-chargers-driveway-warned-35083015",
-      "published": "2026-12-24T16:45:00+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
-      "source": "tomshardware.com",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
       "published": "2026-12-24T16:45:00+00:00"
     }
   ]
