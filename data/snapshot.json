@@ -1,0 +1,652 @@
+{
+  "as_of": "2026-12-24",
+  "global_light": "green",
+  "lights": {
+    "banking": "green",
+    "credit": "green",
+    "nonbank": "green",
+    "liquidity": "yellow"
+  },
+  "core": {
+    "baa10y": 1.58,
+    "baa10y_pct": 12.680578,
+    "curve_10y3m": 0.57,
+    "curve_inverted": false
+  },
+  "cycle": {
+    "growth": "degraded",
+    "inflation": "degraded",
+    "liquidity": "up",
+    "credit": "degraded",
+    "policy": "up",
+    "market_stress": "degraded"
+  },
+  "confirmations": [
+    {
+      "label": "周期或雷达确认",
+      "active": true
+    },
+    {
+      "label": "VIX期限倒挂",
+      "active": false
+    },
+    {
+      "label": "BAA10Y二十日走阔",
+      "active": false
+    },
+    {
+      "label": "美元二十日急升",
+      "active": false
+    },
+    {
+      "label": "金涨债跌代理",
+      "active": false
+    },
+    {
+      "label": "油价20日急涨≥10%",
+      "active": true
+    },
+    {
+      "label": "美债长端20日急升≥30bp",
+      "active": false
+    },
+    {
+      "label": "金价20日上涨≥8%",
+      "active": false
+    }
+  ],
+  "founder_note": "盘面平稳，按自己的节奏来",
+  "advice": [
+    {
+      "text": "维持中性观察；触发：核心分位升至70或曲线倒挂；失效：两项条件均未持续。",
+      "confidence": "low"
+    }
+  ],
+  "health": {
+    "data_asof": "2026-12-23",
+    "stale_count": 26,
+    "degraded": [
+      "refresh:unexpected_failure",
+      "refresh:bis:BIS_LBS_US_XBORDER_G",
+      "refresh:bis:BIS_TC_US_PNFS_GDP",
+      "refresh:bis:bis_eer_eur",
+      "refresh:bis:bis_tc_ea_gdp",
+      "refresh:bis:bis_policy_cn",
+      "refresh:bis:bis_tc_cn_gdp",
+      "refresh:bis:bis_spp_cn",
+      "refresh:bis:bis_eer_cn",
+      "refresh:bis:bis_policy_jp",
+      "refresh:bis:bis_tc_jp_gdp",
+      "refresh:bis:bis_spp_jp",
+      "refresh:bis:bis_eer_jp",
+      "refresh:bis:bis_policy_kr",
+      "refresh:bis:bis_tc_kr_gdp",
+      "refresh:bis:bis_spp_kr",
+      "refresh:bis:bis_eer_kr",
+      "refresh:bis:bis_policy_gb",
+      "refresh:bis:bis_tc_gb_gdp",
+      "refresh:bis:bis_spp_gb",
+      "refresh:bis:bis_eer_gb",
+      "refresh:bis:bis_policy_ca",
+      "refresh:bis:bis_tc_ca_gdp",
+      "refresh:bis:bis_spp_ca",
+      "refresh:bis:bis_eer_ca",
+      "refresh:bis:bis_policy_au",
+      "refresh:bis:bis_tc_au_gdp",
+      "refresh:bis:bis_spp_au",
+      "refresh:bis:bis_eer_au",
+      "refresh:bis:bis_policy_in",
+      "refresh:bis:bis_tc_in_gdp",
+      "refresh:bis:bis_spp_in",
+      "refresh:bis:bis_eer_in",
+      "refresh:bis:bis_policy_br",
+      "refresh:bis:bis_tc_br_gdp",
+      "refresh:bis:bis_spp_br",
+      "refresh:bis:bis_eer_br",
+      "cycle:growth",
+      "cycle:inflation",
+      "cycle:credit",
+      "cycle:market_stress",
+      "radar:banking",
+      "radar:nonbank",
+      "regions:euro_area",
+      "regions:china",
+      "regions:japan",
+      "regions:korea",
+      "regions:uk",
+      "regions:canada",
+      "regions:australia",
+      "regions:india",
+      "regions:brazil"
+    ]
+  },
+  "regions": {
+    "euro_area": {
+      "status": "degraded",
+      "cycle": {
+        "growth": "neutral",
+        "policy": "down",
+        "credit": "degraded",
+        "market": "up",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_bci_ea20",
+          "name": "OECD 欧元区商业信心指数 BCI",
+          "value": 100.0706,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": 0.116
+          }
+        },
+        {
+          "id": "ecb_dfr",
+          "name": "ECB 存款便利利率",
+          "value": 2.75,
+          "date": "2026-12-23",
+          "unit": "%",
+          "signal": {
+            "6m_change_pp": 0.5
+          }
+        },
+        {
+          "id": "oecd_share_ea20",
+          "name": "OECD 欧元区股价指数（STOXX 代理）",
+          "value": 183.7567,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -4.03
+          }
+        },
+        {
+          "id": "ecb_hicp_yoy",
+          "name": "ECB HICP 通胀同比",
+          "value": 3.7,
+          "date": "2026-11-01",
+          "unit": "%"
+        },
+        {
+          "id": "ecb_m3_idx",
+          "name": "ECB M3 货币总量指数",
+          "value": 188.1632,
+          "date": "2026-10-01",
+          "unit": "指数"
+        },
+        {
+          "id": "ecb_loan_idx",
+          "name": "ECB 非金融企业贷款指数",
+          "value": 130.7153,
+          "date": "2026-10-01",
+          "unit": "指数"
+        }
+      ],
+      "light": "yellow",
+      "summary": "欧元区：增长平稳、信贷缺失、市场走强，区域黄灯",
+      "degraded": [
+        "bis_tc_ea_gdp",
+        "bis_eer_eur"
+      ]
+    },
+    "china": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "down",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "neutral",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_cn",
+          "name": "OECD 中国综合领先指标 CLI",
+          "value": 96.4911,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -1.223
+          }
+        },
+        {
+          "id": "oecd_share_cn",
+          "name": "OECD 中国股价指数（A 股代理）",
+          "value": 97.626,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -12.97
+          }
+        },
+        {
+          "id": "oecd_bci_cn",
+          "name": "OECD 中国商业信心指数 BCI",
+          "value": 98.2782,
+          "date": "2026-10-01",
+          "unit": "指数"
+        }
+      ],
+      "light": "unknown",
+      "summary": "中国：增长走弱、信贷缺失、市场平稳，区域灯号未知",
+      "degraded": [
+        "bis_policy_cn",
+        "bis_tc_cn_gdp",
+        "bis_eer_cn",
+        "bis_spp_cn"
+      ]
+    },
+    "japan": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "down",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_jp",
+          "name": "OECD 日本综合领先指标 CLI",
+          "value": 100.1014,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.149
+          }
+        },
+        {
+          "id": "fred_nikkei225",
+          "name": "日经 225 指数",
+          "value": 60245.04,
+          "date": "2026-12-25",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -16.75
+          }
+        }
+      ],
+      "light": "unknown",
+      "summary": "日本：增长平稳、信贷缺失、市场走弱，区域灯号未知",
+      "degraded": [
+        "bis_policy_jp",
+        "bis_tc_jp_gdp",
+        "bis_eer_jp",
+        "oecd_bci_jp",
+        "bis_spp_jp"
+      ]
+    },
+    "korea": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "down",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "down",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_kr",
+          "name": "OECD 韩国综合领先指标 CLI",
+          "value": 101.2788,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.892
+          }
+        },
+        {
+          "id": "fred_sox",
+          "name": "费城半导体指数 SOX / OECD 韩国股价指数",
+          "value": 9743.25,
+          "date": "2026-12-24",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -33.42
+          }
+        },
+        {
+          "id": "oecd_bci_kr",
+          "name": "OECD 韩国商业信心指数 BCI",
+          "value": 99.6898,
+          "date": "2026-11-01",
+          "unit": "指数"
+        }
+      ],
+      "light": "unknown",
+      "summary": "韩国：增长走弱、信贷缺失、市场走弱，区域灯号未知",
+      "degraded": [
+        "bis_policy_kr",
+        "bis_tc_kr_gdp",
+        "bis_eer_kr",
+        "bis_spp_kr"
+      ]
+    },
+    "uk": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "up",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_gb",
+          "name": "OECD 英国综合领先指标 CLI",
+          "value": 101.1859,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": 0.029
+          }
+        },
+        {
+          "id": "oecd_share_gb",
+          "name": "OECD 英国股价指数（富时代理）",
+          "value": 161.8311,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -1.39
+          }
+        },
+        {
+          "id": "oecd_bci_gb",
+          "name": "OECD 英国商业信心指数 BCI",
+          "value": 102.3642,
+          "date": "2026-11-01",
+          "unit": "指数"
+        }
+      ],
+      "light": "unknown",
+      "summary": "英国：增长平稳、信贷缺失、市场走强，区域灯号未知",
+      "degraded": [
+        "bis_policy_gb",
+        "bis_tc_gb_gdp",
+        "bis_eer_gb",
+        "bis_spp_gb"
+      ]
+    },
+    "canada": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "up",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_ca",
+          "name": "OECD 加拿大综合领先指标 CLI",
+          "value": 101.5081,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.061
+          }
+        },
+        {
+          "id": "oecd_share_ca",
+          "name": "OECD 加拿大股价指数（TSX 代理）",
+          "value": 245.6212,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -3.36
+          }
+        }
+      ],
+      "light": "unknown",
+      "summary": "加拿大：增长平稳、信贷缺失、市场走强，区域灯号未知",
+      "degraded": [
+        "bis_policy_ca",
+        "bis_tc_ca_gdp",
+        "bis_eer_ca",
+        "oecd_bci_ca",
+        "bis_spp_ca"
+      ]
+    },
+    "australia": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "neutral",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "up",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_au",
+          "name": "OECD 澳大利亚综合领先指标 CLI",
+          "value": 99.993,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": 0.028
+          }
+        },
+        {
+          "id": "oecd_share_au",
+          "name": "OECD 澳大利亚股价指数（ASX 代理）",
+          "value": 161.9492,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -2.64
+          }
+        }
+      ],
+      "light": "unknown",
+      "summary": "澳大利亚：增长平稳、信贷缺失、市场走强，区域灯号未知",
+      "degraded": [
+        "bis_policy_au",
+        "bis_tc_au_gdp",
+        "bis_eer_au",
+        "oecd_bci_au",
+        "bis_spp_au"
+      ]
+    },
+    "india": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "up",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "up",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_in",
+          "name": "OECD 印度综合领先指标 CLI",
+          "value": 102.1109,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": 0.562
+          }
+        },
+        {
+          "id": "oecd_share_in",
+          "name": "OECD 印度股价指数（NIFTY 代理）",
+          "value": 298.1671,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -4.11
+          }
+        }
+      ],
+      "light": "unknown",
+      "summary": "印度：增长走强、信贷缺失、市场走强，区域灯号未知",
+      "degraded": [
+        "bis_policy_in",
+        "bis_tc_in_gdp",
+        "bis_eer_in",
+        "oecd_bci_in",
+        "bis_spp_in"
+      ]
+    },
+    "brazil": {
+      "status": "unknown",
+      "cycle": {
+        "growth": "down",
+        "policy": "degraded",
+        "credit": "degraded",
+        "market": "neutral",
+        "fx": "degraded"
+      },
+      "indicators": [
+        {
+          "id": "oecd_cli_br",
+          "name": "OECD 巴西综合领先指标 CLI",
+          "value": 102.1015,
+          "date": "2026-11-01",
+          "unit": "指数",
+          "signal": {
+            "3m_change": -0.269
+          }
+        },
+        {
+          "id": "oecd_share_br",
+          "name": "OECD 巴西股价指数（Bovespa 代理）",
+          "value": 340.7273,
+          "date": "2026-11-01",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -13.89
+          }
+        },
+        {
+          "id": "oecd_bci_br",
+          "name": "OECD 巴西商业信心指数 BCI",
+          "value": 98.9069,
+          "date": "2026-11-01",
+          "unit": "指数"
+        }
+      ],
+      "light": "unknown",
+      "summary": "巴西：增长走弱、信贷缺失、市场平稳，区域灯号未知",
+      "degraded": [
+        "bis_policy_br",
+        "bis_tc_br_gdp",
+        "bis_eer_br",
+        "bis_spp_br"
+      ]
+    }
+  },
+  "oil_watch": {
+    "wti": {
+      "value": 84.669998,
+      "date": "2026-07-31",
+      "change_20d_pct": 23.26,
+      "change_3m_pct": -19.42,
+      "source": "local_cache"
+    },
+    "brent": {
+      "value": 90.120003,
+      "date": "2026-07-31",
+      "change_20d_pct": 31.22,
+      "change_3m_pct": -21.25,
+      "source": "local_cache"
+    },
+    "inflation_evidence": {
+      "rule": "油价近3个月涨幅≥+15%记为通胀上行辅助压力信号",
+      "active": false,
+      "wti_change_3m_pct": -19.42,
+      "brent_change_3m_pct": -21.25,
+      "note": "仅作证据记录：不参与 inflation 维度 up/neutral/down 判定，六维判定路径保持不变"
+    }
+  },
+  "rates_watch": {
+    "us10y": {
+      "value": 5.02,
+      "date": "2026-12-22",
+      "change_20d_bp": 17.0,
+      "source": "fred"
+    },
+    "us30y": {
+      "value": 5.41,
+      "date": "2026-12-22",
+      "change_20d_bp": 17.0,
+      "source": "fred"
+    },
+    "us02y": {
+      "value": 4.85,
+      "date": "2026-12-22",
+      "change_20d_bp": 24.0,
+      "source": "fred"
+    },
+    "spread_2s10s": {
+      "value_bp": 17.0,
+      "date": "2026-12-22"
+    },
+    "long_end_selloff": {
+      "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
+      "active": false,
+      "us10y_change_20d_bp": 17.0,
+      "us30y_change_20d_bp": 17.0,
+      "note": "仅作证据记录，不参与灯号判定"
+    },
+    "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
+    "latest_quotes": {
+      "us10y": {
+        "value": 5.04,
+        "date": "2026-12-24",
+        "source": "tushare"
+      },
+      "us30y": {
+        "value": 5.43,
+        "date": "2026-12-24",
+        "source": "tushare"
+      }
+    }
+  },
+  "gold_watch": {
+    "spot": {
+      "value": 4107.0,
+      "date": "2026-07-31",
+      "change_20d_pct": -0.14,
+      "change_3m_pct": -11.0,
+      "source": "local_cache"
+    },
+    "risk_off_signal": {
+      "rule": "金价20日上涨≥8%记为避险升温信号",
+      "active": false,
+      "change_20d_pct": -0.14,
+      "note": "仅作证据记录：不参与灯号判定，也不计入确认项计数，六维判定路径保持不变"
+    },
+    "note": "黄金是避险与去美元化的双重温度计——与实际利率和地缘局势联动解读"
+  },
+  "world_brief": [
+    {
+      "category": "地缘冲突",
+      "title": "Beyond tariffs : India next seafood revolution starts at the pond",
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
+      "published": "2026-12-26T06:30:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "Dunelm 3p - an - hour to run  cosy  heated throw now £15  saves money on heating",
+      "source": "chroniclelive.co.uk",
+      "url": "https://www.chroniclelive.co.uk/whats-on/shopping/dunelms-3p-hour-run-cosy-35092097",
+      "published": "2026-12-26T06:30:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "How to turn leftover turkey into a lip - smacking curry – recipe | Food",
+      "source": "theguardian.com",
+      "url": "https://www.theguardian.com/food/2026/dec/26/how-to-turn-leftover-turkey-into-a-lip-smacking-curry-recipe",
+      "published": "2026-12-26T06:30:00+00:00"
+    }
+  ]
+}
