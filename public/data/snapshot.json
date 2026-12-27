@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.58,
-    "baa10y_pct": 12.680578,
+    "baa10y_pct": 12.685668,
     "curve_10y3m": 0.57,
     "curve_inverted": false
   },
@@ -299,13 +299,13 @@
           }
         },
         {
-          "id": "fred_sox",
+          "id": "oecd_share_kr",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9743.25,
-          "date": "2026-12-24",
+          "value": 256.4366,
+          "date": "2026-11-01",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -33.42
+            "drawdown_pct": -39.21
           }
         },
         {
@@ -628,25 +628,25 @@
   },
   "world_brief": [
     {
-      "category": "地缘冲突",
-      "title": "Beyond tariffs : India next seafood revolution starts at the pond",
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
-      "published": "2026-12-26T06:30:00+00:00"
+      "category": "科技产业链",
+      "title": "韩股本周迎除权与年末休市 机构看好跨年资金面改善 - 디지털투데이",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2NkbGIxQlJoclRNY2g1bFlUd2JMaEhmOHVvdHRJV01oQ2Faby1PU3M1SWlOOEtZWUdvQ01jSlkwTkZNYmZqNmtQc3pwQmpjSUZCb0NKTko4RWlvaUljaVJfYUZrWUZ5MDdQb3pCSkZYZDlkTEMtZjVqSUNGcnpoVXF4NGYxM0Vnc0E1QUNYdVlLdkZqeDZpa3ByWHJlYjhSZ295SHU5VlppOERUQnE5bEJ3bzdfanZwTjVZTEw5bF9iTEJQN2p2UTVyem8?oc=5",
+      "published": "2026-12-26T23:43:32+00:00"
     },
     {
-      "category": "地缘冲突",
-      "title": "Dunelm 3p - an - hour to run  cosy  heated throw now £15  saves money on heating",
-      "source": "chroniclelive.co.uk",
-      "url": "https://www.chroniclelive.co.uk/whats-on/shopping/dunelms-3p-hour-run-cosy-35092097",
-      "published": "2026-12-26T06:30:00+00:00"
+      "category": "科技产业链",
+      "title": "韩国存储业年终回顾：AI需求推高业绩，明年供给紧张或加剧 - 디지털투데이",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTNRMW82NUxPSVpvOFNaSlgyY1lVVGk0RVdjNEZnZlZvRGN6UjZPaEc0a3Q5eFBqTGpUU2lwQkRJMzFDZEUyUFRWcjRjT0l5aXdPaFZhUUY4SHUzeFpIWW5ocnQ3cWpJNG9wRVV0czFLQzd3TkZSaTVhVmhYUHc5VHh5dEhlaDNrVkltaDJWVFBZbFdOczRBMjJCSVg4THBhbnc?oc=5",
+      "published": "2026-12-26T23:30:00+00:00"
     },
     {
-      "category": "地缘冲突",
-      "title": "How to turn leftover turkey into a lip - smacking curry – recipe | Food",
-      "source": "theguardian.com",
-      "url": "https://www.theguardian.com/food/2026/dec/26/how-to-turn-leftover-turkey-into-a-lip-smacking-curry-recipe",
-      "published": "2026-12-26T06:30:00+00:00"
+      "category": "货币政策",
+      "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息 - 财联社",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
+      "published": "2026-12-26T22:17:20+00:00"
     }
   ]
 }
