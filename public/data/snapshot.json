@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.58,
-    "baa10y_pct": 12.685668,
+    "baa10y_pct": 12.690763,
     "curve_10y3m": 0.57,
     "curve_inverted": false
   },
@@ -167,27 +167,15 @@
           "value": 3.7,
           "date": "2026-11-01",
           "unit": "%"
-        },
-        {
-          "id": "ecb_m3_idx",
-          "name": "ECB M3 货币总量指数",
-          "value": 188.1632,
-          "date": "2026-10-01",
-          "unit": "指数"
-        },
-        {
-          "id": "ecb_loan_idx",
-          "name": "ECB 非金融企业贷款指数",
-          "value": 130.7153,
-          "date": "2026-10-01",
-          "unit": "指数"
         }
       ],
       "light": "yellow",
       "summary": "欧元区：增长平稳、信贷缺失、市场走强，区域黄灯",
       "degraded": [
         "bis_tc_ea_gdp",
-        "bis_eer_eur"
+        "bis_eer_eur",
+        "ecb_m3_idx",
+        "ecb_loan_idx"
       ]
     },
     "china": {
@@ -219,13 +207,6 @@
           "signal": {
             "drawdown_pct": -12.97
           }
-        },
-        {
-          "id": "oecd_bci_cn",
-          "name": "OECD 中国商业信心指数 BCI",
-          "value": 98.2782,
-          "date": "2026-10-01",
-          "unit": "指数"
         }
       ],
       "light": "unknown",
@@ -234,6 +215,7 @@
         "bis_policy_cn",
         "bis_tc_cn_gdp",
         "bis_eer_cn",
+        "oecd_bci_cn",
         "bis_spp_cn"
       ]
     },
@@ -243,7 +225,7 @@
         "growth": "neutral",
         "policy": "degraded",
         "credit": "degraded",
-        "market": "down",
+        "market": "degraded",
         "fx": "degraded"
       },
       "indicators": [
@@ -256,23 +238,14 @@
           "signal": {
             "3m_change": -0.149
           }
-        },
-        {
-          "id": "fred_nikkei225",
-          "name": "日经 225 指数",
-          "value": 60245.04,
-          "date": "2026-12-25",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -16.75
-          }
         }
       ],
       "light": "unknown",
-      "summary": "日本：增长平稳、信贷缺失、市场走弱，区域灯号未知",
+      "summary": "日本：增长平稳、信贷缺失、市场缺失，区域灯号未知",
       "degraded": [
         "bis_policy_jp",
         "bis_tc_jp_gdp",
+        "fred_nikkei225",
         "bis_eer_jp",
         "oecd_bci_jp",
         "bis_spp_jp"
@@ -628,25 +601,25 @@
   },
   "world_brief": [
     {
-      "category": "科技产业链",
-      "title": "三星电子和SK海力士热闹之际……还有涨幅达400%、500%的顶级个股 - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFUUtTWmJoVks3U0dqZWEyUThDNEstblFCeEswVUxhUEVXbEptblM4VF9xaFBFMHJsOWNBRFpiTDNEUnpUMW9qaVNzcHJYRGc?oc=5",
-      "published": "2026-12-27T21:13:02+00:00"
-    },
-    {
-      "category": "科技产业链",
-      "title": "韩国新年度出口展望 半导体连续七季居首汽车垫底 - www.itsdw.cn",
-      "source": "www.itsdw.cn",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoRVVJV01kcHloZDhlbTZpay1QbGlFRDRxUWpYbkZNNllDeHlDalN1TGNuRlFmY3c2Q3pJWWRKcDF0Q3hFWU1LYTgtbG0?oc=5",
-      "published": "2026-12-27T19:17:36+00:00"
+      "category": "货币政策",
+      "title": "特朗普：美联储是美国的头号敌人 利息支出是头号成本 - 香港01",
+      "source": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNdmdibmtoUDhtb1lGOEtnTVNIRUZvYklsdEZpZjNpMFJJT3RPZ2ZEclNNbmxwdG45QVJ0NjVWa0tyTlhNYUJXcjFMTmhfRWZZbXdGYmhmcVhLdklkUnFzeE1NTE50TnhwOTk2dlRsQUdBOGJuNW5NU01YWElUd1FVcWVJNU1MdTZHYWhFMDhicU5yLXlYZ3pySUdIOU9WZXlXTWh6TTJGVkxGcGpiWnhBdmJkY3ZkdXNBTzcyZTd5b1NHNkpMeGNCSzN3VkRsTFFUenptUEU0WFBKdFdyT0J6SWVXSmVNdC0xYVNPd2tvSGxsU0pNSkR6cWNxRXNkTGt0eXZVWkUxUjAybkZ5MW9WUVhzRGxFMkdwZ182VHZ3ejJKc19hVlNnUUZNT19CWUlod0U0c2RETnVrWUxoTHpuTkMyYXNkR24xSWRfenVNVDlQTklFYzByMkpHWURScERfOThLTlU4Y0EzbEJIN2lLbFdSQklpQ0ZFdXUxME43QUlHTUZ6LWRFMHdEOWJZeUZx?oc=5",
+      "published": "2026-12-28T01:29:00+00:00"
     },
     {
       "category": "货币政策",
-      "title": "加息大消息！美联储，重磅来袭！ - 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcTAzYVRUUWJ2MlgtcFJtWUFYYmEyc3dxci10SDZJT2s4OEtkdk44aUo2SDZPRWhCa0taT3VuelcwcmZoSEJ0TmhQRF9ldmE0VmJubmxUMG5DaUs4aW93Mg?oc=5",
-      "published": "2026-12-27T15:17:00+00:00"
+      "title": "特朗普突然又向美联储“开火”！怒斥其为美国“最大、最危险的敌人” - FX168财经",
+      "source": "FX168财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zWUNUVDZ2RDRxc2JvbjlLOHB3a2Z5eGVqbDZjWkFwOExETUdEQ1psb2MxbDBGUkVYQmMwdVBSTXJubHdwM1ZTUFFCQXFPb0xEM1YzVzhZNVNoLTREX1VfSC1WcHJRNmh6M0dPNHpBT2FEemFVbXh5Mw?oc=5",
+      "published": "2026-12-28T01:10:26+00:00"
+    },
+    {
+      "category": "科技产业链",
+      "title": "美国拟扩大对话半导体出口管制 韩国设备企业面临压力 - 뉴스핌",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GWEg5WWg2Z2FWeklUNkpteUR1SEg1X2s0QkZ5T2o4NEg5ZEd6X1lOa0NiZlhYZFFPZVhlSUk5WkM1QTdQNThhT1VwZnNic1NCN2ktSUxfbDFVVWND?oc=5",
+      "published": "2026-12-27T23:07:00+00:00"
     }
   ]
 }
