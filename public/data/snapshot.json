@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "global_light": "green",
   "lights": {
     "banking": "green",
     "credit": "green",
     "nonbank": "green",
-    "liquidity": "yellow"
+    "liquidity": "green"
   },
   "core": {
     "baa10y": 1.58,
     "baa10y_pct": 12.690763,
-    "curve_10y3m": 0.57,
+    "curve_10y3m": 0.58,
     "curve_inverted": false
   },
   "cycle": {
@@ -63,7 +63,7 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-23",
+    "data_asof": "2026-12-24",
     "stale_count": 26,
     "degraded": [
       "refresh:unexpected_failure",
@@ -225,7 +225,7 @@
         "growth": "neutral",
         "policy": "degraded",
         "credit": "degraded",
-        "market": "degraded",
+        "market": "down",
         "fx": "degraded"
       },
       "indicators": [
@@ -238,14 +238,23 @@
           "signal": {
             "3m_change": -0.149
           }
+        },
+        {
+          "id": "fred_nikkei225",
+          "name": "日经 225 指数",
+          "value": 59947.27,
+          "date": "2026-12-28",
+          "unit": "指数/点位",
+          "signal": {
+            "drawdown_pct": -17.16
+          }
         }
       ],
       "light": "unknown",
-      "summary": "日本：增长平稳、信贷缺失、市场缺失，区域灯号未知",
+      "summary": "日本：增长平稳、信贷缺失、市场走弱，区域灯号未知",
       "degraded": [
         "bis_policy_jp",
         "bis_tc_jp_gdp",
-        "fred_nikkei225",
         "bis_eer_jp",
         "oecd_bci_jp",
         "bis_spp_jp"
@@ -601,25 +610,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "特朗普：美联储是美国的头号敌人 利息支出是头号成本 - 香港01",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNdmdibmtoUDhtb1lGOEtnTVNIRUZvYklsdEZpZjNpMFJJT3RPZ2ZEclNNbmxwdG45QVJ0NjVWa0tyTlhNYUJXcjFMTmhfRWZZbXdGYmhmcVhLdklkUnFzeE1NTE50TnhwOTk2dlRsQUdBOGJuNW5NU01YWElUd1FVcWVJNU1MdTZHYWhFMDhicU5yLXlYZ3pySUdIOU9WZXlXTWh6TTJGVkxGcGpiWnhBdmJkY3ZkdXNBTzcyZTd5b1NHNkpMeGNCSzN3VkRsTFFUenptUEU0WFBKdFdyT0J6SWVXSmVNdC0xYVNPd2tvSGxsU0pNSkR6cWNxRXNkTGt0eXZVWkUxUjAybkZ5MW9WUVhzRGxFMkdwZ182VHZ3ejJKc19hVlNnUUZNT19CWUlod0U0c2RETnVrWUxoTHpuTkMyYXNkR24xSWRfenVNVDlQTklFYzByMkpHWURScERfOThLTlU4Y0EzbEJIN2lLbFdSQklpQ0ZFdXUxME43QUlHTUZ6LWRFMHdEOWJZeUZx?oc=5",
-      "published": "2026-12-28T01:29:00+00:00"
+      "category": "地缘冲突",
+      "title": "Gold falls below $3 , 600 , heads for worst year since 2013",
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/economy/gold-falls-below-3-600-heads-for-worst-year-since-2013/4173514",
+      "published": "2026-12-28T13:30:00+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "特朗普突然又向美联储“开火”！怒斥其为美国“最大、最危险的敌人” - FX168财经",
-      "source": "FX168财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zWUNUVDZ2RDRxc2JvbjlLOHB3a2Z5eGVqbDZjWkFwOExETUdEQ1psb2MxbDBGUkVYQmMwdVBSTXJubHdwM1ZTUFFCQXFPb0xEM1YzVzhZNVNoLTREX1VfSC1WcHJRNmh6M0dPNHpBT2FEemFVbXh5Mw?oc=5",
-      "published": "2026-12-28T01:10:26+00:00"
+      "category": "地缘冲突",
+      "title": "BT Closing Bell : Sensex , Nifty end higher ; key triggers to watch in final week of 2026",
+      "source": "businesstoday.in",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28",
+      "published": "2026-12-28T12:00:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "美国拟扩大对话半导体出口管制 韩国设备企业面临压力 - 뉴스핌",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GWEg5WWg2Z2FWeklUNkpteUR1SEg1X2s0QkZ5T2o4NEg5ZEd6X1lOa0NiZlhYZFFPZVhlSUk5WkM1QTdQNThhT1VwZnNic1NCN2ktSUxfbDFVVWND?oc=5",
-      "published": "2026-12-27T23:07:00+00:00"
+      "category": "地缘冲突",
+      "title": "Nikkei Falls Below 60 , 000 Monday as Analysts Forecast 82 , 000 in 2027",
+      "source": "newsonjapan.com",
+      "url": "https://newsonjapan.com/article/151875.php",
+      "published": "2026-12-28T10:00:00+00:00"
     }
   ]
 }
