@@ -242,11 +242,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 59947.27,
-          "date": "2026-12-28",
+          "value": 60755.81,
+          "date": "2026-12-29",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -17.16
+            "drawdown_pct": -16.04
           }
         }
       ],
@@ -281,13 +281,13 @@
           }
         },
         {
-          "id": "oecd_share_kr",
+          "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 256.4366,
-          "date": "2026-11-01",
+          "value": 9825.07,
+          "date": "2026-12-28",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -39.21
+            "drawdown_pct": -32.86
           }
         },
         {
@@ -611,24 +611,24 @@
   "world_brief": [
     {
       "category": "科技产业链",
+      "title": "散户向ETF砸入86万亿……据称投资方向从半导体转向“这个” - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sUGJwMHBhOGNtUmlaTW9rMW1YVFNmdkVndVlwdTZNZFFhZUhLRDVUTEI4akd0eWhwUG5rcXpZbjVlemhfa3FEdTBwaXZXQVU?oc=5",
+      "published": "2026-12-29T02:30:52+00:00"
+    },
+    {
+      "category": "科技产业链",
       "title": "KIET估2027韩国半导体出口续增近3成 AI投资牵动景气走向 - DIGITIMES",
       "source": "DIGITIMES",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGI2NUlrd0ozc3VBV2tLUEoxVTFJcGw4eDdqZEt1Q3VYVlBwVDIybjhZN2JjV0kwWkdoUjNvcmVDZlQyckI5SndYWkdvVjN5UDVwblM5aHk2aU1lY3U3azhfMUNIVURYXzRrN1RaS3hIVlZCcXlycTJMbGM3N3V3R240Q2RacUdNNmZRWUIwdTBZOUFDbVFNNnRCeU1zdWVXcU0tYnJPcw?oc=5",
       "published": "2026-12-28T18:13:00+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "降息大消息！美联储突传重磅！特朗普再放狠话 - 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vaHAtZURPYVpBMGhhdHFMRzNuX3h3QjdoZWhid3ZzR0l6M1d6RGlnLUtpc25LMDRTS2U1NEV6aFQyOUhiOUItZktRU3RxR2dpN25aTUNKekQtb3RHOVFtSUZNckc?oc=5",
-      "published": "2026-12-28T15:20:04+00:00"
-    },
-    {
-      "category": "货币政策",
-      "title": "2027年全球利率格局变了：美联储、欧洲央行和英国央行走向分化 - 汇通财经",
-      "source": "汇通财经",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VWkdSaDB5RnBKQ3ExOV9Gdk9rWFlxY1I1Y0RhY3NIaVh1N21Ra0xBdmJwekdINWMyUC1iR2hZQ0sydW5BQmpiMDJSMFNGbnNKRVNPUU1LQ3U5ZEU?oc=5",
-      "published": "2026-12-28T10:09:00+00:00"
+      "category": "科技产业链",
+      "title": "韩国首尔大学拟定向培养半导体人才：三星电子和SK海力士共同出资7亿元，大二就能确定毕业去其中一家 - 每日经济新闻",
+      "source": "每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lWDlmMmlHUDVWdElwZXBtZ21udXlycHJLbVpIY0h4Z2MxYVItQjFhVHFMVnZfY1RxNWFuUWxvelljTXBQcEoyMXpYZnhnc3RKTDlzdk82d0dZY0xHYnU4Y2VnbTQxUQ?oc=5",
+      "published": "2026-12-28T11:11:00+00:00"
     }
   ]
 }
