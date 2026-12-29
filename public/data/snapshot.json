@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-29",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -8,23 +8,23 @@
     "liquidity": "green"
   },
   "core": {
-    "baa10y": 1.58,
-    "baa10y_pct": 12.695862,
-    "curve_10y3m": 0.58,
+    "baa10y": 1.57,
+    "baa10y_pct": 11.907631,
+    "curve_10y3m": 0.54,
     "curve_inverted": false
   },
   "cycle": {
     "growth": "degraded",
     "inflation": "degraded",
-    "liquidity": "up",
+    "liquidity": "neutral",
     "credit": "degraded",
-    "policy": "up",
+    "policy": "neutral",
     "market_stress": "degraded"
   },
   "confirmations": [
     {
       "label": "周期或雷达确认",
-      "active": true
+      "active": false
     },
     {
       "label": "VIX期限倒挂",
@@ -63,8 +63,8 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-24",
-    "stale_count": 25,
+    "data_asof": "2026-12-28",
+    "stale_count": 29,
     "degraded": [
       "refresh:unexpected_failure",
       "refresh:bis:BIS_LBS_US_XBORDER_G",
@@ -108,6 +108,7 @@
       "cycle:credit",
       "cycle:market_stress",
       "radar:banking",
+      "radar:credit",
       "radar:nonbank",
       "regions:euro_area",
       "regions:china",
@@ -551,31 +552,31 @@
   "rates_watch": {
     "us10y": {
       "value": 5.04,
-      "date": "2026-12-24",
-      "change_20d_bp": 19.0,
+      "date": "2026-12-28",
+      "change_20d_bp": 10.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.43,
-      "date": "2026-12-24",
-      "change_20d_bp": 19.0,
+      "value": 5.44,
+      "date": "2026-12-28",
+      "change_20d_bp": 11.0,
       "source": "fred"
     },
     "us02y": {
       "value": 4.85,
-      "date": "2026-12-24",
-      "change_20d_bp": 24.0,
+      "date": "2026-12-28",
+      "change_20d_bp": 16.0,
       "source": "fred"
     },
     "spread_2s10s": {
       "value_bp": 19.0,
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 19.0,
-      "us30y_change_20d_bp": 19.0,
+      "us10y_change_20d_bp": 10.0,
+      "us30y_change_20d_bp": 11.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -610,25 +611,25 @@
   },
   "world_brief": [
     {
-      "category": "科技产业链",
-      "title": "散户向ETF砸入86万亿……据称投资方向从半导体转向“这个” - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sUGJwMHBhOGNtUmlaTW9rMW1YVFNmdkVndVlwdTZNZFFhZUhLRDVUTEI4akd0eWhwUG5rcXpZbjVlemhfa3FEdTBwaXZXQVU?oc=5",
-      "published": "2026-12-29T02:30:52+00:00"
+      "category": "货币政策",
+      "title": "China to adjust import tariff rates and tariff lines from 2027",
+      "source": "china.org.cn",
+      "url": "http://www.china.org.cn/2026-12/29/content_118831551.shtml",
+      "published": "2026-12-29T06:45:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "KIET估2027韩国半导体出口续增近3成 AI投资牵动景气走向 - DIGITIMES",
-      "source": "DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSGI2NUlrd0ozc3VBV2tLUEoxVTFJcGw4eDdqZEt1Q3VYVlBwVDIybjhZN2JjV0kwWkdoUjNvcmVDZlQyckI5SndYWkdvVjN5UDVwblM5aHk2aU1lY3U3azhfMUNIVURYXzRrN1RaS3hIVlZCcXlycTJMbGM3N3V3R240Q2RacUdNNmZRWUIwdTBZOUFDbVFNNnRCeU1zdWVXcU0tYnJPcw?oc=5",
-      "published": "2026-12-28T18:13:00+00:00"
+      "category": "地缘冲突",
+      "title": "China announces lower import duties on 936 goods in 2027",
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/economy/china-announces-lower-import-duties-on-936-goods-in-2027/4174139",
+      "published": "2026-12-29T06:45:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "韩国首尔大学拟定向培养半导体人才：三星电子和SK海力士共同出资7亿元，大二就能确定毕业去其中一家 - 每日经济新闻",
-      "source": "每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lWDlmMmlHUDVWdElwZXBtZ21udXlycHJLbVpIY0h4Z2MxYVItQjFhVHFMVnZfY1RxNWFuUWxvelljTXBQcEoyMXpYZnhnc3RKTDlzdk82d0dZY0xHYnU4Y2VnbTQxUQ?oc=5",
-      "published": "2026-12-28T11:11:00+00:00"
+      "category": "货币政策",
+      "title": "Trump Calls Federal Reserve the U . S .  Most Dangerous Enemy",
+      "source": "thepaper24-7.com",
+      "url": "https://thepaper24-7.com/2026/12/trump-fed-most-dangerous-enemy/",
+      "published": "2026-12-29T05:45:00+00:00"
     }
   ]
 }
