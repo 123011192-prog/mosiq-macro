@@ -168,15 +168,27 @@
           "value": 3.7,
           "date": "2026-11-01",
           "unit": "%"
+        },
+        {
+          "id": "ecb_m3_idx",
+          "name": "ECB M3 货币总量指数",
+          "value": 187.8643,
+          "date": "2026-11-01",
+          "unit": "指数"
+        },
+        {
+          "id": "ecb_loan_idx",
+          "name": "ECB 非金融企业贷款指数",
+          "value": 131.4612,
+          "date": "2026-11-01",
+          "unit": "指数"
         }
       ],
       "light": "yellow",
       "summary": "欧元区：增长平稳、信贷缺失、市场走强，区域黄灯",
       "degraded": [
         "bis_tc_ea_gdp",
-        "bis_eer_eur",
-        "ecb_m3_idx",
-        "ecb_loan_idx"
+        "bis_eer_eur"
       ]
     },
     "china": {
@@ -243,11 +255,11 @@
         {
           "id": "fred_nikkei225",
           "name": "日经 225 指数",
-          "value": 60755.81,
-          "date": "2026-12-29",
+          "value": 61060.46,
+          "date": "2026-12-30",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -16.04
+            "drawdown_pct": -15.62
           }
         }
       ],
@@ -284,11 +296,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9825.07,
-          "date": "2026-12-28",
+          "value": 9634.8,
+          "date": "2026-12-29",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -32.86
+            "drawdown_pct": -34.16
           }
         },
         {
@@ -611,25 +623,25 @@
   },
   "world_brief": [
     {
-      "category": "能源",
-      "title": "Sensex Today | Stock Market Live : GIFT Nifty up , signals firm start for Sensex , Nifty ; Asian markets fall , crude oil prices ease",
-      "source": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-30-12-2026-live-liveblog-14113401.html",
-      "published": "2026-12-30T02:45:00+00:00"
+      "category": "地缘冲突",
+      "title": "World market report : Global shares are mixed after tech drop",
+      "source": "bnnbloomberg.ca",
+      "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/",
+      "published": "2026-12-30T12:00:00+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "China to adjust import tariff rates and tariff lines from 2027",
-      "source": "china.org.cn",
-      "url": "http://www.china.org.cn/2026-12/29/content_118831551.shtml",
-      "published": "2026-12-29T06:45:00+00:00"
+      "category": "地缘冲突",
+      "title": "World shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "source": "newsday.com",
+      "url": "https://www.newsday.com/business/stock-markets-ai-earnings-oil-k66935",
+      "published": "2026-12-30T09:45:00+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "Trump Calls Federal Reserve the U . S .  Most Dangerous Enemy",
-      "source": "thepaper24-7.com",
-      "url": "https://thepaper24-7.com/2026/12/trump-fed-most-dangerous-enemy/",
-      "published": "2026-12-29T05:45:00+00:00"
+      "category": "地缘冲突",
+      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
+      "source": "isp.netscape.com",
+      "url": "https://isp.netscape.com:443/pf/story/0001/20261230/0251181728131a5f5d53b2f2fbecf9ad",
+      "published": "2026-12-30T09:15:00+00:00"
     }
   ]
 }
