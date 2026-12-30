@@ -582,13 +582,13 @@
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 5.04,
-        "date": "2026-12-28",
+        "value": 5.07,
+        "date": "2026-12-29",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.44,
-        "date": "2026-12-28",
+        "value": 5.46,
+        "date": "2026-12-29",
         "source": "tushare"
       }
     }
@@ -611,17 +611,17 @@
   },
   "world_brief": [
     {
+      "category": "能源",
+      "title": "Sensex Today | Stock Market Live : GIFT Nifty up , signals firm start for Sensex , Nifty ; Asian markets fall , crude oil prices ease",
+      "source": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-30-12-2026-live-liveblog-14113401.html",
+      "published": "2026-12-30T02:45:00+00:00"
+    },
+    {
       "category": "货币政策",
       "title": "China to adjust import tariff rates and tariff lines from 2027",
       "source": "china.org.cn",
       "url": "http://www.china.org.cn/2026-12/29/content_118831551.shtml",
-      "published": "2026-12-29T06:45:00+00:00"
-    },
-    {
-      "category": "地缘冲突",
-      "title": "China announces lower import duties on 936 goods in 2027",
-      "source": "aa.com.tr",
-      "url": "https://aa.com.tr/en/economy/china-announces-lower-import-duties-on-936-goods-in-2027/4174139",
       "published": "2026-12-29T06:45:00+00:00"
     },
     {
