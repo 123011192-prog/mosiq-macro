@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "global_light": "green",
   "lights": {
     "banking": "green",
@@ -8,8 +8,8 @@
     "liquidity": "green"
   },
   "core": {
-    "baa10y": 1.57,
-    "baa10y_pct": 11.918138,
+    "baa10y": 1.59,
+    "baa10y_pct": 13.638187,
     "curve_10y3m": 0.6,
     "curve_inverted": false
   },
@@ -18,13 +18,13 @@
     "inflation": "degraded",
     "liquidity": "neutral",
     "credit": "degraded",
-    "policy": "neutral",
+    "policy": "up",
     "market_stress": "degraded"
   },
   "confirmations": [
     {
       "label": "周期或雷达确认",
-      "active": false
+      "active": true
     },
     {
       "label": "VIX期限倒挂",
@@ -63,7 +63,7 @@
     }
   ],
   "health": {
-    "data_asof": "2026-12-29",
+    "data_asof": "2026-12-30",
     "stale_count": 27,
     "degraded": [
       "refresh:unexpected_failure",
@@ -562,32 +562,32 @@
   },
   "rates_watch": {
     "us10y": {
-      "value": 5.07,
-      "date": "2026-12-29",
-      "change_20d_bp": 14.0,
+      "value": 5.06,
+      "date": "2026-12-30",
+      "change_20d_bp": 0.0,
       "source": "fred"
     },
     "us30y": {
-      "value": 5.46,
-      "date": "2026-12-29",
-      "change_20d_bp": 15.0,
+      "value": 5.47,
+      "date": "2026-12-30",
+      "change_20d_bp": 6.0,
       "source": "fred"
     },
     "us02y": {
-      "value": 4.85,
-      "date": "2026-12-29",
-      "change_20d_bp": 11.0,
+      "value": 4.83,
+      "date": "2026-12-30",
+      "change_20d_bp": -1.0,
       "source": "fred"
     },
     "spread_2s10s": {
-      "value_bp": 22.0,
-      "date": "2026-12-29"
+      "value_bp": 23.0,
+      "date": "2026-12-30"
     },
     "long_end_selloff": {
       "rule": "10Y或30Y收益率20个交易日上行≥30bp记为长端抛售压力",
       "active": false,
-      "us10y_change_20d_bp": 14.0,
-      "us30y_change_20d_bp": 15.0,
+      "us10y_change_20d_bp": 0.0,
+      "us30y_change_20d_bp": 6.0,
       "note": "仅作证据记录，不参与灯号判定"
     },
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
@@ -622,25 +622,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "债市已把利率抬到政策之上：美联储\"落后于曲线\"的三条证据 - 汇通财经",
-      "source": "汇通财经",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eDh5RlJaZnZQZDBQLU51WWthaF80U1R5ZTdPS2k2R2FPTGlUdTN4bU95MWQxVGJYUFk2Ri1WQWEtQ2V3WEszRnBINnBYb3FFVURmUlNGNmhoWHM?oc=5",
-      "published": "2026-12-31T11:04:00+00:00"
+      "category": "能源",
+      "title": "U . S . Stocks Extending Recent Pullback As Crude Oil Prices Spike",
+      "source": "finanzen.ch",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/u-s-stocks-extending-recent-pullback-as-crude-oil-prices-spike-1036857594",
+      "published": "2026-12-31T16:15:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "韩存储巨头豪掷近500亿，抢购光刻机 - 搜狐网",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWZGa3VXWnZzVEh2Qk9QTVFKa0QxUjhXN2VNWlFkelBUSUVKVTVDUjRsTXBhZEdYUFlobng3ZE5fcXRLajV5T1VPaG5zMFBkYThLM3VzbFR0ODg2TlR6anpqM21xQkI0bzNqNUpWT3BQRWtaQzNNWXRib0F0Ui1NRWZ0UHdrMXYx?oc=5",
-      "published": "2026-12-31T09:44:58+00:00"
+      "category": "地缘冲突",
+      "title": "Sensex , Nifty snap 10 - year winning run - The HinduBusinessLine",
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
+      "published": "2026-12-31T15:30:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "韩国12月出口料飙升87.9% 芯片需求强劲支撑大马出口 - e南洋",
-      "source": "e南洋",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmRTgzMTZuSzNBTHdxWHF6TVhoNE1SRm9SQnJzcEJLUEJOTkxoTGIwd3lFTmItNV9WVThMM1loTVBvZnZpcnQ3QlQ4ZUxyQmhMVHJYem1mNzhsMzB1ajlGdzZiZw?oc=5",
-      "published": "2026-12-31T08:23:13+00:00"
+      "category": "地缘冲突",
+      "title": "Will electricity bills keep rising in 2027 ? What households and businesses can expect",
+      "source": "asiaone.com",
+      "url": "https://www.asiaone.com:443/singapore/will-electricity-bills-keep-rising-2027-what-households-and-businesses-can-expect",
+      "published": "2026-12-31T03:45:00+00:00"
     }
   ]
 }
