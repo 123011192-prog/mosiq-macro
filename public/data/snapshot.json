@@ -593,13 +593,13 @@
     "geopolitical_note": "避险买债压收益率、财政担忧抛长端抬收益率——同样的大幅波动方向很重要",
     "latest_quotes": {
       "us10y": {
-        "value": 5.07,
-        "date": "2026-12-29",
+        "value": 5.06,
+        "date": "2026-12-30",
         "source": "tushare"
       },
       "us30y": {
-        "value": 5.46,
-        "date": "2026-12-29",
+        "value": 5.47,
+        "date": "2026-12-30",
         "source": "tushare"
       }
     }
@@ -623,24 +623,24 @@
   "world_brief": [
     {
       "category": "货币政策",
-      "title": "美联储纪要巩固了利率上行预期 - 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vYnhKazlHX3RKQVc1QkZ4NlpQcDBMQzdwSHpfQkpGaGVQT1JWZG5IZjBVQ0JVcE9xbHA4cC1uVU1aNWp0b3hTY2pQOA?oc=5",
-      "published": "2026-12-30T19:21:12+00:00"
+      "title": "美联储对通胀的担忧“正在加深” - 京报网",
+      "source": "京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaTFTS2NIci1fd19pWTFQbHp3WGRBNTNZM3lzbmZLSmV0NUszWmlFVk9fbmFfWjZnX3VNNF8yRlVLTTN2RkRPNjdTamlKdkNlZFZvNzRDQ3BOeng4VEZtZ1h2NERJWXZZLWZZaE52b2N1Zw?oc=5",
+      "published": "2026-12-31T02:24:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "2026年股市总结：韩国KOSPI超越美日股市，凭借AI半导体连续两年强劲增长 - 亚洲日报",
-      "source": "亚洲日报",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fWDgtQ1REMW1WdEpfc3VNclhEVmhmZnZCYWRRTGVZXzI4Nm1vRHZEcDg0UWxVUWVYTS1kb1JmNFlXNTFVODJnTGlBT01PcEFMa0JiNFlPVzczZG8?oc=5",
-      "published": "2026-12-30T09:48:00+00:00"
+      "category": "货币政策",
+      "title": "美联储预计2027年将加息两次 - IDNFinancials",
+      "source": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSnRHdTRuUUN4RXdOMkZ6bXhCQ0dHOGNTSVdKbVZDZnQyWUwxNDRSZDh2aFFPLVhkQlV0dEVRWHduRkt6U2FQWFZjWUJTOFoxc2lXUVIxMmFkVGlTcDNUb1l0RXZzUXMyNktxbVhPOUZBYTdjbU1Gcm5DYV9Ib2wyeW5ZbFA1ODhHSU1NOG5DeDd1SFVod3pjdHZfMWxEa3pqMmx1WjVyRVFUdU5zM0xvb3ByM01GeGM1VzdMNVZfdkxPY2xkeHFVdXlxbzd5cW9iQjFmbV9RSmRxTTd0aG0wQQ?oc=5",
+      "published": "2026-12-31T01:00:00+00:00"
     },
     {
-      "category": "科技产业链",
-      "title": "韩国半导体产业5年后也将被中国赶超……10个技术领域中有9个落后 [2027新年策划] - 매일경제",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iOHpCdDdBWnVtMG91dHJuVVJSbUtxZzRYb1p1TTAzZTQ5SlUtanpKVzJTeVp5VDhRRUtPeFJfM014SGtpS3hodU5La210LWM2OTJr?oc=5",
-      "published": "2026-12-30T09:02:52+00:00"
+      "category": "货币政策",
+      "title": "美联储纪要暗示或大幅加息，加密市场紧盯2027 利率预期_滚动新闻_财经 - 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNXNLM1k4cjN0dXhDUFRyTjVNNVdGYVdaX3l4QzIzYWwtN29kWjhLUDVyRkhpS0FnMlJBVTNQbFJFa0JmU3ZLSURQdzVaVEhXazRYanBJM0c0VmNSM3p3RQ?oc=5",
+      "published": "2026-12-31T00:58:56+00:00"
     }
   ]
 }
