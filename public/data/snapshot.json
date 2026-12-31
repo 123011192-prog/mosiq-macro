@@ -295,11 +295,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9634.8,
-          "date": "2026-12-29",
+          "value": 9491.35,
+          "date": "2026-12-30",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -34.16
+            "drawdown_pct": -35.14
           }
         },
         {
@@ -623,24 +623,24 @@
   "world_brief": [
     {
       "category": "货币政策",
-      "title": "美联储对通胀的担忧“正在加深” - 京报网",
-      "source": "京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaTFTS2NIci1fd19pWTFQbHp3WGRBNTNZM3lzbmZLSmV0NUszWmlFVk9fbmFfWjZnX3VNNF8yRlVLTTN2RkRPNjdTamlKdkNlZFZvNzRDQ3BOeng4VEZtZ1h2NERJWXZZLWZZaE52b2N1Zw?oc=5",
-      "published": "2026-12-31T02:24:00+00:00"
+      "title": "债市已把利率抬到政策之上：美联储\"落后于曲线\"的三条证据 - 汇通财经",
+      "source": "汇通财经",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eDh5RlJaZnZQZDBQLU51WWthaF80U1R5ZTdPS2k2R2FPTGlUdTN4bU95MWQxVGJYUFk2Ri1WQWEtQ2V3WEszRnBINnBYb3FFVURmUlNGNmhoWHM?oc=5",
+      "published": "2026-12-31T11:04:00+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "美联储预计2027年将加息两次 - IDNFinancials",
-      "source": "IDNFinancials",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSnRHdTRuUUN4RXdOMkZ6bXhCQ0dHOGNTSVdKbVZDZnQyWUwxNDRSZDh2aFFPLVhkQlV0dEVRWHduRkt6U2FQWFZjWUJTOFoxc2lXUVIxMmFkVGlTcDNUb1l0RXZzUXMyNktxbVhPOUZBYTdjbU1Gcm5DYV9Ib2wyeW5ZbFA1ODhHSU1NOG5DeDd1SFVod3pjdHZfMWxEa3pqMmx1WjVyRVFUdU5zM0xvb3ByM01GeGM1VzdMNVZfdkxPY2xkeHFVdXlxbzd5cW9iQjFmbV9RSmRxTTd0aG0wQQ?oc=5",
-      "published": "2026-12-31T01:00:00+00:00"
+      "category": "科技产业链",
+      "title": "韩存储巨头豪掷近500亿，抢购光刻机 - 搜狐网",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWZGa3VXWnZzVEh2Qk9QTVFKa0QxUjhXN2VNWlFkelBUSUVKVTVDUjRsTXBhZEdYUFlobng3ZE5fcXRLajV5T1VPaG5zMFBkYThLM3VzbFR0ODg2TlR6anpqM21xQkI0bzNqNUpWT3BQRWtaQzNNWXRib0F0Ui1NRWZ0UHdrMXYx?oc=5",
+      "published": "2026-12-31T09:44:58+00:00"
     },
     {
-      "category": "货币政策",
-      "title": "美联储纪要暗示或大幅加息，加密市场紧盯2027 利率预期_滚动新闻_财经 - 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MNXNLM1k4cjN0dXhDUFRyTjVNNVdGYVdaX3l4QzIzYWwtN29kWjhLUDVyRkhpS0FnMlJBVTNQbFJFa0JmU3ZLSURQdzVaVEhXazRYanBJM0c0VmNSM3p3RQ?oc=5",
-      "published": "2026-12-31T00:58:56+00:00"
+      "category": "科技产业链",
+      "title": "韩国12月出口料飙升87.9% 芯片需求强劲支撑大马出口 - e南洋",
+      "source": "e南洋",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmRTgzMTZuSzNBTHdxWHF6TVhoNE1SRm9SQnJzcEJLUEJOTkxoTGIwd3lFTmItNV9WVThMM1loTVBvZnZpcnQ3QlQ4ZUxyQmhMVHJYem1mNzhsMzB1ajlGdzZiZw?oc=5",
+      "published": "2026-12-31T08:23:13+00:00"
     }
   ]
 }
