@@ -295,11 +295,11 @@
         {
           "id": "fred_sox",
           "name": "费城半导体指数 SOX / OECD 韩国股价指数",
-          "value": 9491.35,
-          "date": "2026-12-30",
+          "value": 9339.92,
+          "date": "2026-12-31",
           "unit": "指数/点位",
           "signal": {
-            "drawdown_pct": -35.14
+            "drawdown_pct": -36.18
           }
         },
         {
@@ -622,25 +622,25 @@
   },
   "world_brief": [
     {
-      "category": "货币政策",
-      "title": "Wall Street ends 2026 on edge : Oil surge , rate fears threaten New Year market rally",
-      "source": "americanbazaaronline.com",
-      "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
-      "published": "2027-01-01T00:00:00+00:00"
+      "category": "科技产业链",
+      "title": "韩国产业通商资源部：2026年出口额首破1万亿美元，半导体出口同比增长208% - 디지털투데이",
+      "source": "디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdsbEhSdUIxQjA5cGZfcWpDZmk2MjZySHU2QVUtbmRROEJLM2gxcktSOEs1TFl5UGowV2VFUXZ5bVFWUUE5Z0Y1dkdfdkxibW5VNmwwUi15NlpYYy1FdmlnYU1XdmQ4WGc4dUpQTkIzZklKVmxiODl4eVFCTUNPcjdvSnBZRHhqaHlkV1V4eEk2bTJWXzNIMGVxX1lrUWxWUFdnR3dBS0hGQUs0ODlRSUdpYlNuVkw2MGpwRU5BNXdEN3pDc01UbHBMQ00tSjVHT3hhdmRqRQ?oc=5",
+      "published": "2027-01-01T12:52:50+00:00"
     },
     {
-      "category": "能源",
-      "title": "U . S . Stocks Extending Recent Pullback As Crude Oil Prices Spike",
-      "source": "finanzen.ch",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/u-s-stocks-extending-recent-pullback-as-crude-oil-prices-spike-1036857594",
-      "published": "2026-12-31T16:15:00+00:00"
+      "category": "科技产业链",
+      "title": "白线日报｜韩国半导体出口增长 258.5%，NVIDIA 据报拟投资 68 亿美元支持三星电机扩产 - 吴说",
+      "source": "吴说",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDVzVWVtV19YdUg5clhQdlg3djN1bi14ei0xTGlQWW1nNU9KT1ZjemNtU0JEeXpLN0FDTVFxQUhVdmtBVk1FMzJ2cVk0cThYb0xJZVBRNkdvVmN2UDk5N0dfOGNETkw1b2o2bEJ2dEw1Rk1LSVE2OVhaQy13TEVWcDZzRHBIR3czU1VpMUVzRktNTzktY0N5RXpqUFBDempxV0psWHNERkMxdmM1eFJmUGVCQ2pDeWM2UFpvbTBFamNKQkU?oc=5",
+      "published": "2027-01-01T11:50:00+00:00"
     },
     {
-      "category": "地缘冲突",
-      "title": "Sensex , Nifty snap 10 - year winning run - The HinduBusinessLine",
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
-      "published": "2026-12-31T15:30:00+00:00"
+      "category": "科技产业链",
+      "title": "韩国12月出口预计增长87.9%，半导体需求持续强劲- RCEP资讯 - BT财经",
+      "source": "BT财经",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZERaRThiQjQ5d3V1R0lSU1g4eFVzb3lPZmJmMEJtNzJrZktBU2oybEVOcE1TWTZYTHQ1SDV1a29XczdWQjRiWmx3NDU3cVhwbDg5VnlZMDZwQlhn?oc=5",
+      "published": "2027-01-01T10:35:18+00:00"
     }
   ]
 }
