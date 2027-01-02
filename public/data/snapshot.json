@@ -9,7 +9,7 @@
   },
   "core": {
     "baa10y": 1.59,
-    "baa10y_pct": 13.638187,
+    "baa10y_pct": 13.64366,
     "curve_10y3m": 0.6,
     "curve_inverted": false
   },
@@ -237,7 +237,7 @@
         "growth": "neutral",
         "policy": "degraded",
         "credit": "degraded",
-        "market": "down",
+        "market": "degraded",
         "fx": "degraded"
       },
       "indicators": [
@@ -250,23 +250,14 @@
           "signal": {
             "3m_change": -0.149
           }
-        },
-        {
-          "id": "fred_nikkei225",
-          "name": "日经 225 指数",
-          "value": 61060.46,
-          "date": "2026-12-30",
-          "unit": "指数/点位",
-          "signal": {
-            "drawdown_pct": -15.62
-          }
         }
       ],
       "light": "unknown",
-      "summary": "日本：增长平稳、信贷缺失、市场走弱，区域灯号未知",
+      "summary": "日本：增长平稳、信贷缺失、市场缺失，区域灯号未知",
       "degraded": [
         "bis_policy_jp",
         "bis_tc_jp_gdp",
+        "fred_nikkei225",
         "bis_eer_jp",
         "oecd_bci_jp",
         "bis_spp_jp"
@@ -622,25 +613,25 @@
   },
   "world_brief": [
     {
-      "category": "地缘冲突",
-      "title": "Inflation fears push up Treasury yields",
-      "source": "taipeitimes.com",
-      "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870473",
-      "published": "2027-01-01T19:30:00+00:00"
-    },
-    {
-      "category": "能源",
-      "title": "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15 % Copper Tariff Hit Wall Street",
-      "source": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/us-stocks-worst-year-end-session-oil-copper-tariff-1842319",
-      "published": "2027-01-01T18:15:00+00:00"
+      "category": "科技产业链",
+      "title": "美国“大脑”与中国“身躯”共舞，韩国欲以制造实力改写人形机器人格局| 东亚日报 - 동아일보",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sX0xpc0NGQkt5Qkp1ZGRYVVg3Q19sd2xKeWpVaW00RC0wMWphdXdlZHFCRVdpUmRwc2FVNFF3ajhSYlFHVV9pSlAyZUhUUnViN1JrN3daZW1XS0VQUXdnbDZkUk9zUQ?oc=5",
+      "published": "2027-01-01T23:06:05+00:00"
     },
     {
       "category": "地缘冲突",
-      "title": "Wall Street Review : Stocks Lose Momentum in Final Week of 2026 Despite Annual Gains",
-      "source": "theepochtimes.com",
-      "url": "https://www.theepochtimes.com/business/wall-street-review-stocks-lose-momentum-in-final-week-of-2026-despite-annual-gains-6143493",
-      "published": "2027-01-01T16:45:00+00:00"
+      "title": "中东局势紧张，英国驻伊朗大使馆人员已暂时撤离|英国外交、联邦和发展部|英国驻伊朗大使馆|中东局势 - 新浪网",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9halUwTk1uS01lVXFjVmJVdjRTTEZDN1dCZXhQS1hscHE2QWVYU2I0WXJDTGhQRmRWY0RDUHU2dURkRFhIOGJhVGlaUUY0T182cFJNLWc5UzFGQ2RCaUdJak1YSQ?oc=5",
+      "published": "2027-01-01T20:14:00+00:00"
+    },
+    {
+      "category": "地缘冲突",
+      "title": "英国撤离驻伊朗外交人员 - 美国之音",
+      "source": "美国之音",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUlwNFY1X3ktb0NUT3k3TC1iaWVONmdkb0NVZ1RnZmQxTEFWeVg5Wm5ENG9IUVNOcFZTa3VRQm1TM3V2SnUzdV9rc0E5MGZCQ2ZXUTE1dEpnZWVNcVpXVmc5OERRWnNLQm9xYThjb2VNcjRFT0tZLXgyNFdoaEk1UTB0Tm9FeTRPNXNFb3FYQ1pIUnYyV2hoNGRFZ9IBngFBVV95cUxONElZbC1KSk53UkxZcmVMem5Wekw5OVdGeGN0RmN4ZzlCN1k5d2VPdUpMbUtVazN6M1I1QnhWWVNEMWpudlkydnFzbUxRT05DUEtJOWVCM0hULWdVWFhmcXdpMFhqNzdmb3QxbW5vd05FTnpMbTJ3cXZSbVp6eHBXclVXTzYtc1FTT2dMbzVFMmhmdEpWRnNpZzdTUUFaUQ?oc=5",
+      "published": "2027-01-01T20:09:42+00:00"
     }
   ]
 }
